@@ -1,0 +1,58 @@
+export const expertise = [
+  {
+    to: '/services/patent',
+    image: '/images/patent.png',
+    alt: 'Patent',
+    title: 'Patent',
+    text: 'From first search to granted claim, we turn an invention into an enforceable right.',
+  },
+  {
+    to: '/services/trademark',
+    image: '/images/trademark.png',
+    alt: 'Trademark',
+    title: 'Trademark',
+    text: 'We register the name, then defend it — in courtrooms, on shelves and online.',
+  },
+  {
+    to: '/services/copyright',
+    image: '/images/copyright.png',
+    alt: 'Copyright',
+    title: 'Copyright',
+    text: 'Giving original work — written, visual or musical — a lasting legal signature.',
+  },
+  {
+    to: '/services/industrial-design',
+    image: '/images/industrial_design.png',
+    alt: 'Industrial Design',
+    title: 'Industrial Design',
+    text: 'Because how a product looks is worth protecting as much as how it works.',
+  },
+  {
+    to: '/services/gi',
+    image: '/images/GI.png',
+    alt: 'Geographical Indication',
+    title: 'Geographical Indication',
+    text: "Tying a product's reputation permanently to the soil, craft and place it comes from.",
+  },
+  {
+    to: '/services/corporate-law',
+    image: '/images/corporate_law.png',
+    alt: 'Corporate Law',
+    title: 'Corporate Law',
+    text: 'Sound commercial counsel so growth never outpaces compliance.',
+  },
+  {
+    to: '/services/dmca',
+    image: '/images/dmca.png',
+    alt: 'DMCA',
+    title: 'DMCA',
+    text: 'Fast takedowns that pull stolen content offline before it spreads further.',
+  },
+  {
+    to: '/services/others',
+    image: '/images/others.png',
+    alt: 'Other',
+    title: 'Other Practices',
+    text: 'Licensing, IP valuation and advisory work that falls outside the usual lines.',
+  },
+];

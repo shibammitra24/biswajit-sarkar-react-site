@@ -1,0 +1,409 @@
+/* Service pages, in the style of the home page. Shared headings, text and buttons come from home-sections.css. */
+
+/* ---------- Top: the service and its drawing ---------- */
+.service-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+  min-height: min(720px, 88vh);
+  padding-top: var(--nav-h);
+}
+.service-top > div {
+  align-self: center;
+  padding: clamp(48px, 8vh, 88px) clamp(32px, 5vw, 72px) clamp(48px, 8vh, 88px) clamp(24px, 8vw, 120px);
+}
+.service-top .home-heading {
+  overflow-wrap: break-word;
+}
+.service-covers {
+  margin: 24px 0 0;
+  color: #0a1f3d;
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: clamp(1.375rem, 2.1vw, 1.875rem);
+  font-weight: 600;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.service-top .home-text {
+  max-width: 34em;
+  margin-top: 16px;
+  color: #173558;
+}
+.service-top .home-btn {
+  margin-top: 32px;
+}
+.service-top .practice-art {
+  align-self: center;
+  height: clamp(320px, 56vh, 520px);
+  padding-right: clamp(24px, 6vw, 96px);
+}
+
+/* ---------- Topics ---------- */
+.service-about {
+  max-width: 1180px;
+  padding: clamp(64px, 11vh, 112px) clamp(24px, 8vw, 120px) 0;
+  color: #0a1f3d;
+  font-size: clamp(1.25rem, 1.8vw, 1.5625rem);
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+.service-topics {
+  display: grid;
+  grid-template-columns: minmax(200px, 270px) minmax(0, 1fr);
+  gap: clamp(40px, 6vw, 96px);
+  padding: clamp(56px, 9vh, 88px) clamp(24px, 8vw, 120px) clamp(80px, 14vh, 144px);
+}
+.topic-list {
+  position: sticky;
+  top: calc(var(--nav-h) + 24px);
+  align-self: start;
+  max-height: calc(100vh - var(--nav-h) - 48px);
+  overflow-y: auto;
+  list-style: none;
+}
+.topic-list li + li {
+  border-top: 1px solid #d5e1f0;
+}
+.topic-list .topic-group,
+.topic-list .topic-group + li {
+  border-top: 0;
+}
+.topic-group {
+  padding: 0 0 6px 12px;
+  color: #3a5478;
+  font-size: 1rem;
+  line-height: 1.4;
+}
+.topic-list li + .topic-group {
+  padding-top: 28px;
+}
+.topic-list button {
+  width: 100%;
+  padding: 11px 12px;
+  border: 0;
+  border-radius: 8px;
+  color: #3a5478;
+  background: none;
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.3;
+  text-align: left;
+  cursor: pointer;
+}
+.topic-list button:hover {
+  color: #0a1f3d;
+}
+.topic-list button[aria-expanded='true'] {
+  color: #0a1f3d;
+  background: #cfe3fd;
+}
+.topic-list button:focus-visible,
+.topic-toggle:focus-visible {
+  outline: 2px solid #133c6e;
+  outline-offset: -2px;
+}
+.topic-toggle {
+  display: none;
+}
+.topic-text {
+  max-width: 860px;
+}
+
+.topic-head h2 {
+  color: #0a1f3d;
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: clamp(1.75rem, 2.9vw, 2.625rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+.topic-head p {
+  margin-top: 16px;
+}
+.topic-text p,
+.topic-text li,
+.topic-text dd {
+  color: #3a5478;
+  font-size: 1.125rem;
+  line-height: 1.6;
+  text-wrap: pretty;
+}
+.topic-text p + p {
+  margin-top: 12px;
+}
+.topic-text a {
+  color: #133c6e;
+  font-weight: 700;
+  text-decoration-color: #ff7a30;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+.topic-text > div + div {
+  margin-top: 32px;
+}
+.topic-text > div + div:has(> .topic-head) {
+  margin-top: 72px;
+}
+.topic-text h3 {
+  color: #0a1f3d;
+  font-size: 1.1875rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+.topic-text > div + div:has(> .topic-subhead) {
+  margin-top: 52px;
+}
+.topic-text > div:has(> .topic-subhead) + div {
+  margin-top: 14px;
+}
+.topic-text .topic-subhead {
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: clamp(1.375rem, 1.9vw, 1.625rem);
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+/* Name on the left, explanation on the right */
+.topic-entries {
+  border-bottom: 1px solid #d5e1f0;
+  list-style: none;
+}
+.topic-entries > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 2.1fr);
+  gap: 8px 32px;
+  padding: 22px 0;
+  border-top: 1px solid #d5e1f0;
+}
+.topic-steps {
+  counter-reset: step;
+}
+.topic-steps > li {
+  grid-template-columns: 44px minmax(0, 1fr) minmax(0, 2.1fr);
+  column-gap: 16px;
+  counter-increment: step;
+}
+.topic-steps > li::before {
+  content: counter(step);
+  color: #133c6e;
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: 1.75rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.topic-steps > li > h3:last-child {
+  grid-column: 2 / -1;
+}
+.topic-entries ul,
+.topic-card ul {
+  display: grid;
+  gap: 8px;
+  margin-top: 14px;
+  padding-left: 1.15em;
+}
+.topic-entries ul li::marker,
+.topic-card li::marker {
+  color: #ff7a30;
+}
+
+.topic-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 16px;
+}
+.topic-card {
+  padding: 28px;
+  border-radius: 20px;
+  background: #e3effe;
+}
+.topic-card:nth-child(even) {
+  background: #ffeadb;
+}
+.topic-card span {
+  display: block;
+  margin-bottom: 6px;
+  color: #173558;
+  font-size: 1rem;
+}
+.topic-text .topic-card h3 {
+  font-size: 1.375rem;
+  letter-spacing: -0.01em;
+}
+.topic-text .topic-card :is(p, li) {
+  color: #173558;
+  font-size: 1.0625rem;
+}
+.topic-card p {
+  margin-top: 10px;
+}
+.topic-entries .topic-card {
+  margin-top: 20px;
+}
+
+.topic-facts {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 28px 32px;
+  padding: 32px 28px;
+  border-radius: 20px;
+  background: #133c6e;
+}
+.topic-facts > div {
+  display: flex;
+  flex-direction: column;
+}
+.topic-facts dt {
+  color: #fff;
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: clamp(1.375rem, 1.9vw, 1.75rem);
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+.topic-facts dt.is-short {
+  font-size: clamp(2.25rem, 3.4vw, 3rem);
+  line-height: 1;
+}
+.topic-text .topic-facts dd {
+  margin-top: 10px;
+  color: #dfecfc;
+  font-size: 1.0625rem;
+  line-height: 1.45;
+}
+
+/* ---------- Other services ---------- */
+.service-others {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr);
+  gap: 32px clamp(40px, 6vw, 96px);
+  padding: clamp(72px, 12vh, 128px) clamp(24px, 8vw, 120px);
+  background: #ffe0cc;
+}
+.service-others ul {
+  columns: 2;
+  column-gap: clamp(32px, 4vw, 64px);
+  list-style: none;
+}
+.service-others li {
+  break-inside: avoid;
+}
+.service-others a {
+  display: block;
+  padding: 14px 0;
+  border-bottom: 1px solid rgba(10, 31, 61, 0.25);
+  color: #0a1f3d;
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: clamp(1.25rem, 1.7vw, 1.5rem);
+  font-weight: 700;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+.service-others a:hover {
+  text-decoration: underline;
+  text-decoration-color: #c2410c;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+.service-others a:focus-visible {
+  outline: 2px solid #133c6e;
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .topic-head h2.is-repeat {
+    display: none;
+  }
+  .topic-head h2.is-repeat + p {
+    margin-top: 0;
+  }
+  .service-topics {
+    display: block;
+    padding-top: 40px;
+  }
+  .topic-list {
+    display: none;
+  }
+  .topic-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    width: 100%;
+    min-height: 60px;
+    padding: 12px 0;
+    border: 0;
+    border-top: 1px solid #b9cbe2;
+    color: #0a1f3d;
+    background: none;
+    font-family: 'Bricolage Grotesque', var(--font-sans);
+    font-size: 1.375rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: -0.02em;
+    text-align: left;
+    cursor: pointer;
+  }
+  .topic-toggle::after {
+    content: '';
+    flex: none;
+    width: 10px;
+    height: 10px;
+    margin-right: 4px;
+    border: solid #133c6e;
+    border-width: 0 2.5px 2.5px 0;
+    transform: translateY(-3px) rotate(45deg);
+  }
+  .topic-toggle[aria-expanded='true']::after {
+    transform: translateY(3px) rotate(225deg);
+  }
+  .topic-texts {
+    border-bottom: 1px solid #b9cbe2;
+  }
+  .topic-text {
+    max-width: none;
+    padding: 8px 0 48px;
+  }
+  .service-others {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+@media (max-width: 900px) {
+  .service-top {
+    grid-template-columns: minmax(0, 1fr);
+    min-height: 0;
+  }
+  .service-top > div {
+    padding: 40px clamp(24px, 8vw, 120px) 32px;
+  }
+  .service-top .practice-art {
+    height: clamp(260px, 62vw, 460px);
+    margin-bottom: 40px;
+    padding: 0 clamp(24px, 8vw, 120px);
+  }
+}
+@media (max-width: 640px) {
+  .service-top .home-heading {
+    font-size: 1.875rem; /* fits the longest German title */
+  }
+  .topic-entries > li {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .topic-steps > li {
+    grid-template-columns: 34px minmax(0, 1fr);
+    column-gap: 8px;
+  }
+  .topic-steps > li > div {
+    grid-column: 2;
+  }
+  .topic-facts {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .topic-card {
+    padding: 24px 20px;
+  }
+  .service-others ul {
+    columns: 1;
+  }
+}

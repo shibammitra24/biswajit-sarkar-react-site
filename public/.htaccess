@@ -1,0 +1,6 @@
+# Apache and cPanel: serve index.html for every address that is not a file.
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteRule ^ index.html [L]
+</IfModule>

@@ -1,0 +1,217 @@
+{
+  "docTitle": "Industrial Design Services | Biswajit Sarkar",
+  "title": "Industrial Design Services",
+  "intro": "Industrial design protects the shape, configuration, pattern or ornamentation of a product, securing an exclusive right against copying under the Designs Act, 2000.",
+  "topics": [
+    {
+      "id": "design-overview",
+      "label": "Overview",
+      "blocks": [
+        {
+          "head": {
+            "title": "Industrial Design",
+            "summary": "Industrial design refers to the features of shape, configuration, pattern or ornamentation applied to an article, which give it a distinctive appearance."
+          }
+        },
+        {
+          "note": "Industrial designs are protected in India under the Designs Act, 2000 and the Designs Rules, 2001. Registration gives the proprietor an exclusive right (called copyright in the design) against unauthorised copying or imitation by third parties. A registered design helps consumers recognise the product, supports sales and goodwill, and gives the proprietor the legal right to act against infringers and stop piracy. An Indian filing can also serve as the priority date for corresponding applications in other convention countries filed within the following six months, which helps in protecting the design overseas."
+        }
+      ]
+    },
+    {
+      "id": "design-registration",
+      "label": "Design Registration In India",
+      "blocks": [
+        {
+          "head": {
+            "title": "Design Registration In India",
+            "summary": "A registered design grants the owner exclusive rights against unauthorised copying or imitation, and can make the product more saleable by helping consumers associate it with the brand. To be registered under the Designs Act, 2000, a design must meet the following conditions:"
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "1. New or original",
+              "text": "The design must not have been disclosed to the public anywhere in India or in any other country, by publication in tangible form or by use, before the filing or priority date."
+            },
+            {
+              "title": "2. Applied to an article",
+              "text": "It must consist of features of shape, configuration, pattern, ornament or composition of lines or colours, applied to an article by an industrial process."
+            },
+            {
+              "title": "3. Judged solely by the eye",
+              "text": "The finished article must appeal to, and be judged solely by, the eye. A mode or principle of construction, or anything that is merely a mechanical device, is not a design."
+            },
+            {
+              "title": "4. No trademarks, property marks or artistic works",
+              "text": "The design must not be or include a trademark, a property mark or an artistic work as defined in the Copyright Act."
+            },
+            {
+              "title": "5. Significantly distinguishable",
+              "text": "It must be significantly distinguishable from known designs or combinations of known designs. Designs that closely resemble existing ones do not qualify."
+            },
+            {
+              "title": "6. No scandalous or obscene matter",
+              "text": "It must not contain scandalous or obscene matter."
+            }
+          ]
+        },
+        {
+          "head": {
+            "title": "Filing with Form-1",
+            "summary": "The application is filed on Form-1 and must include the following information."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Name of the applicant"
+            },
+            {
+              "title": "Address of the applicant"
+            },
+            {
+              "title": "Nationality of the applicant"
+            },
+            {
+              "title": "Details for non-individual applicants",
+              "text": "If the applicant is not a natural person, the application must state its place of incorporation and legal status."
+            },
+            {
+              "title": "The applicable fee"
+            },
+            {
+              "title": "Class of the article",
+              "text": "The class and sub-class of the article to which the design is applied, under the Locarno Classification."
+            },
+            {
+              "title": "Name of the article",
+              "text": "The name of the article to which the design is applied."
+            },
+            {
+              "title": "Representations of the design",
+              "text": "Representations must show the design clearly (for a three-dimensional article, typically views from the front, back, top, bottom and both sides) with a brief statement of novelty pointing out the features that set the design apart."
+            },
+            {
+              "title": "Registration in more than one class",
+              "text": "A design can be registered in more than one class, with the fee payable for each class."
+            },
+            {
+              "title": "Disclaimers and signatures",
+              "text": "Where the representations show mechanical features, trademarks, numbers or letters, a disclaimer must make clear that no claim is made to them. Each representation must be signed and dated by the applicant or their authorised agent."
+            },
+            {
+              "title": "Examination and registration",
+              "text": "The Controller examines the application and raises any objections, which the applicant can answer. Once they are resolved, the design is registered and a Certificate of Registration is issued."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "10 years",
+              "text": "of protection from the date of registration"
+            },
+            {
+              "value": "+5 years",
+              "text": "further extension available by filing Form-3 with the prescribed fee before the first term ends"
+            },
+            {
+              "value": "Fee tiers",
+              "text": "lower official fees apply to natural persons, start-ups and small entities than to other applicants"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "design-cancellation",
+      "label": "Design Cancellation",
+      "blocks": [
+        {
+          "head": {
+            "title": "Design Cancellation",
+            "summary": "A registered design can still be challenged after registration. Section 19 of the Designs Act lets any interested person petition the Controller to cancel it, and the Designs Rules, 2001 set out the procedure."
+          }
+        },
+        {
+          "note": "A cancellation petition can be filed on any of the grounds below:"
+        },
+        {
+          "points": [
+            {
+              "title": "1. Previously registered in India",
+              "text": "The design had already been registered in India before."
+            },
+            {
+              "title": "2. Published before registration",
+              "text": "The design had been published in India or in any other country before the date of registration."
+            },
+            {
+              "title": "3. Not new or original",
+              "text": "The design is not new or original."
+            },
+            {
+              "title": "4. Not registrable under the Act",
+              "text": "The design is not registrable under the Designs Act, 2000."
+            },
+            {
+              "title": "5. Not a design under Section 2(d)",
+              "text": "It does not fall within the definition of a design in Section 2(d) of the Act."
+            }
+          ]
+        },
+        {
+          "head": {
+            "title": "The cancellation procedure",
+            "summary": "The steps for cancelling a design registration in India, from filing the petition to the Controller's decision and any appeal."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Filing the petition",
+              "text": "The petition is filed with the Controller in the prescribed form, together with a statement of facts and supporting evidence, and a copy is served on the registered proprietor."
+            },
+            {
+              "title": "Counter-statement",
+              "text": "The registered proprietor may file a counter-statement with evidence within one month of receiving the petition. This period can be extended on request and payment of the prescribed fee."
+            },
+            {
+              "title": "Reply evidence",
+              "text": "The petitioner may then file reply evidence within one month of receiving the counter-statement, confined to matters raised in it, and must send a copy to the proprietor. This period can also be extended on request."
+            },
+            {
+              "title": "Further evidence",
+              "text": "No further evidence can be filed by either side except with the Controller's leave or direction."
+            },
+            {
+              "title": "Translations",
+              "text": "Any document not in English must be accompanied by a verified English translation."
+            },
+            {
+              "title": "Notice of hearing",
+              "text": "Once the evidence is complete, the Controller gives both parties at least ten days' notice of the hearing."
+            },
+            {
+              "title": "Notice of intention to attend",
+              "text": "A party who wishes to be heard must file a notice of intention to attend with the prescribed fee. The Controller may refuse to hear a party who has not done so."
+            },
+            {
+              "title": "Relying on further publications",
+              "text": "A party who intends to rely at the hearing on a publication not cited in the pleadings or evidence must give notice, with details of that publication, to the other side and the Controller in advance."
+            },
+            {
+              "title": "Decision",
+              "text": "The Controller decides the petition (without a hearing if neither party wishes to be heard), communicates the decision to both parties, and records any cancellation in the Register of Designs."
+            },
+            {
+              "title": "Appeal",
+              "text": "An appeal against the Controller's order lies to the High Court."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

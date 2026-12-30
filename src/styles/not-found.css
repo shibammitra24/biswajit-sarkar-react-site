@@ -1,0 +1,20 @@
+.not-found-number {
+  fill: #133c6e;
+  font-size: 128px;
+  font-weight: 700;
+  text-anchor: middle;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .not-found-glass {
+    animation: not-found-look 1.6s 0.3s cubic-bezier(0.45, 0, 0.2, 1) backwards;
+  }
+}
+@keyframes not-found-look {
+  0% {
+    transform: translate(-190px, -150px);
+  }
+  50% {
+    transform: translate(10px, -110px);
+  }
+}

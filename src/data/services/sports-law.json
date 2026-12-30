@@ -1,0 +1,254 @@
+{
+  "docTitle": "Sports Law | Biswajit Sarkar",
+  "title": "Sports Law",
+  "intro": "Sport is a business built on contracts and intellectual property. We advise on player agreements, sponsorship, broadcasting, merchandising and the commercial value of an athlete's name and image.",
+  "topics": [
+    {
+      "id": "what-we-do",
+      "label": "What we do",
+      "blocks": [
+        {
+          "head": {
+            "title": "What we do",
+            "summary": "We also act in contract, selection and anti-doping disputes before federation bodies, anti-doping panels, courts and arbitral tribunals."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "Player contracts",
+              "text": "We advise on playing, coaching, transfer and agency agreements, and negotiate where the terms are one-sided."
+            },
+            {
+              "title": "Sponsorship and endorsements",
+              "text": "We draft agreements that set out what the sponsor may use, for how long, and what the athlete must do in return."
+            },
+            {
+              "title": "Image rights",
+              "text": "We register names and logos as trademarks, and prepare licences that state how an athlete's image may be used."
+            },
+            {
+              "title": "Leagues, teams and events",
+              "text": "We prepare franchise, participation, venue and ticketing agreements, register event marks and act against ambush marketing."
+            },
+            {
+              "title": "Anti-doping",
+              "text": "We appear before disciplinary and appeal panels, and advise on obligations under the National Anti-Doping Act, 2022."
+            },
+            {
+              "title": "Governance and disputes",
+              "text": "We advise federations on constitutions, elections and eligibility, and act in disputes up to the Court of Arbitration for Sport."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-a-matter-progresses",
+      "label": "How a matter progresses",
+      "blocks": [
+        {
+          "head": {
+            "title": "How a matter progresses",
+            "summary": "The usual course of a matter in India, from first instructions to the final outcome."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Position and goals",
+              "text": "We look at the athlete's or organisation's goals, existing commitments and the rules of the sport."
+            },
+            {
+              "title": "Rights and branding",
+              "text": "We protect names, logos and image rights through trademark filings and clear licensing terms."
+            },
+            {
+              "title": "Contracts",
+              "text": "We draft and negotiate playing, sponsorship, endorsement, broadcasting and event agreements."
+            },
+            {
+              "title": "Compliance",
+              "text": "We advise on eligibility rules, governance requirements and anti-doping obligations."
+            },
+            {
+              "title": "Disputes",
+              "text": "We act before federation bodies, anti-doping panels, the courts and the Court of Arbitration for Sport."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sports-law",
+      "label": "Sports Law in India",
+      "blocks": [
+        {
+          "head": {
+            "title": "Sports Law in India",
+            "summary": "India is famous for many things, above all its cultural diversity, but its sports industry is now taking centre stage. While India has no specific legislation for sports law, athletes are affected by an amalgamation of different laws. Today, the sports industry depends heavily on intellectual property law and could not exist without it."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "No specific legislation",
+              "text": "There is no specific legislation for sports law in India yet. It is largely governed by the Contract Act, since the core relationship is between the player and the team they are signed to."
+            },
+            {
+              "title": "Innovation and creativity need IP",
+              "text": "Every sport showcases some form of innovation and creativity. Without IP rights (especially trademarks, patents and broadcasting rights), sport cannot become a commercially productive asset. Without patent protection, technological advancement would not have been encouraged, and today's improved athletic equipment would not exist."
+            },
+            {
+              "title": "Trademarks, licensing and merchandising",
+              "text": "Teams, leagues, manufacturers and others are protected under trademark law. Licensing and merchandising agreements provide the funds needed to support the development of the sport."
+            },
+            {
+              "title": "Who regulates sport",
+              "text": "India has several sports authorities, including the Sports Authority of India (SAI), the National Sports Federations, and governing bodies for team sports such as the BCCI and Hockey India. The Ministry of Youth Affairs and Sports sets the policies that regulate sport in India."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "Issues covered",
+              "text": "Doping policies, harassment, law of tort, endorsement of players and injuries"
+            },
+            {
+              "value": "2 rights",
+              "text": "Sports law also draws on IP through two broad, co-existing segments: broadcasting rights and personality rights"
+            },
+            {
+              "value": "Contract Act",
+              "text": "The main statute in practice, since the arrangement is between the player and the team"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "broadcasting-rights",
+      "label": "Broadcasting Rights",
+      "blocks": [
+        {
+          "head": {
+            "title": "Broadcasting rights",
+            "summary": "Often called media rights, these are the rights to broadcast a sporting event (live, delayed or as highlights) on television, radio or online. Sports governing bodies and event organisers license them to broadcasters for a fee."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Royalties fund the infrastructure",
+              "text": "Royalties earned by broadcasters from the sale of exclusive content to other media allow them to invest in the costly organisational and technical infrastructure needed to bring sporting events to millions of fans across the world."
+            },
+            {
+              "title": "International and Indian protection",
+              "text": "Under the 1961 Rome Convention, broadcasters have 20 years of exclusive protection over the rebroadcasting, fixation (recording), reproduction and public communication of their broadcasts. India is not a party to the Rome Convention; instead, Section 37 of the Copyright Act gives broadcasting organisations a broadcast reproduction right lasting 25 years."
+            },
+            {
+              "title": "A need to update",
+              "text": "There is broad agreement that the protection of broadcasters' rights needs updating to keep pace with the digital communications revolution."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "Safeguard",
+              "text": "costly investments in televising sporting events"
+            },
+            {
+              "value": "Recognise",
+              "text": "and reward the entrepreneurial efforts of broadcasting organisations"
+            },
+            {
+              "value": "Reward",
+              "text": "their contribution to the diffusion of information and culture"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "personality-rights",
+      "label": "Personality Rights",
+      "blocks": [
+        {
+          "head": {
+            "title": "Personality rights",
+            "summary": "Personality rights give people control over the use of their own persona. This branch of sports law protects a personality either as property or through the right to privacy, and falls into two categories: the Right to Privacy and the Right to Publicity."
+          }
+        },
+        {
+          "cards": [
+            {
+              "label": "Category I",
+              "title": "Right to Privacy",
+              "text": "Celebrities, including sports personalities, try to keep their personal lives as private as possible to avoid embarrassment in the public eye.",
+              "list": [
+                "Article 21 of the Constitution of India recognises the Right to Privacy as a Fundamental Right",
+                "Anyone, including sports personalities, may bring an action for invasion of privacy",
+                "Important because leaked personal details can put people at risk"
+              ]
+            },
+            {
+              "label": "Category II",
+              "title": "Right to Publicity",
+              "text": "Publicity rights are the rights to exploit the commercial value of a celebrity's popularity, which can be a powerful driver of sales.",
+              "list": [
+                "Arose from the right to privacy",
+                "Vests only in an individual, or in indicia of individuality such as name, personality traits, signature or voice"
+              ]
+            }
+          ]
+        },
+        {
+          "points": [
+            {
+              "title": "What the Delhi High Court has held",
+              "text": "In ICC Development (International) Ltd v Arvee Enterprises (2003), the Delhi High Court held that an individual may acquire notoriety through involvement in an event, sport or film, but that right belongs to the individual, not to the event or the organisation that staged it."
+            },
+            {
+              "title": "No monopolising of a persona",
+              "text": "The court reasoned that transferring the right of publicity from individuals to an event organiser or other non-human entity would offend Articles 19 and 21 of the Constitution, since no persona can be monopolised. A person's right of publicity belongs to them alone, and only they can profit from it."
+            },
+            {
+              "title": "An enforceable cause of action",
+              "text": "As the court illustrated, if someone used Kapil Dev's or Sachin Tendulkar's name, persona or indicia in connection with the World Cup without their permission, they would have a viable and enforceable cause of action."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ipr-in-sports",
+      "label": "IPR in Sports",
+      "blocks": [
+        {
+          "head": {
+            "title": "Common uses of IPR in sports",
+            "summary": "Patents, designs and trademarks each play a distinct part in growing a sport, giving an event, team or piece of gear both an identity and commercial value."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "Patent",
+              "text": "Innovation is a major driver of a sport's growth and popularity, and patented technologies are taking sport to a new level. Smart sensors in equipment let athletes track their performance, high-grade stadium Wi-Fi keeps fans connected, and newer technologies are helping athletes with disabilities achieve record-breaking performances."
+            },
+            {
+              "title": "Design",
+              "text": "Aesthetics play a crucial role in sport. In a competitive environment, design gives a sporting event, team or piece of gear a distinct identity, and adds commercial value by appealing to consumers and making the sport more attractive."
+            },
+            {
+              "title": "Trademark and branding",
+              "text": "A trademark is a sign capable of distinguishing the goods or services of one organisation from those of others. It helps businesses build a reputation, is an important marketing tool, and can generate significant revenue. Manchester United, for instance, earns a large share of its revenue from sponsorship deals and merchandise sales, possible only because of its fans' loyalty and the power of the brand."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

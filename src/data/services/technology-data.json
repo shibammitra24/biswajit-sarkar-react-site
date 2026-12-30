@@ -1,0 +1,255 @@
+{
+  "docTitle": "Technology, Data and Online Enforcement | Biswajit Sarkar",
+  "title": "Technology, Data and Online Enforcement",
+  "intro": "Infringement increasingly happens on marketplaces, social media and websites hosted outside India. We use platform complaint procedures, notices under the Information Technology Act, 2000 and DMCA notices to have infringing content removed.",
+  "topics": [
+    {
+      "id": "what-we-do",
+      "label": "What we do",
+      "blocks": [
+        {
+          "head": {
+            "title": "What we do",
+            "summary": "We also advise businesses on their duties under the Digital Personal Data Protection Act, 2023, from privacy notices and consent to contracts with data processors."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "DMCA takedown notices",
+              "text": "We compare the original with the copy and submit the notice to the platform with proof of ownership and a statement identifying the infringing material."
+            },
+            {
+              "title": "Notices under Indian IT law",
+              "text": "We send content removal notices under the IT Act, 2000 and the IT Rules, 2021, and advise platforms on handling the notices and orders they receive."
+            },
+            {
+              "title": "Website and app terms",
+              "text": "We prepare terms of use, privacy policies and consent rules for cookies, marketing and personal data."
+            },
+            {
+              "title": "Marketplace enforcement",
+              "text": "We have counterfeit listings removed from e-commerce platforms and social media, and investigate the sellers behind them."
+            },
+            {
+              "title": "Data protection compliance",
+              "text": "We advise on the DPDP Act, 2023, which requires consent, safeguards and breach reporting, with penalties of up to Rs 250 crore."
+            },
+            {
+              "title": "Domain name recovery",
+              "text": "We file UDRP complaints for .com and .net domains and INDRP complaints for .in domains that misuse your brand."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "Online law",
+              "text": "Information Technology Act, 2000"
+            },
+            {
+              "value": "Data",
+              "text": "Digital Personal Data Protection Act, 2023"
+            },
+            {
+              "value": "US takedowns",
+              "text": "Digital Millennium Copyright Act, 1998"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-a-matter-progresses",
+      "label": "How a matter progresses",
+      "blocks": [
+        {
+          "head": {
+            "title": "How a matter progresses",
+            "summary": "The usual course of a matter in India, from first instructions to the final outcome."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Assessment",
+              "text": "We identify the infringing content, listing or domain, or audit how your business collects and processes personal data."
+            },
+            {
+              "title": "Evidence",
+              "text": "We preserve URLs, screenshots and timestamps in a form that is admissible as electronic evidence."
+            },
+            {
+              "title": "Takedown notices",
+              "text": "We send notices to platforms under the IT Rules, 2021 and DMCA notices to hosts subject to US law."
+            },
+            {
+              "title": "Escalation",
+              "text": "If a platform fails to act, we go to the Grievance Appellate Committee or seek court orders, including blocking orders."
+            },
+            {
+              "title": "Compliance programme",
+              "text": "For data protection, we prepare privacy notices, consent flows, processor contracts and a breach response plan."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmca-takedown",
+      "label": "What is a DMCA Takedown?",
+      "group": "DMCA",
+      "blocks": [
+        {
+          "head": {
+            "title": "What is a DMCA takedown?",
+            "summary": "A takedown is the process of removing infringing content from the internet. It is usually the copyright owner who notifies the service provider. If someone posts copyrighted material online without the owner's permission, a takedown notice can be filed."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "The process of taking content down",
+              "text": "Takedown is the process of removing infringing content, and it is usually the copyright owner who notifies the service provider of the infringement."
+            },
+            {
+              "title": "A US law with global reach",
+              "text": "The DMCA is a United States statute, but because many major platforms are based in the US, its notice-and-takedown process is followed worldwide."
+            },
+            {
+              "title": "Who it is sent to",
+              "text": "A takedown notice is sent to the online service provider hosting the material (a web host, platform or search engine) rather than to a court."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "5 steps",
+              "text": "from the takedown notice to the outcome of any counter-notice"
+            },
+            {
+              "value": "10–14 days",
+              "text": "business days after a counter-notice before the provider restores the material, unless the owner has sued"
+            },
+            {
+              "value": "Agent",
+              "text": "the service provider's designated DMCA agent is the contact point for a copyright owner"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmca-notice",
+      "label": "Takedown Notice",
+      "group": "DMCA",
+      "blocks": [
+        {
+          "head": {
+            "title": "The takedown notice",
+            "summary": "The process begins with the copyright owner, or their agent, and runs through the service provider hosting the material. The first two steps take the material down and put the user who posted it on notice."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Notice to the service provider",
+              "text": "The owner of the copyright or their agent sends a takedown notice to the service provider's designated agent. The provider may be a search engine, an internet service provider, a website host, and so on."
+            },
+            {
+              "title": "Removal and notice to the user",
+              "text": "The service provider promptly removes or disables access to the material and takes reasonable steps to notify the user who posted it, whether a subscriber or any other person responsible."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmca-counter-notice",
+      "label": "Counter-Notice",
+      "group": "DMCA",
+      "blocks": [
+        {
+          "head": {
+            "title": "Counter-notice",
+            "summary": "A user who believes the material was removed by mistake has the option to respond. The counter-notice travels through the same service provider that received the original takedown."
+          }
+        },
+        {
+          "cards": [
+            {
+              "label": "Step 03",
+              "title": "User files a counter-notice",
+              "text": "The user sends a counter-notice to the service provider, stating under penalty of perjury a good-faith belief that the material was removed by mistake or misidentification, and consenting to the jurisdiction of a US federal court."
+            },
+            {
+              "label": "Step 04",
+              "title": "Provider passes it on",
+              "text": "The service provider must promptly send a copy of the counter-notice to the person who filed the original takedown notice."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmca-outcome",
+      "label": "Waiting Period & Outcome",
+      "group": "DMCA",
+      "blocks": [
+        {
+          "head": {
+            "title": "Waiting period & outcome",
+            "summary": "After the counter-notice has been forwarded, the service provider waits 10 to 14 business days. What happens next depends on whether the copyright owner goes to court in that time."
+          }
+        },
+        {
+          "cards": [
+            {
+              "label": "Step 05",
+              "title": "Owner files a suit",
+              "text": "The copyright owner may file a suit against the user during the waiting period and notify the service provider.",
+              "list": [
+                "The content stays down while the court proceedings are pending"
+              ]
+            },
+            {
+              "label": "No suit filed",
+              "title": "Material is reinstated",
+              "text": "If the copyright owner does not file a suit within that time, the service provider restores the material."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "dmca-repeat",
+      "label": "Repeat Infringement",
+      "group": "DMCA",
+      "blocks": [
+        {
+          "head": {
+            "title": "Repeat infringement & service provider action",
+            "summary": "Some users post protected material again and again. The DMCA expects service providers to deal with them by terminating their accounts in appropriate circumstances."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "Repeat-infringer policy",
+              "text": "To keep their safe-harbour protection, service providers must adopt and reasonably implement a policy for terminating repeat infringers."
+            },
+            {
+              "title": "Accounts terminated",
+              "text": "Under that policy, the provider may terminate the accounts of subscribers who repeatedly infringe."
+            },
+            {
+              "title": "Contact the DMCA agent",
+              "text": "Service providers register a designated DMCA agent with the US Copyright Office. That agent is where notices (and reports of repeat infringement) should be sent."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

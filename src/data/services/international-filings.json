@@ -1,0 +1,99 @@
+{
+  "docTitle": "International Filings | Biswajit Sarkar",
+  "title": "International Filings",
+  "intro": "We plan protection abroad for Indian businesses country by country, and act as the single point of contact in India for foreign companies and law firms.",
+  "topics": [
+    {
+      "id": "what-we-do",
+      "label": "What we do",
+      "blocks": [
+        {
+          "head": {
+            "title": "What we do",
+            "summary": "We use the international systems where they are efficient, and work with trusted associates in Europe, North America, the Middle East and South Asia."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "PCT applications",
+              "text": "One PCT application keeps your options open in more than 150 countries. We prepare it and help you decide which national phases are worth entering."
+            },
+            {
+              "title": "Madrid Protocol",
+              "text": "An Indian trademark can serve as the base for one international application covering the member countries you choose. We file it and respond to refusals from national offices."
+            },
+            {
+              "title": "Paris Convention filings",
+              "text": "If you file first in India, you can claim that date in other member countries for a limited period. We track these dates from the day of filing."
+            },
+            {
+              "title": "Filing strategy",
+              "text": "We look at where you sell, where your goods are made and where copying is a real risk, then recommend a filing plan in order of priority."
+            },
+            {
+              "title": "Foreign associates",
+              "text": "We instruct local attorneys, supervise their work and report to you, so your point of contact stays the same in every country."
+            },
+            {
+              "title": "Indian filings for foreign firms",
+              "text": "Overseas companies and law firms send us their Indian patent, trademark, design and copyright work, from first filing to enforcement."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "12 months",
+              "text": "Priority period for patents"
+            },
+            {
+              "value": "6 months",
+              "text": "Priority period for trademarks and designs"
+            },
+            {
+              "value": "315 clients",
+              "text": "Based outside India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-a-matter-progresses",
+      "label": "How a matter progresses",
+      "blocks": [
+        {
+          "head": {
+            "title": "How a matter progresses",
+            "summary": "The usual course of a matter in India, from first instructions to the final outcome."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Country plan",
+              "text": "We identify the markets that matter for sales, manufacture and enforcement, and set a budget and timetable for each."
+            },
+            {
+              "title": "First filing",
+              "text": "We secure a filing date in India first. It sets the priority date for the other countries."
+            },
+            {
+              "title": "International application",
+              "text": "Where efficient, we use a single application under the PCT or the Madrid Protocol instead of separate national filings."
+            },
+            {
+              "title": "National entry and examination",
+              "text": "PCT applications enter the national phase within 30 or 31 months of priority. Our associates handle local examination under our supervision."
+            },
+            {
+              "title": "Grant and renewals",
+              "text": "We collect the registrations, track every renewal and coordinate enforcement where infringement arises."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

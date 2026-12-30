@@ -1,0 +1,13 @@
+/* Tailwind CSS v4. Loaded once for the whole site from main.jsx.
+
+   This replaces the usual `@import "tailwindcss"` for two reasons:
+   - Preflight (Tailwind's reset) is left out, because it would restyle the existing pages.
+   - Utilities are not in a cascade layer. Page styles contain `* { margin: 0; padding: 0 }`,
+     which would override layered classes such as `p-4`. */
+@layer theme;
+@import 'tailwindcss/theme.css' layer(theme);
+@import 'tailwindcss/utilities.css' source('../');
+
+/* The site already has its own `.ring` class (Career, Clients, Highlights and others), so
+   Tailwind must not generate one. Sized versions such as `ring-2` still work. */
+@source not inline('ring');

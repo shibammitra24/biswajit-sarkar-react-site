@@ -1,0 +1,99 @@
+{
+  "docTitle": "Foreign Trade and Investment | Biswajit Sarkar",
+  "title": "Foreign Trade and Investment",
+  "intro": "Foreign companies entering India need to know how they may invest, how they may trade and how their intellectual property will be protected. We advise on all three together.",
+  "topics": [
+    {
+      "id": "what-we-do",
+      "label": "What we do",
+      "blocks": [
+        {
+          "head": {
+            "title": "What we do",
+            "summary": "Indian exporters rely on us to protect their trademarks in destination markets and to structure agreements with overseas buyers, distributors and partners."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "Market entry",
+              "text": "We help you choose between a subsidiary, a joint venture, an LLP, and a branch or liaison office, then handle incorporation and registrations."
+            },
+            {
+              "title": "Foreign investment",
+              "text": "We check whether an investment can proceed under the automatic route or needs government approval, and assist with the reporting that FEMA requires."
+            },
+            {
+              "title": "Cross-border agreements",
+              "text": "We draft and negotiate distribution, agency and supply agreements, with attention to governing law, payment and the protection of your intellectual property."
+            },
+            {
+              "title": "Import and export",
+              "text": "We advise traders on licences, restrictions and documentation, so that shipments and contracts stay within the law."
+            },
+            {
+              "title": "Customs and IP",
+              "text": "We file customs recordals for registered rights, keep them current and guide you when a consignment is detained."
+            },
+            {
+              "title": "Export brand protection",
+              "text": "An Indian registration does not protect an exporter abroad. We register trademarks in the markets where you sell, before you expand."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "Exchange control",
+              "text": "Foreign Exchange Management Act, 1999 (FEMA)"
+            },
+            {
+              "value": "Trade",
+              "text": "Foreign Trade (Development and Regulation) Act, 1992"
+            },
+            {
+              "value": "Investment",
+              "text": "Consolidated FDI Policy of India"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-a-matter-progresses",
+      "label": "How a matter progresses",
+      "blocks": [
+        {
+          "head": {
+            "title": "How a matter progresses",
+            "summary": "The usual course of a matter in India, from first instructions to the final outcome."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Route assessment",
+              "text": "We check the sector against India's FDI policy to confirm the route, any caps and any approval needed."
+            },
+            {
+              "title": "Choice of vehicle",
+              "text": "We advise on whether to enter through a subsidiary, a joint venture, an LLP, or a branch or liaison office."
+            },
+            {
+              "title": "Set-up and registrations",
+              "text": "We incorporate the entity and obtain the registrations needed to trade, including the Importer-Exporter Code and tax registrations."
+            },
+            {
+              "title": "FEMA reporting",
+              "text": "We file the required reports with the Reserve Bank of India, such as Form FC-GPR within 30 days of issuing shares."
+            },
+            {
+              "title": "Ongoing compliance",
+              "text": "We handle annual returns, cross-border contracts and the recordal of trademarks with Customs to stop counterfeit imports."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

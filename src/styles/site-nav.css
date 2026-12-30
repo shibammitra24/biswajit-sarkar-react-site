@@ -1,0 +1,746 @@
+/* ==========================================================================
+   Biswajit Sarkar — Shared Typography, Navbar & Top-to-Bottom Menu Drawer
+   Classic, clean, institutional styling across all pages
+   ========================================================================== */
+
+:root {
+  --font-sans: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --nav-navy: #133c6e;
+  --nav-ink: #111827;
+  --nav-accent: #1a5696;
+  --nav-border: rgba(19, 60, 110, 0.1);
+  --nav-h: 84px;
+  --logo-h: 60px; /* the logo in the header and in the footer */
+}
+
+/* ---------- CLEAN, READABLE TYPOGRAPHY (GLOBAL) ---------- */
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--font-sans) !important;
+  font-size: 17.5px;
+  line-height: 1.68;
+  color: #1f2937;
+}
+
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-sans);
+}
+
+/* Editorial serif accents reserved for primary display quotes & hero */
+.hero-phrase,
+.testimonial-quote {
+  font-family: var(--font-serif) !important;
+  letter-spacing: -0.015em;
+}
+
+.why-us-heading,
+.ip-feature-heading,
+.who-we-are-heading,
+.expertise-heading,
+.clients-heading,
+.testimonial-heading,
+.insights-heading,
+.location-heading,
+.cta-heading,
+.hero-title,
+.whyus-heading,
+.service-title,
+.tab-panel-title,
+.contact-title {
+  font-weight: 600 !important;
+  line-height: 1.15 !important;
+  letter-spacing: -0.02em;
+}
+
+.hero-phrase {
+  font-weight: 600 !important;
+  line-height: 1.1 !important;
+  letter-spacing: -0.015em !important;
+}
+
+.hero-desc {
+  font-size: clamp(15px, 1.12vw, 16.5px);
+  line-height: 1.68;
+  font-weight: 500;
+}
+
+.press-heading,
+.team-head h2,
+.ref-intro h2 {
+  font-weight: 500 !important;
+  letter-spacing: -0.015em !important;
+}
+
+.press-title {
+  font-size: 22px !important;
+  font-weight: 600 !important;
+  line-height: 1.32 !important;
+  letter-spacing: -0.01em !important;
+}
+
+.press-desc,
+.why-us-sub,
+.ip-feature-sub,
+.clients-sub,
+.cta-sub {
+  color: #2d3748;
+  line-height: 1.76;
+}
+
+.why-us-sub,
+.ip-feature-sub {
+  font-size: 18px !important;
+}
+
+.press-desc {
+  font-size: 16px !important;
+}
+
+.testimonial-quote {
+  font-weight: 400 !important;
+  font-style: italic;
+  font-size: clamp(21px, 2.3vw, 26px) !important;
+  line-height: 1.65 !important;
+}
+
+.insight-title {
+  font-size: 17px !important;
+  font-weight: 600 !important;
+  line-height: 1.42 !important;
+}
+
+.footer-blurb,
+.footer-col a,
+.footer-subscribe-desc {
+  font-size: 15px !important;
+  line-height: 1.68 !important;
+}
+
+/* Long-form readability for blogs, news, events, and landmark cases */
+.post-title {
+  font-size: clamp(30px, 3.4vw, 42px) !important;
+  font-weight: 600 !important;
+  text-transform: none !important;
+  line-height: 1.2 !important;
+  color: var(--nav-navy) !important;
+  letter-spacing: -0.015em !important;
+}
+
+.post-meta {
+  font-size: 14.5px !important;
+  color: #4b5563 !important;
+  margin-bottom: 24px !important;
+}
+
+.article h3 {
+  font-size: 22px !important;
+  font-weight: 600 !important;
+  text-decoration: none !important;
+  text-align: left !important;
+  color: var(--nav-navy) !important;
+  margin: 30px 0 12px !important;
+  line-height: 1.32 !important;
+}
+
+.article p,
+.article ul li,
+.article ul.plain li,
+.article-main p,
+.article-main li {
+  font-size: 17.5px !important;
+  line-height: 1.8 !important;
+  color: #1f2937 !important;
+  text-align: left !important;
+  hyphens: none !important;
+  -webkit-hyphens: none !important;
+}
+
+.article blockquote {
+  font-family: var(--font-serif) !important;
+  font-size: 18.5px !important;
+  line-height: 1.72 !important;
+}
+
+/* Service & inner page UI controls */
+.service-tab-btn,
+.tab,
+.client-tab,
+.insights-tab,
+.team-tab {
+  font-family: var(--font-sans) !important;
+}
+
+.stage-body p,
+.track-card p,
+.track-card ul,
+.service-list-copy p,
+.tab-panel-summary,
+.whyus-card p {
+  font-size: 16.5px !important;
+  line-height: 1.74 !important;
+}
+
+.field input,
+.field select,
+.field textarea {
+  font-family: var(--font-sans) !important;
+  font-size: 16.5px !important;
+}
+
+/* ---------- REDESIGNED NAVBAR (Clean White Bar, Centered Inset, Blue Controls) ---------- */
+.nav {
+  position: fixed !important;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1002 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 20px !important;
+  padding: 12px clamp(24px, 8vw, 120px) !important;
+  background: rgba(255, 255, 255, 0.96) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(19, 60, 110, 0.1) !important;
+  box-shadow: 0 2px 14px rgba(19, 60, 110, 0.05);
+  transition: background 0.3s ease, padding 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.nav.scrolled {
+  padding: 11px clamp(24px, 8vw, 120px) !important;
+  background: rgba(255, 255, 255, 0.98) !important;
+  box-shadow: 0 6px 24px rgba(19, 60, 110, 0.08) !important;
+}
+
+.nav.menu-open {
+  padding: 11px clamp(24px, 8vw, 120px) !important;
+  background: #ffffff !important;
+  border-bottom-color: rgba(19, 60, 110, 0.12) !important;
+  box-shadow: none !important;
+}
+
+/* Brand logo: completely clean, zero box/background/underline */
+.nav-logo {
+  position: relative;
+  z-index: 2;
+  display: inline-flex !important;
+  align-items: center;
+  text-decoration: none !important;
+  border-bottom: none !important;
+  flex-shrink: 0;
+  background: transparent !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+.nav:not(.scrolled) .nav-logo img,
+.nav-logo img,
+.nav.scrolled .nav-logo img,
+.nav.menu-open .nav-logo img {
+  filter: none !important;
+  display: block;
+  height: var(--logo-h) !important;
+  width: auto !important;
+}
+
+/* Right-side action cluster: Language Switcher & Menu Button */
+.nav-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 22px;
+  margin-left: auto;
+  background: transparent !important;
+  padding: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Language switcher: clean blue icon & label */
+body .nav .lang-switch {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  margin-left: 0 !important;
+}
+
+body .nav .lang-btn {
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 6px !important;
+  height: 32px !important;
+  padding: 0 10px !important;
+  border-radius: 4px !important;
+  font-family: var(--font-sans) !important;
+  font-size: 13.5px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  letter-spacing: 0.06em !important;
+  color: var(--nav-navy) !important;
+  background: transparent !important;
+  border: 1px solid rgba(19, 60, 110, 0.22) !important;
+  box-shadow: none !important;
+  transition: border-color 0.2s ease, opacity 0.2s ease, color 0.2s ease !important;
+}
+
+body .nav .lang-btn svg {
+  width: 16px !important;
+  height: 16px !important;
+  stroke: currentColor !important;
+  stroke-width: 1.9 !important;
+  flex-shrink: 0;
+}
+
+body .nav .lang-btn:hover {
+  background: transparent !important;
+  border-color: var(--nav-navy) !important;
+}
+
+/* Hamburger menu button: uppercase "MENU" + crisp 3-line SVG icon, zero background */
+.nav .nav-ham {
+  display: inline-flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: center !important;
+  gap: 10px !important;
+  width: auto !important;
+  height: 32px !important;
+  padding: 0 2px !important;
+  margin-left: 0 !important;
+  border: none !important;
+  border-radius: 0 !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  color: var(--nav-navy) !important;
+  font-family: 'Bricolage Grotesque', var(--font-sans) !important;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+  letter-spacing: -0.01em !important;
+  text-transform: none !important;
+  cursor: pointer;
+  white-space: nowrap;
+  -webkit-appearance: none;
+  appearance: none;
+  transition: color 0.2s ease, opacity 0.2s ease !important;
+}
+
+.nav .nav-ham:hover,
+.nav .nav-ham:active,
+.nav .nav-ham:focus-visible,
+.nav .nav-ham.is-open,
+.nav .nav-ham.is-open:hover {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  opacity: 0.72;
+}
+
+.nav .nav-ham:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+  border-radius: 3px !important;
+}
+
+/* Override any legacy ".nav-ham span" rules completely */
+.nav .nav-ham span {
+  display: inline-block !important;
+  width: auto !important;
+  height: auto !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  border-radius: 0 !important;
+  line-height: 1 !important;
+}
+
+.nav .nav-ham-svg {
+  display: block;
+  width: 24px;
+  height: 22px;
+  flex-shrink: 0;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.75;
+  stroke-linecap: round;
+  background: transparent !important;
+}
+
+.nav .nav-ham-svg line {
+  transform-box: fill-box;
+  transform-origin: center;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.2s ease;
+}
+
+.nav .nav-ham.is-open .nav-ham-svg .ham-top {
+  transform: translateY(6px) rotate(45deg);
+}
+
+.nav .nav-ham.is-open .nav-ham-svg .ham-mid {
+  opacity: 0;
+  transform: scaleX(0);
+}
+
+.nav .nav-ham.is-open .nav-ham-svg .ham-bot {
+  transform: translateY(-6px) rotate(-45deg);
+}
+
+.nav .nav-ham-text {
+  display: inline-block !important;
+  line-height: 1 !important;
+  background: transparent !important;
+}
+
+/* ---------- NAV MENU ---------- */
+/* It opens as a circle that grows out of the menu button: first orange (the background of .sidebar),
+   then blue (::before), then white (::after). The names rise into place while their lines are drawn. */
+.sidebar-overlay {
+  position: fixed !important;
+  inset: 0 !important;
+  z-index: 1000 !important;
+  background: rgba(12, 26, 48, 0.38) !important;
+  backdrop-filter: blur(3px) !important;
+  -webkit-backdrop-filter: blur(3px) !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+  transition: opacity 0.36s ease !important;
+}
+
+.sidebar-overlay.open {
+  opacity: 1 !important;
+  pointer-events: auto !important;
+}
+
+.sidebar {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  max-width: none !important;
+  height: auto !important;
+  max-height: 100vh !important;
+  max-height: 100dvh !important;
+  overflow-y: auto !important;
+  z-index: 1001 !important;
+  --reveal-from: circle(0 at calc(100% - clamp(24px, 8vw, 120px) - 12px) 42px); /* the menu button */
+  --reveal-to: circle(142% at calc(100% - clamp(24px, 8vw, 120px) - 12px) 42px);
+  background: #ff7a30 !important;
+  padding: 104px 42px 44px !important;
+  border-bottom: 1px solid rgba(15, 36, 64, 0.14) !important;
+  box-shadow: 0 24px 60px rgba(15, 36, 64, 0.16) !important;
+  visibility: hidden !important;
+  clip-path: var(--reveal-from) !important;
+  transform: none !important;
+  pointer-events: none !important;
+  transition:
+    clip-path 0.4s cubic-bezier(0.5, 0, 0.3, 1),
+    background-color 0s linear 0.4s,
+    visibility 0s linear 0.4s !important;
+}
+
+.sidebar.open {
+  visibility: visible !important;
+  clip-path: var(--reveal-to) !important;
+  background: #fff !important; /* once the white circle has covered it, also below the first screen */
+  pointer-events: auto !important;
+  transition:
+    clip-path 0.65s cubic-bezier(0.5, 0, 0.2, 1),
+    background-color 0s linear 0.8s,
+    visibility 0s !important;
+}
+
+.sidebar::before,
+.sidebar::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  clip-path: var(--reveal-from);
+  transition: clip-path 0s linear 0.4s;
+}
+
+.sidebar::before {
+  background: #a5cbfc;
+}
+
+.sidebar::after {
+  background: #fff;
+}
+
+.sidebar.open::before,
+.sidebar.open::after {
+  clip-path: var(--reveal-to);
+  transition: clip-path 0.65s 0.08s cubic-bezier(0.5, 0, 0.2, 1);
+}
+
+.sidebar.open::after {
+  transition-delay: 0.16s;
+}
+
+.menu-grid {
+  position: relative;
+  z-index: 1; /* above the coloured circles */
+  max-width: 1180px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 0.9fr 1.5fr 0.9fr;
+  gap: 36px 56px;
+  align-items: start;
+}
+
+.sidebar-group {
+  margin-bottom: 0 !important;
+}
+
+.sidebar-group-title {
+  font-family: var(--font-sans) !important;
+  font-size: 17px !important;
+  letter-spacing: 0 !important;
+  text-transform: none !important;
+  color: #3a5478 !important;
+  font-weight: 600 !important;
+  margin-bottom: 14px !important;
+  padding-bottom: 10px !important;
+  border-bottom: 1px solid rgba(19, 60, 110, 0.12) !important;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.sidebar.open .sidebar-group-title {
+  opacity: 1;
+  transition: opacity 0.4s calc(var(--d, 0) * 35ms + 300ms) ease;
+}
+
+.sidebar-links-col {
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-services-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 28px;
+}
+
+.sidebar-link {
+  position: relative;
+  display: flex !important;
+  align-items: center;
+  justify-content: space-between;
+  font-family: 'Bricolage Grotesque', var(--font-sans) !important;
+  font-size: 20px !important;
+  font-weight: 700 !important;
+  line-height: 1.25;
+  letter-spacing: -0.015em;
+  color: #0a1f3d !important;
+  text-decoration: none;
+  padding: 11px 0 !important;
+  border-bottom: 1px solid transparent !important; /* room for the line, which is drawn below */
+  cursor: pointer;
+  transition: color 0.2s ease !important;
+}
+
+/* The name comes up from behind its line: the part still below the line is cut off. */
+.sidebar-link-text {
+  clip-path: inset(-10% 0 100% 0);
+  transform: translateY(100%);
+  transition:
+    clip-path 0s linear 0.4s,
+    transform 0s linear 0.4s;
+}
+
+.sidebar.open .sidebar-link-text {
+  clip-path: inset(-10% 0 -20% 0);
+  transform: none;
+  transition:
+    clip-path 0.5s cubic-bezier(0.22, 1, 0.36, 1),
+    transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  transition-delay: calc(var(--d, 0) * 35ms + 280ms);
+}
+
+.sidebar-link::before {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: -1px;
+  left: 0;
+  height: 1px;
+  background: rgba(19, 60, 110, 0.12);
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0s linear 0.4s;
+}
+
+.sidebar.open .sidebar-link::before {
+  transform: none;
+  transition: transform 0.5s calc(var(--d, 0) * 35ms + 240ms) cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* An orange line under the link that is pointed at, and under the current page. */
+.sidebar-link::after {
+  content: '';
+  position: absolute;
+  right: 0;
+  bottom: -2px;
+  left: 0;
+  height: 3px;
+  background: #ff7a30;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.sidebar-link:hover::after,
+.sidebar-link:focus-visible::after,
+.sidebar.open .sidebar-link.current::after {
+  transform: none;
+}
+
+.sidebar.open .sidebar-link.current::after {
+  transition-delay: 0.75s; /* the last touch of the opening */
+}
+
+.sidebar-group--main .sidebar-link {
+  font-size: 30px !important;
+  letter-spacing: -0.03em;
+  padding: 9px 0 !important;
+}
+
+body.sidebar-lock {
+  overflow: hidden;
+}
+
+/* ---------- RESPONSIVE ---------- */
+/* Long German and French names need smaller links in the three columns. */
+@media (min-width: 961px) and (max-width: 1240px) {
+  .sidebar-services-grid .sidebar-link,
+  .sidebar-group:last-child .sidebar-link {
+    font-size: 18px !important;
+  }
+}
+
+@media (max-width: 960px) {
+  .nav,
+  body.nav-hero-gradient .nav:not(.scrolled):not(.menu-open),
+  .nav.scrolled,
+  .nav.menu-open {
+    padding: 12px 24px !important;
+  }
+
+  .sidebar {
+    --reveal-from: circle(0 at calc(100% - 36px) 32px);
+    --reveal-to: circle(142% at calc(100% - 36px) 32px);
+    padding: 100px 24px 34px !important;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 28px 32px;
+  }
+
+  .sidebar-group--services {
+    grid-column: 1 / -1;
+    order: 2;
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --nav-h: 64px;
+    --logo-h: 42px;
+  }
+
+  .nav,
+  body.nav-hero-gradient .nav:not(.scrolled):not(.menu-open),
+  .nav.scrolled,
+  .nav.menu-open {
+    padding: 11px 18px !important;
+  }
+
+  .nav-logo {
+    padding: 0;
+  }
+
+  .nav-actions {
+    gap: 14px;
+  }
+
+  body .nav .lang-btn {
+    height: 32px !important;
+    font-size: 13px !important;
+  }
+
+  .nav .nav-ham {
+    font-size: 16px !important;
+  }
+
+  .sidebar {
+    padding: 76px 18px 28px !important;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .sidebar-group--services {
+    order: 0;
+  }
+
+  .sidebar-services-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar-group--main .sidebar-link {
+    font-size: 26px !important;
+  }
+
+  .article {
+    padding: 22px 18px 34px !important;
+  }
+
+  .article p,
+  .article ul li,
+  .article ul.plain li {
+    font-size: 16px !important;
+  }
+}
+
+/* Small phones: the menu button shows only its icon, so that the logo keeps its size. */
+@media (max-width: 389px) {
+  :root {
+    --logo-h: 38px;
+  }
+  .nav {
+    gap: 10px !important;
+  }
+  .nav .nav-ham .nav-ham-text {
+    display: none !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sidebar,
+  .sidebar.open,
+  .sidebar-overlay,
+  .nav-ham-svg line,
+  .sidebar :is(.sidebar-group-title, .sidebar-link, .sidebar-link-text),
+  .sidebar::before,
+  .sidebar::after,
+  .sidebar .sidebar-link::before,
+  .sidebar .sidebar-link::after {
+    transition: none !important;
+  }
+}

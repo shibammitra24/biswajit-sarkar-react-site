@@ -1,0 +1,151 @@
+{
+  "docTitle": "Fashion Law | Biswajit Sarkar",
+  "title": "Fashion Law",
+  "intro": "We help designers, labels, retailers and weavers' associations protect a collection, from the designs before a launch to the removal of counterfeits after it.",
+  "topics": [
+    {
+      "id": "what-we-do",
+      "label": "What we do",
+      "blocks": [
+        {
+          "head": {
+            "title": "What we do",
+            "summary": "A collection may be protected by several rights at once: registered designs for shapes and patterns, copyright in prints, trademarks for names and logos, and geographical indications for traditional textiles."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "Design registration",
+              "text": "We register the appearance of garments, accessories, footwear and jewellery under the Designs Act, 2000, before they reach the market."
+            },
+            {
+              "title": "Brands and trade dress",
+              "text": "We protect labels, logos and distinctive packaging, from filing to enforcement."
+            },
+            {
+              "title": "Prints and artwork",
+              "text": "We register copyright in textile prints, embroidery designs and other original artwork."
+            },
+            {
+              "title": "Traditional textiles",
+              "text": "We register geographical indications for textiles known by the name of their region, and guide weavers and producers on using the name."
+            },
+            {
+              "title": "Supply, retail and influencers",
+              "text": "We draft manufacturing, confidentiality, franchise and online sales agreements, and influencer agreements that comply with advertising law."
+            },
+            {
+              "title": "Action against counterfeits",
+              "text": "We have counterfeit listings removed, organise enforcement raids and record rights with Customs so that fake goods can be seized."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-a-matter-progresses",
+      "label": "How a matter progresses",
+      "blocks": [
+        {
+          "head": {
+            "title": "How a matter progresses",
+            "summary": "The usual course of a matter in India, from first instructions to the final outcome."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Collection review",
+              "text": "We review the collection, brand and supply chain to identify which designs, prints and names need protection."
+            },
+            {
+              "title": "Protection before launch",
+              "text": "We file design and trademark applications before a show, lookbook or launch makes the designs public."
+            },
+            {
+              "title": "Supply agreements",
+              "text": "We put manufacturing, sourcing and licensing agreements in place that keep ownership with the label."
+            },
+            {
+              "title": "Launch and marketing",
+              "text": "We review influencer and endorsement agreements, advertising claims and product labelling."
+            },
+            {
+              "title": "Enforcement",
+              "text": "We remove counterfeit listings, act against copies in court and record rights with Customs."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion-law",
+      "label": "Fashion Law in India",
+      "blocks": [
+        {
+          "head": {
+            "title": "Fashion Law in India",
+            "summary": "Fashion law, often called apparel law, is a developing legal field covering every stage of a garment's life cycle, from design to brand protection. It serves a rapidly growing industry whose creations are protected under several IP laws, including trademark, copyright, design and patent law."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "Innovation is the key",
+              "text": "Innovation and new ideas lie at the heart of fashion, which makes IP protection in the creation and marketing of fashion products extremely important."
+            },
+            {
+              "title": "Licensing and royalties",
+              "text": "IP owners earn money by licensing or assigning their rights to third parties and collecting royalties. Licensing helps bring fashion IP to market commercially."
+            },
+            {
+              "title": "Copyright",
+              "text": "Copyright protects original literary and artistic works. In fashion, it covers the creative element of a design rather than its practical function: a print pattern can be protected by copyright, but the garment as a useful article cannot."
+            },
+            {
+              "title": "Copyright and design are intertwined",
+              "text": "Section 15 of the Copyright Act governs designs that are registered, or capable of registration, under the Designs Act, 2000. Copyright does not subsist in a registered design, and for a registrable design that is not registered, copyright ends once the article has been reproduced more than 50 times by an industrial process, which is why copyright and design protection are so closely intertwined."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "fashion-ip",
+      "label": "IP in Fashion",
+      "blocks": [
+        {
+          "head": {
+            "title": "IP protection in fashion",
+            "summary": "Design, trademark and patent law each protect a different layer of a fashion product, and the industry leans on them in very different measures. As it evolves, so does the need for newer and better laws."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Design",
+              "text": "The Designs Act protects the shape, pattern, ornamentation and colour combinations applied to a product, provided the design is registered under the Designs Act, 2000. A registered design is protected for ten years, extendable by five. Infringement remedies under the Act apply only to registered designs, though a passing-off action may still be possible for an unregistered one. Copyright gives unregistered designs only limited protection, which ends once the article has been industrially reproduced more than 50 times."
+            },
+            {
+              "title": "Trademark",
+              "text": "Logos, names, slogans and symbols are protected as trademarks, and together they make up fashion brands. Because fashion patents are hard to obtain, fashion companies rely heavily on trademark protection to preserve their brands. A strong fashion trademark does three things: it catches the consumer's eye, it builds a revenue-generating brand, and it gives the business a competitive edge in the market."
+            },
+            {
+              "title": "Registering the brand",
+              "text": "To stand out in a crowded market, brand owners create products in a distinctive style or sell them in distinctive ways. Registering their brand names, logos and signs under trademark law is what lets them protect that identity."
+            },
+            {
+              "title": "Patent",
+              "text": "To be patented, a creation must be new, inventive and capable of industrial application. Patents are less common in fashion: trends change quickly, and the cost of obtaining one is rarely worthwhile unless the innovation will be used year after year. Where it is, a patent gives the company or creator exclusive rights over the invention."
+            },
+            {
+              "title": "The need for newer laws",
+              "text": "India still lags behind countries such as France and the USA in regulating fashion. The rise of social media and online shopping has created a need for more comprehensive fashion laws. It remains a niche area, but the current laws could be amended to regulate fashion more fully."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

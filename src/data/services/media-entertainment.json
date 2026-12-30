@@ -1,0 +1,103 @@
+{
+  "docTitle": "Media and Entertainment Law | Biswajit Sarkar",
+  "title": "Media and Entertainment Law",
+  "intro": "We help producers, studios, labels, publishers, creators and platforms acquire the rights in a work, document them and use them, from the first draft of a script to release and distribution.",
+  "topics": [
+    {
+      "id": "what-we-do",
+      "label": "What we do",
+      "blocks": [
+        {
+          "head": {
+            "title": "What we do",
+            "summary": "This work draws on our experience in copyright and trademark law."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "Chain of title and clearances",
+              "text": "We trace each right in the script, music, footage and title to its source, and obtain a written assignment or licence where a link is missing."
+            },
+            {
+              "title": "Production and distribution",
+              "text": "We draft agreements that set out who pays for what, who owns the finished work, how revenue is shared and where the work may be shown."
+            },
+            {
+              "title": "Music licensing",
+              "text": "One song can involve a composer, a lyricist, a publisher, a label and a performer. We advise on synchronisation, publishing, recording and performance licences."
+            },
+            {
+              "title": "Talent and creator agreements",
+              "text": "We draft agreements with writers, directors, artists and influencers that fix credit, payment and ownership at the start."
+            },
+            {
+              "title": "OTT and broadcasting compliance",
+              "text": "We guide producers and platforms through classification, codes of ethics and grievance redressal under the IT Rules, 2021, and certification for cinema release."
+            },
+            {
+              "title": "Anti-piracy",
+              "text": "We apply for injunctions before release and website-blocking orders, and send takedown requests to platforms."
+            },
+            {
+              "title": "Personality rights",
+              "text": "We act for public figures and performers against unauthorised commercial use of their name, image, voice and likeness, including copies made with AI tools."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "Copyright law",
+              "text": "Copyright Act, 1957"
+            },
+            {
+              "value": "Film",
+              "text": "Cinematograph Act, 1952, as amended in 2023"
+            },
+            {
+              "value": "60 years",
+              "text": "Copyright term for films and sound recordings, from publication"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-a-matter-progresses",
+      "label": "How a matter progresses",
+      "blocks": [
+        {
+          "head": {
+            "title": "How a matter progresses",
+            "summary": "The usual course of a matter in India, from first instructions to the final outcome."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Rights mapping",
+              "text": "We identify every right in the project, from the story and script to music, performances, footage and the title."
+            },
+            {
+              "title": "Clearance",
+              "text": "We secure written assignments and licences, and check that no third-party right stands in the way of release."
+            },
+            {
+              "title": "Agreements",
+              "text": "We draft and negotiate production, financing, distribution, music and talent agreements."
+            },
+            {
+              "title": "Release compliance",
+              "text": "We guide certification by the CBFC for cinemas, or classification and the code of ethics for OTT platforms."
+            },
+            {
+              "title": "Protection",
+              "text": "We seek injunctions, website-blocking orders and platform takedowns to stop piracy and misuse."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,99 @@
+{
+  "docTitle": "Mergers and Acquisitions | Biswajit Sarkar",
+  "title": "Mergers and Acquisitions",
+  "intro": "We advise buyers, sellers and investors, in India and abroad, on share and business acquisitions, mergers and demergers by scheme, joint ventures and strategic investments.",
+  "topics": [
+    {
+      "id": "what-we-do",
+      "label": "What we do",
+      "blocks": [
+        {
+          "head": {
+            "title": "What we do",
+            "summary": "In many transactions the most valuable assets are brands, patents, software and know-how. We make sure they are properly identified, owned and transferred."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "Deal structuring",
+              "text": "We compare a share purchase, a business purchase, a slump sale and a scheme for tax, cost and approvals, and recommend the one that suits."
+            },
+            {
+              "title": "Due diligence",
+              "text": "We review the target's records, contracts, licences, disputes and intellectual property, and report the risks in plain language before signing."
+            },
+            {
+              "title": "Transaction documents",
+              "text": "We prepare and negotiate term sheets, share purchase, shareholders' and business transfer agreements, with the warranties and indemnities each deal needs."
+            },
+            {
+              "title": "Schemes before the NCLT",
+              "text": "We guide mergers, amalgamations and demergers through the National Company Law Tribunal, and use the fast-track route where the conditions are met."
+            },
+            {
+              "title": "Approvals and cross-border deals",
+              "text": "We file with the Competition Commission of India and the Reserve Bank of India, and handle approvals under FEMA."
+            },
+            {
+              "title": "IP transfer",
+              "text": "We prepare the assignments of trademarks and patents and record them with the registries, so the buyer holds the rights it paid for."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "Company law",
+              "text": "Companies Act, 2013, sections 230 to 234"
+            },
+            {
+              "value": "Merger control",
+              "text": "Competition Act, 2002"
+            },
+            {
+              "value": "Cross-border",
+              "text": "FEMA and the Cross Border Merger Regulations, 2018"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-a-matter-progresses",
+      "label": "How a matter progresses",
+      "blocks": [
+        {
+          "head": {
+            "title": "How a matter progresses",
+            "summary": "The usual course of a matter in India, from first instructions to the final outcome."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Structuring",
+              "text": "We recommend the structure that suits the commercial, tax and regulatory position."
+            },
+            {
+              "title": "Due diligence",
+              "text": "We review corporate records, contracts, licences, disputes and intellectual property, and report the risks."
+            },
+            {
+              "title": "Documents",
+              "text": "We draft and negotiate the transaction documents, including warranties, indemnities and conditions."
+            },
+            {
+              "title": "Approvals",
+              "text": "We obtain the approvals the deal needs, which may include shareholders, the NCLT, the Competition Commission and the RBI."
+            },
+            {
+              "title": "Closing and integration",
+              "text": "We manage closing, record the transfer of intellectual property and bring contracts and compliance into the buyer's business."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

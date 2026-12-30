@@ -1,0 +1,908 @@
+{
+  "docTitle": "Corporate Law Services | Biswajit Sarkar",
+  "title": "Corporate Law Services",
+  "intro": "Corporate law governs companies and other business organisations, and the relationships between their shareholders, directors, employees, creditors, consumers and the wider business community.",
+  "topics": [
+    {
+      "id": "corporate-overview",
+      "label": "Company Law Overview",
+      "blocks": [
+        {
+          "head": {
+            "title": "What company law covers, and how India fits in",
+            "summary": "Company law concerns companies and other business organisations. Corporate law is the broader field covering the relationships between shareholders, directors, employees, creditors, consumers and the business community as a whole. Its starting point is that a company is a separate legal person, created by law, with perpetual succession."
+          }
+        },
+        {
+          "subhead": "Forms of business entity"
+        },
+        {
+          "note": "Different countries recognise various forms of business entity, such as:"
+        },
+        {
+          "points": [
+            {
+              "title": "Company limited by guarantee",
+              "text": "Usually formed for non-commercial purposes. Members undertake to contribute a set amount if the company is wound up."
+            },
+            {
+              "title": "Company limited by shares",
+              "text": "Each shareholder's liability is limited to any amount unpaid on their shares."
+            },
+            {
+              "title": "Unlimited company",
+              "text": "It may or may not have share capital, and its members' liability is not limited if the company is wound up."
+            }
+          ]
+        },
+        {
+          "subhead": "Indian overview"
+        },
+        {
+          "note": "India has a liberalised economy, sustained growth and an established judicial system, and is a member of the WTO. Foreign investment is now permitted in most sectors."
+        },
+        {
+          "cards": [
+            {
+              "label": "Automatic route",
+              "title": "Foreign investment without prior approval",
+              "text": "In most sectors, foreign investment of up to 100% is permitted under the automatic route: no prior government approval is needed, and the investment is simply reported to the Reserve Bank of India.",
+              "list": [
+                "A limited number of sectors still need government approval or have caps on foreign shareholding",
+                "Units in Special Economic Zones (SEZs) and export-oriented units (EOUs) have their own approval and incentive framework"
+              ]
+            },
+            {
+              "label": "The corporate lawyer",
+              "title": "Advising on rights and responsibilities",
+              "text": "Corporate law covers the legal and external affairs of a business, such as mergers and acquisitions (M&A), and how shareholders, stakeholders, consumers and other parties deal with one another through corporate governance and commercial transactions.",
+              "list": [
+                "A company or partnership may engage a corporate lawyer to represent it and advise on its legal rights and responsibilities",
+                "Corporate lawyers work in law firms of every size, in-house, or for regulators such as SEBI, IRDAI and the RBI"
+              ]
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "Up to 100%",
+              "text": "foreign investment permitted under the automatic route in most sectors"
+            },
+            {
+              "value": "WTO",
+              "text": "India is a member and permits foreign investment in most sectors"
+            },
+            {
+              "value": "SEBI, IRDAI, RBI",
+              "text": "key regulators that corporate lawyers deal with"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "corporate-nclt",
+      "label": "NCLT",
+      "blocks": [
+        {
+          "head": {
+            "title": "National Company Law Tribunal (NCLT)",
+            "summary": "The NCLT is a quasi-judicial body that decides civil corporate disputes under the Companies Act, 2013 and insolvency cases under the Insolvency and Bankruptcy Code, 2016. In 2016 it took over the work of the former Company Law Board. It is not bound by the Code of Civil Procedure; it follows the principles of natural justice and its own rules of procedure."
+          }
+        },
+        {
+          "subhead": "Where the tribunal has jurisdiction"
+        },
+        {
+          "points": [
+            {
+              "title": "Companies registered by fraud",
+              "text": "Under section 7(7) of the Companies Act, 2013, where a company was incorporated by furnishing false information or by fraud, the NCLT may pass orders against it, including directing that its name be removed from the register or that it be wound up."
+            },
+            {
+              "title": "Investigating a company",
+              "text": "Under section 213, the NCLT can order an investigation into a company's affairs on an application by at least 100 members or members holding a tenth of the voting power, or by any other person where there are circumstances suggesting fraud or mismanagement."
+            },
+            {
+              "title": "Oppression and mismanagement",
+              "text": "Members may apply to the NCLT for relief where a company's affairs are conducted in a manner oppressive to them or prejudicial to the company, under sections 241 to 244 of the Companies Act, 2013."
+            },
+            {
+              "title": "Class action suits",
+              "text": "Section 245 lets members or depositors bring a class action against a company and its directors, auditors or advisers where the company's affairs are conducted in a way prejudicial to them. Banking companies are excluded."
+            },
+            {
+              "title": "Converting a public company into a private company",
+              "text": "Since the 2019 amendment, conversion of a public company into a private company under section 14 is approved by the Regional Director, on behalf of the Central Government, rather than the NCLT. Under section 459, conditions may be attached to the approval."
+            },
+            {
+              "title": "Insolvency and bankruptcy",
+              "text": "The NCLT is the adjudicating authority for corporate insolvency under the Insolvency and Bankruptcy Code, 2016, hearing applications from financial and operational creditors and from companies themselves. It sits in benches across India."
+            }
+          ]
+        },
+        {
+          "subhead": "Appeal to the NCLAT"
+        },
+        {
+          "note": "An order of the NCLT may be appealed to the National Company Law Appellate Tribunal (NCLAT), and from there to the Supreme Court on questions of law."
+        },
+        {
+          "facts": [
+            {
+              "value": "45 days",
+              "text": "to file an appeal from the date a copy of the NCLT's order is made available, extendable by up to 45 more days for sufficient cause"
+            },
+            {
+              "value": "6 months",
+              "text": "within which the NCLAT should endeavour to decide the appeal"
+            },
+            {
+              "value": "Supreme Court",
+              "text": "further appeal from an NCLAT order on a question of law"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "corporate-management",
+      "label": "Company Management",
+      "blocks": [
+        {
+          "head": {
+            "title": "Management of a company in India",
+            "summary": "A clear management structure lets a company divide responsibilities among its members and employees. Shareholders, directors, managers and officers together make up its organisational hierarchy. Here is how each of them functions."
+          }
+        },
+        {
+          "subhead": "The organisational hierarchy"
+        },
+        {
+          "steps": [
+            {
+              "title": "Shareholders",
+              "text": "Shareholders own the company and share in its profits. They elect the board, approve key decisions in general meetings and hold the management to account."
+            },
+            {
+              "title": "Board of directors",
+              "text": "Shareholders elect the board of directors to direct the company's affairs on their behalf. The Companies Act, 2013 sets a minimum number of directors (see below)."
+            },
+            {
+              "title": "Managing director",
+              "text": "The board may appoint a Managing Director, entrusted with substantial powers of management. With the board, the managing director appoints senior managers and other officers."
+            },
+            {
+              "title": "Officers",
+              "text": "The board appoints the officers who hold key positions of responsibility. The most common are set out below."
+            },
+            {
+              "title": "Managers",
+              "text": "Each manager is responsible for an area of work, meeting deadlines and making sure the teams under them perform, and reports to the officers or senior managers of their division. Many also manage resources such as people, budgets and equipment."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "3",
+              "text": "minimum number of directors for a public company"
+            },
+            {
+              "value": "2",
+              "text": "minimum number of directors for a private company"
+            },
+            {
+              "value": "1",
+              "text": "director is enough for a One Person Company"
+            }
+          ]
+        },
+        {
+          "subhead": "Common officer positions"
+        },
+        {
+          "points": [
+            {
+              "title": "Chief Executive Officer (CEO)",
+              "text": "The most senior executive, responsible for major decisions and the company's day-to-day operations."
+            },
+            {
+              "title": "Chief Operating Officer (COO)",
+              "text": "Usually second to the CEO, responsible for running the company's business operations."
+            },
+            {
+              "title": "Chief Financial Officer (CFO)",
+              "text": "The senior finance executive, responsible for financial planning, raising funds, accounting and reporting."
+            },
+            {
+              "title": "Chief Marketing Officer (CMO)",
+              "text": "The senior marketing executive, responsible for the company's brand, advertising and marketing campaigns."
+            },
+            {
+              "title": "Company Secretary (CS)",
+              "text": "A key managerial officer required in listed and larger companies, responsible for statutory compliance, board procedure and filings."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "corporate-governance",
+      "label": "Corporate Governance",
+      "blocks": [
+        {
+          "head": {
+            "title": "Corporate governance",
+            "summary": "Corporate governance is the system of rules, practices and processes by which a company is directed and controlled. It balances the interests of shareholders, management, customers, lenders, regulators and the wider community."
+          }
+        },
+        {
+          "note": "In India, the framework is set by the Ministry of Corporate Affairs (MCA), through the Companies Act, 2013, and the Securities and Exchange Board of India (SEBI). For listed companies, SEBI's Listing Obligations and Disclosure Requirements (LODR) Regulations, 2015 replaced the former Clause 49 of the Listing Agreement."
+        },
+        {
+          "facts": [
+            {
+              "value": "MCA",
+              "text": "administers the Companies Act, 2013"
+            },
+            {
+              "value": "SEBI",
+              "text": "regulates the governance of listed companies"
+            },
+            {
+              "value": "LODR 2015",
+              "text": "the SEBI regulations that replaced Clause 49 of the Listing Agreement"
+            }
+          ]
+        },
+        {
+          "subhead": "Why governance matters"
+        },
+        {
+          "points": [
+            {
+              "title": "Compliance and risk mitigation",
+              "text": "A well-governed company complies with the law and has mechanisms in place to identify and manage risk."
+            },
+            {
+              "title": "Increases shareholder value",
+              "text": "Good governance builds investor confidence and supports a company's valuation. A single unlawful act can damage that confidence, which is why governance must be the backbone of any company."
+            },
+            {
+              "title": "Better organisational efficiency",
+              "text": "Sound governance helps a company use its resources and strategy well and strengthens its position against competitors, especially as frauds and malpractice draw closer scrutiny."
+            },
+            {
+              "title": "Important in M&A deals",
+              "text": "In mergers and acquisitions, governance often separates a good deal from a bad one; buyers and investors value companies with strong governance in place."
+            }
+          ]
+        },
+        {
+          "note": "Corporate governance is vital to a company's growth. Weak governance erodes investor trust and reputation and can lead to serious financial harm. There is no one-size-fits-all framework: it must be designed for the company and its industry."
+        }
+      ]
+    },
+    {
+      "id": "corporate-foreign-collaboration",
+      "label": "Foreign Collaboration",
+      "blocks": [
+        {
+          "head": {
+            "title": "Foreign collaboration in India",
+            "summary": "Collaboration between foreign and Indian businesses is common and is a typical route for multinationals into Indian industry. It takes the form of collaboration agreements covering investment, transfer of technology, supply of components and licensing of brand names."
+          }
+        },
+        {
+          "subhead": "Two forms of collaboration"
+        },
+        {
+          "cards": [
+            {
+              "label": "Financial",
+              "title": "Equity investment",
+              "text": "Foreign equity investment follows India's FDI policy. Under the automatic route it needs no prior approval and is reported to the Reserve Bank of India; under the government route it needs approval from the ministry concerned."
+            },
+            {
+              "label": "Technical",
+              "title": "Technology transfer and licensing",
+              "text": "Technology transfer, know-how and trademark licensing agreements are generally permitted under the automatic route. Royalty payments abroad are governed by FEMA and the RBI's rules on current-account transactions."
+            }
+          ]
+        },
+        {
+          "note": "Foreign-owned businesses must comply with India's industrial and FDI policy in the same way as Indian businesses, and are generally treated on an equal footing with them."
+        },
+        {
+          "subhead": "From FERA to FEMA"
+        },
+        {
+          "cards": [
+            {
+              "label": "1973",
+              "title": "Foreign Exchange Regulation Act (FERA)",
+              "text": "Regulated foreign exchange through strict controls.",
+              "list": [
+                "Contraventions were criminal offences",
+                "The burden of proof lay on the accused"
+              ]
+            },
+            {
+              "label": "1999",
+              "title": "Foreign Exchange Management Act (FEMA)",
+              "text": "Replaced FERA from 1 June 2000, with the aim of facilitating trade and payments and managing foreign exchange.",
+              "list": [
+                "Contraventions are civil, punishable by monetary penalties",
+                "Civil imprisonment can follow only if a penalty is not paid"
+              ]
+            }
+          ]
+        },
+        {
+          "note": "A foreign company does not need an Indian joint-venture partner: it may invest through a wholly owned subsidiary where the sector rules allow. Investment above sectoral caps, or in sectors under the government route, needs prior government approval."
+        },
+        {
+          "subhead": "From the FIPB to the Foreign Investment Facilitation Portal"
+        },
+        {
+          "note": "The Foreign Investment Promotion Board (FIPB), which used to process FDI proposals, was abolished in 2017. Proposals that need government approval are now filed on the Foreign Investment Facilitation Portal, administered by the Department for Promotion of Industry and Internal Trade (DPIIT), and sent to the ministry concerned. The portal provides:"
+        },
+        {
+          "points": [
+            {
+              "title": "Single-window filing",
+              "text": "Proposals are filed online and routed to the competent ministry or department."
+            },
+            {
+              "title": "Time-bound processing",
+              "text": "Proposals are to be decided within set time limits under a standard operating procedure."
+            },
+            {
+              "title": "Tracking",
+              "text": "Applicants can follow the status of their proposal online."
+            }
+          ]
+        },
+        {
+          "note": "Foreign collaboration has helped Indian industry diversify beyond consumer goods into steel, engineering, petroleum refining, technology and many other sectors."
+        }
+      ]
+    },
+    {
+      "id": "corporate-fdi",
+      "label": "Foreign Direct Investment",
+      "blocks": [
+        {
+          "head": {
+            "title": "Foreign Direct Investment (FDI)",
+            "summary": "FDI is a major source of non-debt finance and has contributed significantly to India's economic growth. Foreign companies invest in India for its market, skilled workforce and investment incentives; India gains capital, technology and jobs."
+          }
+        },
+        {
+          "note": "Successive reforms have opened more sectors to foreign investment, including higher limits in areas such as defence and insurance."
+        },
+        {
+          "subhead": "Routes for foreign investment"
+        },
+        {
+          "cards": [
+            {
+              "label": "Route 1",
+              "title": "Automatic route",
+              "text": "In most sectors, foreign investors need no prior approval; the investment is reported to the Reserve Bank of India after it is made."
+            },
+            {
+              "label": "Route 2",
+              "title": "Government route",
+              "text": "In certain sectors, prior approval is needed from the ministry concerned, applied for through the Foreign Investment Facilitation Portal."
+            }
+          ]
+        },
+        {
+          "note": "Sector rules change, so the current FDI Policy and FEMA rules should be checked before any investment is made."
+        },
+        {
+          "subhead": "Types of FDI"
+        },
+        {
+          "points": [
+            {
+              "title": "Horizontal",
+              "text": "The investor sets up the same kind of business abroad as at home, producing the same goods or services."
+            },
+            {
+              "title": "Vertical",
+              "text": "The investor moves into a different stage of its supply chain abroad, such as sourcing raw materials or distributing its products."
+            },
+            {
+              "title": "Platform",
+              "text": "The investor sets up in one country in order to export its output to a third country."
+            }
+          ]
+        },
+        {
+          "subhead": "Ways of making FDI"
+        },
+        {
+          "cards": [
+            {
+              "title": "How foreign direct investment is made",
+              "list": [
+                "Setting up a wholly owned subsidiary",
+                "Joint ventures with Indian partners",
+                "Mergers and acquisitions",
+                "Acquiring shares in an existing Indian company"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "corporate-joint-venture",
+      "label": "Joint Ventures",
+      "blocks": [
+        {
+          "head": {
+            "title": "Joint ventures",
+            "summary": "A joint venture is an arrangement in which two or more parties pool their resources to carry out a particular business or project, sharing its profits, losses and control. It may be purely contractual, or carried on through a separate company or LLP. Companies, partnerships and LLPs of any size can form joint ventures, and large companies often partner with smaller ones."
+          }
+        },
+        {
+          "subhead": "Before the deal is concluded"
+        },
+        {
+          "note": "Before negotiations conclude, the parties typically undertake:"
+        },
+        {
+          "steps": [
+            {
+              "title": "Search for suitable partners",
+              "text": "Identifying businesses or people who could be the right partners for the venture."
+            },
+            {
+              "title": "Shortlisting and prioritising partners",
+              "text": "Narrowing the field and ranking the candidates."
+            },
+            {
+              "title": "Due diligence",
+              "text": "Legal, financial and commercial checks, including intellectual property due diligence where relevant."
+            }
+          ]
+        },
+        {
+          "subhead": "Advantages for foreign investors"
+        },
+        {
+          "points": [
+            {
+              "title": "Combined resources",
+              "text": "One partner may have established manufacturing while the other has stronger distribution. A joint venture puts both to work for a shared purpose."
+            },
+            {
+              "title": "Lower costs",
+              "text": "Partners can share the costs of production, technology development, advertising and labour, lowering the cost per unit."
+            },
+            {
+              "title": "Combined expertise",
+              "text": "Each partner brings its own background, knowledge and skills, which the other can draw on."
+            },
+            {
+              "title": "Access to new markets",
+              "text": "A joint venture with a local partner gives access to its market and customers. In some sectors, rules on foreign ownership make a local partner necessary."
+            }
+          ]
+        },
+        {
+          "subhead": "The joint venture agreement"
+        },
+        {
+          "note": "The joint venture agreement is the key document. It sets out the partners' rights and obligations, the objectives of the venture, each partner's contributions, how the venture will be run and how profits and losses are shared. Careful drafting helps avoid disputes later."
+        },
+        {
+          "subhead": "Taxation"
+        },
+        {
+          "note": "In India, tax depends on how the joint venture is structured. A joint venture company is taxed as a company, and an LLP as a separate entity. In a purely contractual joint venture, each partner is generally taxed on its own share of the income, though in some cases the tax authorities may treat the arrangement as a separate taxable association of persons. The agreement should set out how income and expenses are allocated."
+        }
+      ]
+    },
+    {
+      "id": "corporate-llp",
+      "label": "LLP",
+      "blocks": [
+        {
+          "head": {
+            "title": "Limited Liability Partnerships (LLP)",
+            "summary": "An LLP, governed by the Limited Liability Partnership Act, 2008, combines the limited liability of a company with the flexibility of a partnership. It is a separate legal entity with perpetual succession, and can enter into contracts and own property in its own name. A partner's liability is limited to their agreed contribution, and a partner is not personally liable for another partner's unauthorised acts or misconduct."
+          }
+        },
+        {
+          "note": "In an ordinary partnership firm, which can have up to 50 partners, partners are jointly liable for the firm's debts. An LLP protects its partners from this, while the LLP itself remains liable to the full extent of its assets."
+        },
+        {
+          "subhead": "Advantages of an LLP"
+        },
+        {
+          "steps": [
+            {
+              "title": "Flexible",
+              "text": "The LLP agreement can be tailored to the partners' needs."
+            },
+            {
+              "title": "No minimum capital",
+              "text": "There is no minimum capital requirement."
+            },
+            {
+              "title": "Minimum of two partners",
+              "text": "An LLP needs at least two partners, with no upper limit."
+            },
+            {
+              "title": "Lower set-up costs",
+              "text": "Registration costs are generally lower than for a company."
+            },
+            {
+              "title": "Limited audit requirement",
+              "text": "Accounts must be audited only if turnover exceeds ₹40 lakh or the partners' contributions exceed ₹25 lakh."
+            },
+            {
+              "title": "Lighter compliance",
+              "text": "An LLP files two main annual forms: the Statement of Account and Solvency (Form 8) and the Annual Return (Form 11). A private company has to file more."
+            },
+            {
+              "title": "Tax treatment",
+              "text": "An LLP is taxed as a separate entity. A partner's share of the LLP's profit is exempt in the partner's hands under the Income-tax Act, so the same profit is not taxed twice."
+            }
+          ]
+        },
+        {
+          "subhead": "LLP versus a company"
+        },
+        {
+          "note": "A key difference is how each is governed internally."
+        },
+        {
+          "cards": [
+            {
+              "label": "Company",
+              "title": "Governed by statute",
+              "text": "A company is governed by the Companies Act, 2013 and its articles of association.",
+              "list": [
+                "Ownership and management are separate",
+                "Its internal structure is less flexible",
+                "It has more compliance requirements"
+              ]
+            },
+            {
+              "label": "LLP",
+              "title": "Governed by agreement",
+              "text": "An LLP is governed mainly by the agreement between its partners, within the framework of the LLP Act, 2008.",
+              "list": [
+                "Partners can both own and manage the business",
+                "Its internal structure is more flexible",
+                "It has fewer compliance requirements"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "corporate-mergers",
+      "label": "Mergers & Acquisitions",
+      "blocks": [
+        {
+          "head": {
+            "title": "Mergers and acquisitions",
+            "summary": "The two terms are often used interchangeably but mean different things. In an acquisition, one company takes control of another. In a merger, two companies combine, either one absorbing the other or both forming a new entity. Valuation, often by comparison with similar companies in the industry, is central to both."
+          }
+        },
+        {
+          "subhead": "Types of transaction"
+        },
+        {
+          "steps": [
+            {
+              "title": "Mergers",
+              "text": "The boards of two companies agree to combine and seek approval from shareholders, creditors and the NCLT."
+            },
+            {
+              "title": "Acquisitions",
+              "text": "The buyer acquires a controlling stake in the target, which keeps its own identity and structure."
+            },
+            {
+              "title": "Consolidation",
+              "text": "Both companies combine into a new company, and the shareholders of both receive shares in the new entity."
+            },
+            {
+              "title": "Tender offer",
+              "text": "The buyer offers to purchase the target's shares directly from its shareholders at a set price, usually above market. In India, acquiring a listed company's shares above certain thresholds triggers an open offer under SEBI's Takeover Regulations."
+            },
+            {
+              "title": "Asset acquisition",
+              "text": "The buyer purchases a company's assets rather than its shares. Asset sales are common in insolvency, where bidders compete for the company's assets."
+            },
+            {
+              "title": "Management buyout",
+              "text": "A company's own managers acquire a controlling stake, often with funding from financial investors and significant borrowing."
+            }
+          ]
+        },
+        {
+          "subhead": "Merger structures"
+        },
+        {
+          "note": "Mergers are classified by the relationship between the companies involved:"
+        },
+        {
+          "steps": [
+            {
+              "title": "Horizontal merger",
+              "text": "Between competitors in the same market."
+            },
+            {
+              "title": "Vertical merger",
+              "text": "Between companies at different stages of the same supply chain, such as a manufacturer and its supplier."
+            },
+            {
+              "title": "Congeneric merger",
+              "text": "Between companies that are not competitors but serve the same customers, often with related products or technology."
+            },
+            {
+              "title": "Market-extension merger",
+              "text": "Between companies selling the same products in different markets."
+            },
+            {
+              "title": "Product-extension merger",
+              "text": "Between companies selling different but related products in the same market."
+            },
+            {
+              "title": "Conglomerate merger",
+              "text": "Between companies in unrelated businesses."
+            }
+          ]
+        },
+        {
+          "subhead": "Legal requirements in India"
+        },
+        {
+          "note": "Mergers and amalgamations are governed by sections 230 to 232 of the Companies Act, 2013 and sanctioned by the NCLT, which took over this role from the High Courts. The company's memorandum of association must permit the transaction. A simplified fast-track procedure under section 233 applies to mergers between certain small companies, and between holding companies and their wholly owned subsidiaries."
+        },
+        {
+          "steps": [
+            {
+              "title": "Board approval and disclosure",
+              "text": "The boards approve the scheme. Listed companies must disclose it to the stock exchanges and obtain their observations before applying to the NCLT."
+            },
+            {
+              "title": "Application to the NCLT",
+              "text": "The companies apply to the NCLT, which may order meetings of shareholders and creditors."
+            },
+            {
+              "title": "Shareholder and creditor approval",
+              "text": "The scheme must be approved by a majority in number representing three-fourths in value of the shareholders and creditors (or each class of them) present and voting."
+            },
+            {
+              "title": "Notice to regulators",
+              "text": "Notice is sent to the Central Government, the Registrar of Companies, the Official Liquidator, the income-tax authorities and, where relevant, the RBI, SEBI and the Competition Commission of India, which may make representations."
+            },
+            {
+              "title": "NCLT sanction and filing",
+              "text": "The NCLT sanctions the scheme by order, and a certified copy must be filed with the Registrar of Companies within 30 days."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "corporate-adr",
+      "label": "Arbitration & Conciliation",
+      "blocks": [
+        {
+          "head": {
+            "title": "Arbitration and conciliation",
+            "summary": "Alternative Dispute Resolution (ADR) covers methods of resolving disputes outside the courts. In India, arbitration and conciliation are governed by the Arbitration and Conciliation Act, 1996."
+          }
+        },
+        {
+          "subhead": "Arbitration"
+        },
+        {
+          "note": "In arbitration, the parties refer their dispute to one or more neutral arbitrators (the arbitral tribunal) who hear both sides and make a binding decision, called an award. Proceedings are private, and arbitration is one of the most widely used ways of resolving commercial disputes. It can arise in two ways:"
+        },
+        {
+          "cards": [
+            {
+              "label": "Voluntary",
+              "title": "By agreement",
+              "text": "The parties agree, in their contract or after a dispute arises, to refer it to arbitration. The award is binding on both of them."
+            },
+            {
+              "label": "Statutory",
+              "title": "Required by law",
+              "text": "Some statutes require certain disputes to be resolved by arbitration, whatever the parties' wishes, such as some payment disputes under the Micro, Small and Medium Enterprises Development Act, 2006."
+            }
+          ]
+        },
+        {
+          "cards": [
+            {
+              "label": "Why it is recommended",
+              "title": "Advantages of arbitration",
+              "list": [
+                "A flexible procedure, often quicker and less costly than litigation",
+                "The parties can choose their arbitrators",
+                "Interim relief is available from the court (section 9) and from the tribunal (section 17)",
+                "Awards are enforced like court decrees, and abroad under the New York Convention",
+                "Proceedings and awards are confidential"
+              ]
+            },
+            {
+              "label": "Drawbacks",
+              "title": "Limitations of arbitration",
+              "list": [
+                "Parties bound by an arbitration clause generally cannot take the dispute to court instead",
+                "An award can be challenged only on narrow grounds under section 34, with no appeal on the merits",
+                "Costs can be significant in complex cases, as the parties pay the tribunal's fees"
+              ]
+            }
+          ]
+        },
+        {
+          "cards": [
+            {
+              "label": "Excluded matters",
+              "title": "Matters that cannot be referred to arbitration",
+              "list": [
+                "Matrimonial and guardianship matters",
+                "Insolvency and winding-up proceedings",
+                "Criminal offences",
+                "Testamentary matters, such as the grant of probate",
+                "Eviction and tenancy matters governed by rent control laws"
+              ]
+            }
+          ]
+        },
+        {
+          "subhead": "Conciliation"
+        },
+        {
+          "note": "In conciliation, a neutral conciliator helps the parties reach their own settlement, meeting them together and separately. The process is informal and flexible, and the parties shape its scope. Nothing is binding unless the parties sign a settlement agreement; once signed, it has the same status as an arbitral award."
+        },
+        {
+          "cards": [
+            {
+              "label": "Why it is recommended",
+              "title": "Advantages of conciliation",
+              "list": [
+                "An informal and flexible procedure",
+                "Usually less expensive than litigation or arbitration",
+                "If no settlement is reached, the parties remain free to go to court or arbitration"
+              ]
+            },
+            {
+              "label": "Drawbacks",
+              "title": "Limitations of conciliation",
+              "list": [
+                "Nothing binds the parties until they sign a settlement",
+                "The parties may fail to find common ground",
+                "It depends on both parties' willingness to cooperate"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "corporate-brand-valuation",
+      "label": "Brand Valuation",
+      "blocks": [
+        {
+          "head": {
+            "title": "Brand valuation",
+            "summary": "Brand valuation is the process of estimating the financial value of a brand. It should be carried out independently, as those who created the brand have a conflict of interest in valuing it.",
+            "link": {
+              "to": "/services/trademark",
+              "text": "Our Trademark services page",
+              "after": "explains how to register a brand name."
+            }
+          }
+        },
+        {
+          "subhead": "Why brand valuation matters"
+        },
+        {
+          "points": [
+            {
+              "title": "Understanding the company's assets",
+              "text": "Valuation shows what the brand contributes to the company's overall worth."
+            },
+            {
+              "title": "Financial reporting",
+              "text": "Brands acquired from others can be recognised on the balance sheet, giving a truer picture of the company's assets."
+            },
+            {
+              "title": "Better brand management",
+              "text": "Knowing what a brand is worth helps decide how much to invest in it."
+            },
+            {
+              "title": "Transactions and licensing",
+              "text": "Valuation underpins sales, mergers, licensing deals and brand-backed financing."
+            },
+            {
+              "title": "Service businesses",
+              "text": "Brand value matters especially in service businesses with few physical assets but many clients."
+            }
+          ]
+        },
+        {
+          "subhead": "Valuation methods"
+        },
+        {
+          "steps": [
+            {
+              "title": "Price premium",
+              "text": "Based on the extra price a branded product commands over an unbranded equivalent. The premium multiplied by expected sales gives an annual figure, which is discounted to arrive at the brand's value."
+            },
+            {
+              "title": "Earnings basis",
+              "text": "Starts from the profit of the branded product and deducts the share attributable to tangible assets and other factors; what remains is attributed to the brand. In practice, that split is difficult to make."
+            },
+            {
+              "title": "Relief from royalty",
+              "text": "Estimates the royalty the owner would have to pay to license the brand if it did not own it; the present value of those royalties is the brand's value."
+            }
+          ]
+        },
+        {
+          "subhead": "Registering the brand name"
+        },
+        {
+          "steps": [
+            {
+              "title": "Prepare the application",
+              "text": "Gather the details of the applicant and business, a clear image of the mark or logo, the list of goods or services, and a power of attorney if an agent files on your behalf."
+            },
+            {
+              "title": "Pay the official fee",
+              "text": "The official fee is ₹4,500 per class for individuals, start-ups and small enterprises, and ₹9,000 per class for other applicants."
+            },
+            {
+              "title": "File the application",
+              "text": "Applications are filed online with the Trade Marks Registry, and an official receipt is issued immediately."
+            },
+            {
+              "title": "Examination",
+              "text": "The Registry examines the application and may issue an examination report. The applicant can reply and, if needed, attend a hearing."
+            },
+            {
+              "title": "Publication and opposition",
+              "text": "Once accepted, the mark is published in the Trade Marks Journal. Anyone may oppose it within four months of publication; if there is no opposition, or it fails, the mark proceeds to registration."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "₹4,500",
+              "text": "official fee per class for individuals, start-ups and small enterprises"
+            },
+            {
+              "value": "₹9,000",
+              "text": "official fee per class for other applicants"
+            },
+            {
+              "value": "4 months",
+              "text": "window for opposition after publication in the Trade Marks Journal"
+            }
+          ]
+        },
+        {
+          "note": "If the Registrar refuses the application after a hearing, the decision can be appealed to the High Court."
+        }
+      ]
+    }
+  ]
+}

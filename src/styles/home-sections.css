@@ -1,0 +1,888 @@
+/* Redesigned home page sections below the hero, in page order. Loaded after home-page.css.
+   Kept plain on purpose: one heading, short text and plenty of space. */
+
+.home-heading {
+  margin: 0;
+  color: #0a1f3d;
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: clamp(2.125rem, 4.3vw, 3.75rem);
+  font-weight: 700;
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+  text-wrap: balance;
+}
+.home-text {
+  margin: 0;
+  color: #3a5478;
+  font-size: 1.125rem;
+  line-height: 1.65;
+  text-wrap: pretty;
+}
+
+.home-btn {
+  display: inline-flex;
+  align-items: center;
+  min-height: 50px;
+  padding: 0 26px;
+  border-radius: 8px;
+  color: #fff;
+  background: #133c6e;
+  font-size: 1rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+.home-btn:hover {
+  background: #1a5696;
+}
+.home-btn:focus-visible {
+  outline: 2px solid #133c6e;
+  outline-offset: 3px;
+}
+
+.home-link {
+  color: #133c6e;
+  font-size: 1.0625rem;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: #ff7a30;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+.home-link:hover {
+  color: #225ca3;
+}
+.home-link:focus-visible,
+.case-item:focus-visible {
+  outline: 2px solid #133c6e;
+  outline-offset: 6px;
+}
+
+/* ---------- Who we are ---------- */
+.intro-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  gap: 48px clamp(40px, 7vw, 112px);
+  align-items: center;
+  padding: clamp(80px, 14vh, 144px) clamp(24px, 8vw, 120px);
+  background: #fff;
+}
+.intro-text .home-text {
+  max-width: 60ch;
+  margin-top: 20px;
+}
+.intro-text .home-text a {
+  color: #133c6e;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: #ff7a30;
+  text-underline-offset: 4px;
+}
+.intro-text .home-text a:hover {
+  color: #225ca3;
+  text-decoration-thickness: 2px;
+}
+.intro-text .home-btn {
+  margin-top: 32px;
+}
+.intro-photo {
+  overflow: hidden;
+  aspect-ratio: 1;
+  border-radius: 12px;
+}
+.intro-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 50% 30%;
+  transform: scale(1.12); /* crops the white border in the photo file */
+}
+
+/* ---------- Founder: same layout, photo first ---------- */
+.intro-section--founder {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  background: #f3f8ff;
+}
+.intro-section--founder .intro-photo {
+  aspect-ratio: 5 / 4;
+}
+.intro-section--founder .intro-photo img {
+  object-position: 25% 50%;
+  transform: scaleX(-1); /* the photo file is mirrored: its lettering reads backwards */
+}
+
+/* ---------- Filter buttons above a list (Team and Clients pages) ---------- */
+.filter-names {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 28px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+.filter-names button {
+  min-height: 44px;
+  padding: 4px 0;
+  border: 0;
+  border-bottom: 3px solid transparent;
+  color: #173558;
+  background: none;
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: 1.1875rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+  white-space: nowrap;
+  cursor: pointer;
+  transition: border-color 0.2s ease;
+}
+.filter-names button:hover {
+  border-color: rgba(10, 31, 61, 0.35);
+}
+.filter-names button[aria-pressed='true'] {
+  border-color: #c2410c;
+  color: #0a1f3d;
+}
+.filter-names button:focus-visible {
+  outline: 2px solid #0a1f3d;
+  outline-offset: 3px;
+}
+@media (max-width: 900px) {
+  .filter-names {
+    flex-wrap: nowrap;
+    gap: 24px;
+    margin: 16px calc(-1 * clamp(24px, 8vw, 120px)) 0;
+    padding: 0 clamp(24px, 8vw, 120px);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .filter-names button:focus-visible {
+    outline-offset: -2px;
+  }
+}
+
+/* ---------- Landmark cases ---------- */
+.cases-section {
+  padding: clamp(80px, 14vh, 144px) clamp(24px, 8vw, 120px);
+  background: #fff;
+}
+.cases-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 16px 32px;
+}
+.cases-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 48px clamp(24px, 3vw, 44px);
+  margin: clamp(36px, 6vh, 56px) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.case-item {
+  display: block;
+  border-radius: 12px;
+  color: #0a1f3d;
+  text-decoration: none;
+}
+.case-photo {
+  display: block;
+  box-sizing: border-box;
+  overflow: hidden;
+  aspect-ratio: 4 / 3;
+  border: 1px solid rgba(19, 60, 110, 0.16);
+  border-radius: 12px;
+  background: #fff;
+}
+.case-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.case-photo.is-whole {
+  padding: 14px;
+}
+.case-photo.is-whole img {
+  object-fit: contain;
+}
+.case-item h3 {
+  margin: 22px 0 8px;
+  font-family: var(--font-sans);
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.case-item:hover h3 {
+  text-decoration: underline;
+  text-decoration-color: #ff7a30;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+.case-item .home-text {
+  max-width: 56ch;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+}
+
+.middle-section {
+  overflow: clip; /* "hidden" would stop the drawing from sticking on small screens */
+}
+
+/* ---------- Practice areas; the drawings are in practice-art.css ---------- */
+.practice-section {
+  padding: clamp(64px, 10vh, 120px) clamp(24px, 8vw, 120px);
+  transition: background-color 0.5s ease;
+}
+.practice-body {
+  display: grid;
+  grid-template-columns: minmax(270px, 360px) minmax(0, 1fr);
+  gap: 32px clamp(40px, 6vw, 112px);
+  align-items: center;
+  margin-top: clamp(24px, 4vh, 36px);
+}
+.practice-groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: clamp(20px, 3vh, 28px);
+}
+.practice-groups button {
+  min-height: 44px;
+  padding: 8px 20px;
+  border: 0;
+  border-radius: 999px;
+  color: #173558;
+  background: none;
+  font: inherit;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.3;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.practice-groups button:hover {
+  background: rgba(10, 31, 61, 0.08);
+}
+.practice-groups button[aria-pressed='true'] {
+  color: #fff;
+  background: #133c6e;
+}
+.practice-groups button:focus-visible {
+  outline: 2px solid #0a1f3d;
+  outline-offset: 3px;
+}
+.practice-lists {
+  display: grid;
+  align-self: start;
+  min-width: 0;
+}
+.practice-names {
+  position: relative;
+  grid-area: 1 / 1;
+  min-width: 0;
+  visibility: hidden;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.practice-names.is-active {
+  visibility: visible;
+}
+.practice-names button {
+  min-height: 46px;
+  padding: 8px 0;
+  border: 0;
+  color: #173558;
+  background: none;
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.01em;
+  text-align: left;
+  text-decoration: underline 3px transparent;
+  text-underline-offset: 6px;
+  cursor: pointer;
+  transition: text-decoration-color 0.2s ease;
+}
+.practice-names button:hover {
+  text-decoration-color: rgba(10, 31, 61, 0.35);
+}
+.practice-names button[aria-pressed='true'] {
+  color: #0a1f3d;
+  text-decoration-color: #c2410c;
+}
+.practice-names button:focus-visible {
+  outline: 2px solid #0a1f3d;
+  outline-offset: 3px;
+}
+.practice-view {
+  display: grid;
+  gap: clamp(20px, 4vh, 36px);
+}
+.practice-view .practice-art {
+  width: auto;
+  max-width: 100%;
+  height: clamp(280px, 42vh, 440px);
+  aspect-ratio: 640 / 384;
+}
+.practice-texts {
+  display: grid;
+}
+.practice-text {
+  grid-area: 1 / 1;
+  max-width: 640px;
+  visibility: hidden;
+}
+.practice-text.is-active {
+  visibility: visible;
+}
+.practice-text h3 {
+  margin: 0;
+  color: #0a1f3d;
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: clamp(1.5rem, 1.9vw, 2.125rem);
+  font-weight: 700;
+  line-height: 1.18;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+}
+.practice-text .home-link {
+  display: inline-block;
+  margin-top: 18px;
+  color: #0a1f3d;
+  text-decoration-color: #b93a06; /* the usual orange is too faint on these colours */
+}
+
+/* Wide screens have room for the text beside the drawing. */
+@media (min-width: 1360px) {
+  .practice-body {
+    column-gap: clamp(48px, 5vw, 104px);
+  }
+  .practice-view {
+    grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+    gap: clamp(36px, 3.4vw, 64px);
+    align-items: center;
+  }
+  .practice-view .practice-art {
+    width: 100%;
+    height: auto;
+  }
+}
+
+/* ---------- Clients ---------- */
+.clientele-section {
+  padding: clamp(80px, 14vh, 144px) clamp(24px, 8vw, 120px);
+  background: #fff; /* the logo files have white backgrounds */
+}
+.clientele-section .home-heading {
+  max-width: 16em;
+}
+.clientele-section .home-text {
+  max-width: 62ch;
+  margin-top: 20px;
+}
+.clientele-section .home-link {
+  display: inline-block;
+  margin-top: 24px;
+}
+.number-tiles {
+  display: grid;
+  grid-template-columns: 1.7fr 1fr 1fr;
+  gap: 16px;
+  margin: clamp(36px, 6vh, 56px) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.number-tiles li {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+  box-sizing: border-box;
+  min-height: 260px;
+  padding: 28px;
+  border-radius: 20px;
+  color: #0a1f3d;
+  background: #cfe3fd;
+}
+.number-tiles li:first-child {
+  color: #fff;
+  background: #133c6e;
+}
+.number-tiles li:last-child {
+  background: #ffe1ce;
+}
+.number-tiles strong {
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: clamp(3.5rem, 6vw, 5.5rem);
+  font-weight: 700;
+  line-height: 0.9;
+  letter-spacing: -0.04em;
+  font-variant-numeric: tabular-nums;
+}
+.number-tiles li:first-child strong {
+  font-size: clamp(4.5rem, 11vw, 10rem);
+}
+.number-tiles span {
+  font-size: 1.125rem;
+  font-weight: 600;
+  line-height: 1.35;
+}
+.clientele-logos {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 124px)); /* 124px is the size of the logo files */
+  gap: 32px 24px;
+  justify-content: space-between;
+  margin: clamp(36px, 6vh, 56px) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.clientele-logos img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* ---------- Testimonials: a stack of airmail letters ---------- */
+.letters-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  grid-template-rows: auto 1fr;
+  gap: 40px clamp(56px, 8vw, 128px);
+  overflow: clip;
+  padding: clamp(96px, 16vh, 160px) clamp(24px, 8vw, 120px);
+  background: #ffe0cc;
+}
+.letters-intro .home-link {
+  display: inline-block;
+  margin-top: 24px;
+  text-decoration-color: #c2410c; /* the usual orange is too faint on this background */
+}
+.letters-people {
+  align-self: end;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.letters-people button {
+  padding: 9px 0;
+  border: 0;
+  color: #4a5670;
+  background: none;
+  font: inherit;
+  font-size: 1.1875rem;
+  font-weight: 600;
+  line-height: 1.4;
+  text-align: left;
+  cursor: pointer;
+}
+.letters-people button:hover {
+  color: #0a1f3d;
+}
+.letters-people [aria-pressed='true'] {
+  color: #0a1f3d;
+  font-weight: 700;
+  text-decoration: underline;
+  text-decoration-color: #c2410c;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 7px;
+}
+.letters-people button:focus-visible {
+  border-radius: 4px;
+  outline: 2px solid #133c6e;
+  outline-offset: 4px;
+}
+.letters-stack {
+  display: grid;
+  grid-area: 1 / 2 / 3 / 3;
+}
+/* All letters share one place, so they are all as large as the longest one needs. */
+.letter {
+  --at: none;
+  position: relative;
+  grid-area: 1 / 1;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 14px;
+  border-radius: 6px;
+  /* The airmail border */
+  background: repeating-linear-gradient(
+    -45deg,
+    #133c6e 0 18px,
+    #fff 18px 32px,
+    #ff7a30 32px 50px,
+    #fff 50px 64px
+  );
+  box-shadow: 0 10px 24px -8px rgba(90, 45, 15, 0.35);
+  transform: var(--at);
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+.letter[data-place='0'] {
+  z-index: 5;
+}
+.letter[data-place='1'] {
+  --at: translate(12px, 10px) rotate(1.6deg);
+  z-index: 4;
+}
+.letter[data-place='2'] {
+  --at: translate(-10px, 12px) rotate(-2deg);
+  z-index: 3;
+}
+.letter[data-place='3'] {
+  --at: translate(18px, 14px) rotate(3.2deg);
+  z-index: 2;
+}
+.letter[data-place='4'] {
+  --at: translate(-16px, 16px) rotate(-3.4deg);
+  z-index: 1;
+}
+.letter:not([data-place='0']) {
+  cursor: pointer;
+}
+.letter-paper {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+  height: 100%;
+  padding: clamp(24px, 3.4vw, 48px);
+  border-radius: 2px;
+  color: #0a1f3d;
+  background: #fff;
+}
+.letter-stamp {
+  position: absolute;
+  top: clamp(24px, 2.6vw, 36px);
+  right: clamp(24px, 2.6vw, 36px);
+  width: clamp(76px, 8vw, 112px);
+}
+.letter blockquote {
+  margin: 0;
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: clamp(1.25rem, 2.1vw, 1.875rem);
+  font-weight: 600;
+  line-height: 1.32;
+  letter-spacing: -0.015em;
+}
+/* Keeps the first lines clear of the stamp. */
+.letter blockquote::before {
+  content: '';
+  float: right;
+  width: clamp(84px, 9vw, 128px);
+  height: clamp(84px, 9vw, 124px);
+}
+.letter figcaption {
+  margin-top: 32px;
+  color: #3a5478;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+.letter strong {
+  display: block;
+  color: #0a1f3d;
+  font-size: 1.1875rem;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .letter.is-leaving {
+    animation: letter-leave 0.7s ease-in-out;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .letter {
+    transition: none;
+  }
+}
+@keyframes letter-leave {
+  0% {
+    z-index: 6;
+    transform: none;
+  }
+  45% {
+    z-index: 6;
+    transform: translate(58%, -4%) rotate(9deg);
+  }
+  46% {
+    z-index: 0;
+  }
+  100% {
+    z-index: 0;
+    transform: var(--at);
+  }
+}
+
+/* ---------- Blogs, news and events ---------- */
+.blogs-section {
+  padding: clamp(80px, 14vh, 144px) 0;
+  background: #fff;
+}
+.blogs-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px 32px;
+  padding: 0 clamp(24px, 8vw, 120px);
+}
+.blogs-group {
+  scroll-margin-top: 124px; /* keeps the heading below the menu bar after following a link */
+}
+.blogs-group + .blogs-group {
+  margin-top: clamp(56px, 9vh, 88px);
+}
+.blogs-buttons {
+  display: flex;
+  gap: 10px;
+}
+.blogs-buttons button {
+  display: grid;
+  place-items: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border: 1px solid #7f98b8;
+  border-radius: 50%;
+  color: #0a1f3d;
+  background: #fff;
+  cursor: pointer;
+  transition:
+    color 0.2s ease,
+    background-color 0.2s ease;
+}
+.blogs-buttons button:hover {
+  border-color: #133c6e;
+  color: #fff;
+  background: #133c6e;
+}
+.blogs-buttons svg {
+  width: 22px;
+  height: 22px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.4;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.blogs-row {
+  --fade: clamp(36px, 8vw, 136px);
+  --gap: 36px;
+  display: flex;
+  gap: var(--gap);
+  overflow-x: auto;
+  margin: clamp(28px, 4vh, 40px) clamp(24px, 8vw, 120px) 0;
+  padding: 8px var(--fade); /* the 8px leaves room for the focus outline */
+  scroll-padding: 0 var(--fade);
+  /* The cards fade out before they reach the page margin. */
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 var(--fade), #000 calc(100% - var(--fade)), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 var(--fade), #000 calc(100% - var(--fade)), transparent);
+  cursor: grab;
+  scrollbar-width: none;
+  user-select: none;
+}
+.blogs-row.is-dragged {
+  cursor: grabbing;
+}
+.blogs-row.is-dragged a {
+  pointer-events: none;
+}
+.blogs-row::-webkit-scrollbar {
+  display: none;
+}
+.blogs-row .articles-list {
+  display: flex;
+  gap: var(--gap);
+  margin: 0;
+}
+.blogs-row li {
+  flex: none;
+  width: 236px;
+}
+.blogs-row .article-item time {
+  margin-top: 14px;
+  font-size: 0.9375rem;
+}
+.blogs-row .article-item h3 {
+  font-size: 1.125rem;
+}
+.articles-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 56px clamp(24px, 3vw, 44px);
+  margin: clamp(28px, 4vh, 40px) 0 0;
+  padding: 0;
+  list-style: none;
+}
+.article-item {
+  display: block;
+  border-radius: 12px;
+  color: #0a1f3d;
+  text-decoration: none;
+}
+.article-item img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 0.93;
+  border-radius: 12px;
+  object-fit: cover;
+}
+.article-item time {
+  display: block;
+  margin-top: 20px;
+  color: #3a5478;
+  font-size: 1rem;
+}
+.article-item h3 {
+  margin: 6px 0 0;
+  font-family: var(--font-sans);
+  font-size: 1.375rem;
+  font-weight: 700;
+  line-height: 1.3;
+  text-wrap: balance;
+}
+.article-item:hover h3 {
+  text-decoration: underline;
+  text-decoration-color: #ff7a30;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 5px;
+}
+.article-item:focus-visible {
+  outline: 2px solid #133c6e;
+  outline-offset: 6px;
+}
+.blogs-buttons button:focus-visible {
+  outline: 2px solid #133c6e;
+  outline-offset: 3px;
+}
+
+/* ---------- Contact ---------- */
+.contact-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) auto;
+  gap: 48px clamp(40px, 7vw, 112px);
+  align-items: end;
+  padding: clamp(80px, 14vh, 144px) clamp(24px, 8vw, 120px);
+  background: #f3f8ff; /* lighter than the footer below it */
+}
+.contact-section .home-text {
+  margin-top: 20px;
+  color: #173558;
+}
+.contact-section .home-btn {
+  margin-top: 32px;
+}
+.contact-section address {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: flex-start;
+  color: #173558;
+  font-size: 1.125rem;
+  font-style: normal;
+}
+.contact-section address a {
+  color: #0a1f3d;
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: clamp(1.375rem, 2.3vw, 2rem);
+  font-weight: 600;
+  line-height: 1.3;
+  letter-spacing: -0.02em;
+  text-decoration: none;
+}
+.contact-section address a:hover {
+  text-decoration: underline;
+  text-decoration-color: #b93a06;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+}
+.contact-section address a:focus-visible {
+  border-radius: 4px;
+  outline: 2px solid #0a1f3d;
+  outline-offset: 4px;
+}
+
+@media (max-width: 900px) {
+  .practice-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .practice-names {
+    display: flex;
+    gap: 24px;
+    margin: 0 calc(-1 * clamp(24px, 8vw, 120px)) 0;
+    padding: 0 clamp(24px, 8vw, 120px);
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .practice-names button {
+    min-height: 44px;
+    white-space: nowrap;
+  }
+  .practice-names button:focus-visible {
+    outline-offset: -2px;
+  }
+  .practice-view .practice-art {
+    width: 100%;
+    height: auto;
+    max-width: 640px;
+  }
+  .intro-section,
+  .contact-section,
+  .cases-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .letters-section {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: none;
+    gap: 48px;
+  }
+  .letters-stack {
+    grid-area: auto;
+  }
+  .letter {
+    padding: 10px;
+  }
+}
+@media (max-width: 700px) {
+  /* Picture beside the text, so the list stays short. */
+  .more-articles .articles-list {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 24px;
+  }
+  .more-articles .article-item {
+    display: grid;
+    grid-template-columns: 116px minmax(0, 1fr);
+    gap: 18px;
+    align-items: center;
+  }
+  .more-articles .article-item time {
+    margin-top: 0;
+    font-size: 0.9375rem;
+  }
+  .more-articles .article-item h3 {
+    font-size: 1.1875rem;
+  }
+  .blogs-row {
+    --gap: 22px;
+  }
+  .blogs-row li {
+    width: 200px;
+  }
+  .number-tiles {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .number-tiles li {
+    min-height: 180px;
+    padding: 18px;
+  }
+  .number-tiles span {
+    font-size: 1rem;
+  }
+  .number-tiles li:first-child {
+    grid-column: 1 / -1;
+  }
+  .clientele-logos {
+    grid-template-columns: repeat(3, minmax(0, 124px));
+  }
+}

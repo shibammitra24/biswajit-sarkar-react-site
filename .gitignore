@@ -1,0 +1,26 @@
+# Installed packages and build output
+node_modules/
+dist/
+.vite/
+
+# Private settings; keep keys out of the repository
+.env
+.env.*
+!.env.example
+*.local
+
+# Deployment tools
+.vercel/
+.netlify/
+
+# Logs
+*.log
+
+# Editor, system and local AI tool files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+.claude/
+.impeccable/

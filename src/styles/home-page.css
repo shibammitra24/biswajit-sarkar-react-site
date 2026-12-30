@@ -1,0 +1,501 @@
+/* =====================================================================
+   HOME PAGE (index.html)
+
+   Loaded after the page's own <style> block, assets/site-nav.css and
+   assets/explore-page.css, so anything here wins over the older rules.
+   The aim is the same look as About, Team and Contact: 8px buttons,
+   12px cards, quiet blue-on-white background details, one gentle
+   entrance on the hero and a soft reveal on scroll.
+
+   Contents
+   1. Hero
+   2. Why choose us
+   3. Who we are (a still image card, no scroll-zoom)
+   4. Landmark cases
+   5. Practice areas (blue carousel)
+   6. Clients
+   7. Client voices
+   8. Insights
+   9. Offices (a still map card, no scroll-zoom)
+   10. Motion
+   11. Tablet and mobile
+   ===================================================================== */
+
+:root {
+  --home-navy: #133c6e;
+  --home-blue: #225ca3;
+  --home-text: #445870;
+  --home-tint: #f6faff;
+  --home-line: rgba(19, 60, 110, 0.1);
+  --home-radius-button: 8px;
+  --home-radius-card: 12px;
+  --home-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+
+/* ---------- 1. Hero ---------- */
+
+/* One headline (no rotating phrases), written in normal sentence case */
+.hero-phrase {
+  margin-bottom: 20px;
+  text-transform: none;
+}
+
+/* Capital letter on the first word only */
+.hero-phrase .light {
+  display: inline-block;
+}
+
+.hero-phrase .light::first-letter {
+  text-transform: uppercase;
+}
+
+/* "Quick links" and the dropdown: sentence case, 8px corners */
+.ql-lbl {
+  font-size: 13px;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+.ql-item {
+  border-radius: var(--home-radius-button);
+}
+
+.ql-dropdown-menu {
+  border-radius: var(--home-radius-card);
+}
+
+.ql-dropdown-menu a {
+  border-radius: var(--home-radius-button);
+}
+
+
+/* ---------- 2. Why choose us ---------- */
+
+/* Same background details as the headers on About, Team and Contact:
+   a soft glow, a fine grid at the edges and thin rings in the corners */
+.why-us-section {
+  isolation: isolate;
+  background:
+    radial-gradient(ellipse 70% 70% at 50% -10%, rgba(34, 92, 163, 0.11), transparent 70%),
+    linear-gradient(180deg, #f5f9fe 0%, #fff 80%);
+}
+
+.why-us-section::before {
+  inset: 0;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  width: auto;
+  height: auto;
+  transform: none;
+  border-radius: 0;
+  background-image:
+    linear-gradient(rgba(19, 60, 110, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(19, 60, 110, 0.06) 1px, transparent 1px);
+  background-size: 56px 56px;
+  -webkit-mask-image: radial-gradient(ellipse 55% 85% at 50% 50%, transparent 30%, #000 100%);
+  mask-image: radial-gradient(ellipse 55% 85% at 50% 50%, transparent 30%, #000 100%);
+}
+
+.why-us-section::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background:
+    repeating-radial-gradient(circle at 100% 0, transparent 0 34px, rgba(19, 60, 110, 0.12) 34px 35px),
+    repeating-radial-gradient(circle at 0 100%, transparent 0 34px, rgba(19, 60, 110, 0.09) 34px 35px);
+  -webkit-mask-image:
+    radial-gradient(circle 420px at 100% 0, #000 20%, transparent 100%),
+    radial-gradient(circle 360px at 0 100%, #000 20%, transparent 100%);
+  mask-image:
+    radial-gradient(circle 420px at 100% 0, #000 20%, transparent 100%),
+    radial-gradient(circle 360px at 0 100%, #000 20%, transparent 100%);
+}
+
+.why-us-heading {
+  text-wrap: balance;
+}
+
+.why-us-sub {
+  text-wrap: pretty;
+}
+
+
+/* ---------- 3. Who we are ----------
+   Was a tall scroll-zoom section. Now a still image card with the text on top. */
+
+.who-we-are-section {
+  --gc: 1;
+  height: auto;
+  padding: 88px 0;
+  background: var(--home-tint);
+  border-bottom: 1px solid var(--home-line);
+}
+
+.who-we-are-stage {
+  position: relative;
+  height: auto;
+  width: min(1200px, 100% - 48px);
+  margin-inline: auto;
+  overflow: visible;
+}
+
+.who-we-are-frame,
+.location-frame {
+  overflow: hidden;
+}
+
+/* Photo and dark overlay fill the card; the text sits on top */
+.who-we-are-frame img,
+.location-frame img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.who-we-are-shade,
+.location-shade {
+  position: absolute;
+  inset: 0;
+}
+
+.who-we-are-frame {
+  position: relative;
+  inset: auto;
+  display: flex;
+  align-items: flex-end;
+  min-height: 520px;
+  border-radius: var(--home-radius-card);
+  background: linear-gradient(135deg, #1c4f8a 0%, #133c6e 55%, #0c2a4d 100%);
+  box-shadow: 0 18px 40px rgba(19, 60, 110, 0.16);
+}
+
+.who-we-are-shade {
+  opacity: 1;
+  background: linear-gradient(to top, rgba(6, 18, 40, 0.84) 0%, rgba(6, 18, 40, 0.3) 55%, rgba(6, 18, 40, 0.05) 100%);
+}
+
+.who-we-are-content {
+  position: relative;
+  left: auto;
+  right: auto;
+  bottom: auto;
+  max-width: 720px;
+  padding: 48px;
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+}
+
+.who-we-are-content {
+  color: #fff;
+  text-shadow: 0 1px 14px rgba(0, 0, 0, 0.35);
+}
+
+.who-we-are-heading {
+  margin-bottom: 18px;
+  font-family: var(--font-serif, 'Playfair Display', Georgia, serif);
+  font-size: clamp(36px, 4.2vw, 54px);
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.015em;
+  color: #fff;
+}
+
+.who-we-are-sub {
+  max-width: 600px;
+  margin-bottom: 28px;
+  font-size: 17px;
+  line-height: 1.75;
+  color: rgba(255, 255, 255, 0.88);
+}
+
+/* The link becomes a button like every other button on the site */
+.who-we-are-link {
+  display: inline-flex;
+  color: #fff;
+  text-decoration: none;
+  padding: 13px 26px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: var(--home-radius-button);
+  font-size: 0.9063rem;
+  font-weight: 600;
+  letter-spacing: 0.01em;
+  transition: background-color 0.22s ease, color 0.22s ease, border-color 0.22s ease;
+}
+
+.who-we-are-link:hover {
+  letter-spacing: 0.01em;
+  border-color: #fff;
+  background: #fff;
+  color: var(--home-navy);
+}
+
+
+/* ---------- 4. Landmark cases ---------- */
+
+.press-heading {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.press-card,
+.insight-card {
+  border-radius: var(--home-radius-card);
+}
+
+.press-media {
+  border-radius: var(--home-radius-button);
+}
+
+.press-more {
+  font-size: 14.5px;
+  letter-spacing: 0.01em;
+  text-transform: none;
+}
+
+
+/* ---------- 5. Practice areas ---------- */
+
+/* Warm yellow accents become light blue to keep the blue and white palette */
+.expertise-body::after {
+  background: #93c5fd;
+}
+
+.expertise-arrow:focus-visible {
+  outline-color: #93c5fd;
+}
+
+.expertise-item {
+  border-radius: var(--home-radius-card);
+}
+
+.expertise-nav {
+  border-radius: var(--home-radius-card);
+}
+
+.expertise-arrow {
+  border-radius: var(--home-radius-button);
+}
+
+
+/* ---------- 6. Clients ---------- */
+
+.client-tab,
+.insights-tab {
+  border-radius: var(--home-radius-button);
+}
+
+.client-stat-lbl {
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+
+/* ---------- 7. Client voices ---------- */
+
+.testimonial-section {
+  border-bottom: 0;
+}
+
+
+/* ---------- 8. Insights ---------- */
+
+.insight-tag {
+  letter-spacing: 0.02em;
+  text-transform: none;
+  font-size: 12px;
+}
+
+
+/* ---------- 9. Offices ----------
+   Same still card as "Who we are": the map with the office list on top. */
+
+.location-section {
+  --gc: 1;
+  height: auto;
+  padding: 88px 0;
+  background: #fff;
+}
+
+.location-stage {
+  position: relative;
+  height: auto;
+  width: min(1200px, 100% - 48px);
+  margin-inline: auto;
+  overflow: visible;
+}
+
+.location-frame {
+  position: relative;
+  inset: auto;
+  display: block;
+  border-radius: var(--home-radius-card);
+  background: #0c2a4d;
+  box-shadow: 0 18px 40px rgba(19, 60, 110, 0.16);
+}
+
+/* The map sits on top; the office list sits on a navy panel under it,
+   so the list never covers the pins on the map */
+.location-frame img {
+  position: static;
+  height: auto;
+  aspect-ratio: 16 / 7;
+}
+
+.location-shade {
+  display: none;
+}
+
+.location-content {
+  position: relative;
+  left: auto;
+  right: auto;
+  bottom: auto;
+  width: 100%;
+  padding: 40px 48px 44px;
+  opacity: 1;
+  transform: none;
+  pointer-events: auto;
+  color: #fff;
+}
+
+.location-heading {
+  margin-bottom: 28px;
+  font-family: var(--font-serif, 'Playfair Display', Georgia, serif);
+  font-size: clamp(34px, 4.2vw, 52px);
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.015em;
+  color: #fff;
+}
+
+.location-groups {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 26px 72px;
+}
+
+.location-group-title {
+  margin-bottom: 14px;
+  font-weight: 700;
+}
+
+.location-list {
+  list-style: none;
+}
+
+.location-list li {
+  position: relative;
+  margin-bottom: 13px;
+  padding-left: 22px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.1;
+}
+
+.location-list li::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 0;
+  width: 8px;
+  height: 8px;
+  margin-top: -4px;
+  border-radius: 50%;
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.25);
+}
+
+.location-list li small {
+  margin-left: 8px;
+  font-weight: 600;
+  opacity: 0.75;
+}
+
+.location-group-title {
+  font-size: 14px;
+  letter-spacing: 0.02em;
+  text-transform: none;
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.location-list li small {
+  font-size: 12px;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+
+/* ---------- 10. Motion ----------
+   One entrance on the hero, plus the soft reveal on scroll from site-nav.js. */
+
+@keyframes homeRise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+.hero-content > *,
+.ql-bar {
+  animation: homeRise 0.8s var(--home-ease) both;
+}
+
+.hero-content > :nth-child(1) { animation-delay: 0.1s; }
+.hero-content > :nth-child(2) { animation-delay: 0.22s; }
+.hero-content > :nth-child(3) { animation-delay: 0.34s; }
+.ql-bar { animation-delay: 0.5s; }
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-content > *,
+  .ql-bar {
+    animation: none;
+  }
+}
+
+
+/* ---------- 11. Tablet and mobile ---------- */
+
+@media (max-width: 768px) {
+  .who-we-are-section,
+  .location-section {
+    padding: 56px 0;
+  }
+
+  .who-we-are-frame {
+    min-height: 460px;
+  }
+
+  .location-frame img {
+    aspect-ratio: 4 / 3;
+  }
+
+  .who-we-are-content,
+  .location-content {
+    padding: 28px 24px;
+  }
+
+  .who-we-are-heading,
+  .location-heading {
+    font-size: 34px;
+  }
+}
+
+.hero-phrase,
+.press-title,
+.expertise-body h3 {
+  hyphens: auto;
+  -webkit-hyphens: auto;
+  overflow-wrap: break-word;
+}

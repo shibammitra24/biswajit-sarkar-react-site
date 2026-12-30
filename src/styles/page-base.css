@@ -1,0 +1,233 @@
+/* Resets and the header and menu basics that site-nav.css builds on, for redesigned pages. */
+/* --nav-h = nav padding (14+14) + logo (58) + border (1) */
+:root {
+  --brand-blue: #133c6e;
+  --nav-h: 87px;
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: var(--nav-h);
+}
+body {
+  font-family: Arial, sans-serif;
+  background: #fff;
+  color: #222;
+  overflow-x: hidden;
+  position: relative;
+}
+
+/* GRID */
+.nav {
+  position: fixed;
+  z-index: 100;
+}
+.sidebar-overlay {
+  z-index: 1000;
+}
+.sidebar {
+  z-index: 1001;
+}
+
+/* NAV (always white on this page) */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 14px 36px;
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+.nav-logo {
+  text-decoration: none;
+  position: relative;
+  z-index: 2;
+  display: inline-flex;
+}
+.nav-logo img {
+  display: block;
+  height: 58px;
+  width: auto;
+}
+.nav-ham {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  cursor: pointer;
+  margin-left: auto;
+  padding: 6px;
+}
+.nav-ham span {
+  display: block;
+  height: 2px;
+  background: #1a237e;
+  border-radius: 1px;
+}
+.nav-ham span:nth-child(1) {
+  width: 22px;
+}
+.nav-ham span:nth-child(2) {
+  width: 18px;
+}
+.nav-ham span:nth-child(3) {
+  width: 14px;
+}
+
+/* LANGUAGE BUTTON — the nav is always white here, so the button is always dark-on-white */
+.nav .lang-btn {
+  color: #1a237e;
+  background: #fff;
+  border-color: rgba(26, 35, 126, 0.3);
+}
+.nav .lang-btn:hover {
+  background: rgba(26, 35, 126, 0.08);
+}
+
+/* SIDEBAR */
+.sidebar-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(10, 15, 45, 0.55);
+  backdrop-filter: blur(2px);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.3s ease;
+}
+.sidebar-overlay.open {
+  opacity: 1;
+  pointer-events: auto;
+}
+.sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  height: 100%;
+  width: 340px;
+  max-width: 85vw;
+  background: #fff;
+  transform: translateX(100%);
+  transition: transform 0.35s cubic-bezier(0.65, 0, 0.35, 1);
+  overflow-y: auto;
+  padding: 32px 32px 40px;
+  box-shadow: -14px 0 40px rgba(7, 20, 92, 0.18);
+}
+.sidebar.open {
+  transform: translateX(0);
+}
+.sidebar-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 36px;
+}
+.sidebar-logo {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+.sidebar-logo img {
+  display: block;
+  height: 46px;
+  width: auto;
+}
+.sidebar-close {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: rgba(19, 60, 110, 0.06);
+  border: 1px solid rgba(19, 60, 110, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+.sidebar-close svg {
+  width: 15px;
+  height: 15px;
+  stroke: #133c6e;
+  stroke-width: 2;
+}
+.sidebar-group {
+  margin-bottom: 28px;
+}
+.sidebar-group-title {
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  text-transform: uppercase;
+  color: #ff7a30;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+.sidebar-link {
+  display: block;
+  font-size: 16px;
+  font-weight: 600;
+  color: #133c6e;
+  text-decoration: none;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(19, 60, 110, 0.1);
+  cursor: pointer;
+}
+.sidebar-link:hover,
+.sidebar-link.current {
+  color: #ff7a30;
+}
+body.sidebar-lock {
+  overflow: hidden;
+}
+.sidebar-dropdown-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-size: 16px;
+  font-weight: 600;
+  color: #133c6e;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(19, 60, 110, 0.1);
+  cursor: pointer;
+  user-select: none;
+}
+.sidebar-dropdown-toggle:hover {
+  color: #ff7a30;
+}
+.sidebar-caret {
+  width: 13px;
+  height: 13px;
+  stroke: currentColor;
+  stroke-width: 2;
+  fill: none;
+  transition: transform 0.25s ease;
+}
+.sidebar-dropdown-toggle.open .sidebar-caret {
+  transform: rotate(180deg);
+}
+.sidebar-dropdown {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.35s ease;
+}
+.sidebar-dropdown.open {
+  max-height: 400px;
+}
+.sidebar-dropdown .sidebar-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(19, 60, 110, 0.72);
+  padding: 8px 0 8px 14px;
+  border-bottom: none;
+}
+.sidebar-dropdown .sidebar-link:hover,
+.sidebar-dropdown .sidebar-link.current {
+  color: #ff7a30;
+}
+

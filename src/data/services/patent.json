@@ -1,0 +1,250 @@
+{
+  "docTitle": "Patent Services | Biswajit Sarkar",
+  "title": "Patent Services",
+  "intro": "A patent gives an inventor the exclusive right to make, use and sell an invention for 20 years from the date of filing, provided it clears the tests of novelty, inventive step and industrial application.",
+  "topics": [
+    {
+      "id": "patent-searches",
+      "label": "Patent Searches",
+      "blocks": [
+        {
+          "head": {
+            "title": "Patent search & prior-art review",
+            "summary": "A thorough search against India's patent database is what tells an applicant whether an invention is genuinely new. It also does the practical work of shaping the claims that eventually go into the application, well before drafting starts."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "Keyword & field search",
+              "text": "Published and granted applications can be searched by application date, title, abstract, full specification, inventor, application number, filing office or PCT number, combining keywords with Boolean operators and wildcards."
+            },
+            {
+              "title": "Applicant & inventor name search",
+              "text": "Every application or grant recorded against a given applicant or inventor name can be pulled up directly, useful for tracking a competitor's filings or a client's own portfolio."
+            },
+            {
+              "title": "Legal-status check",
+              "text": "Entering a patent number and the on-screen code against the E-register brings up its current legal status, renewal history and bibliographic record."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "8",
+              "text": "categories a search result returns, from priority date to classification and applicant details"
+            },
+            {
+              "value": "3",
+              "text": "columns of detail on a selected result: bibliographic data, specification and status"
+            },
+            {
+              "value": "Free",
+              "text": "to run a search through India's public patent database, published or granted"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patent-registration-process",
+      "label": "Registration Process",
+      "blocks": [
+        {
+          "head": {
+            "title": "Patent registration process",
+            "summary": "Not every idea qualifies. Section 3 of the Patents Act, 1970 sets out subject matter that cannot be patented, so it pays to know the exclusions before drafting begins. From there, registration runs through six connected stages."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Search & drafting",
+              "text": "A prior-art search establishes whether the invention meets the novelty bar, then the application (claims, background, description, drawings and abstract) is drafted to disclose the invention clearly and defensibly."
+            },
+            {
+              "title": "Filing",
+              "text": "Filed through Form 1, generating a receipt with the application number. An early-stage invention can instead be filed as a provisional application, which locks in a priority date and leaves 12 months to submit the complete specification. Start-ups and small entities may claim their status on Form 28 to pay reduced fees."
+            },
+            {
+              "title": "Publication",
+              "text": "Rule 24 keeps an application out of public view for 18 months from filing or priority. An applicant who doesn't want to wait can request early publication on Form 9 under Section 11A(2), which typically publishes within a month."
+            },
+            {
+              "title": "Examination",
+              "text": "Examination isn't automatic. A request must be filed on Form 18 within 31 months of the priority or filing date (reduced from 48 months by the 2024 amendment to the Patents Rules), or expedited under Rule 24C for a higher fee. The Controller assigns an examiner to assess novelty, inventive step and industrial applicability, producing the First Examination Report."
+            },
+            {
+              "title": "Responding to objections",
+              "text": "Objections raised in the First Examination Report are answered with a written response, and a hearing (in person or by video) can be requested if the applicant wants to argue the point directly."
+            },
+            {
+              "title": "Grant & publication",
+              "text": "Once every objection is addressed, the patent is granted and published in the patent journal, opening a 12-month window in which any interested person may file a post-grant opposition."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patent-opposition",
+      "label": "Patent Opposition",
+      "blocks": [
+        {
+          "head": {
+            "title": "Patent opposition",
+            "summary": "Used properly, opposition is a cost-effective check against weak or overreaching patents, without resorting to a full revocation action. India runs the process at two distinct stages, each with its own rules and grounds under Section 25 of the Patents Act."
+          }
+        },
+        {
+          "cards": [
+            {
+              "label": "Section 25(1)",
+              "title": "Pre-grant opposition",
+              "text": "Open to any person once the application is published and before the patent is granted. Grounds include wrongful obtaining of the invention, prior publication or claiming, anticipation by local knowledge or use, lack of inventive step, insufficient disclosure and non-disclosure of a foreign application, among others set out in clauses (a)–(k).",
+              "list": [
+                "Filed on Form 7(A) with supporting statement and evidence",
+                "Only considered once examination has been requested",
+                "Applicant replies with evidence within 3 months of notice"
+              ]
+            },
+            {
+              "label": "Section 25(2)",
+              "title": "Post-grant opposition",
+              "text": "Filed by an interested party within 12 months of the grant being published, on largely the same grounds as a pre-grant challenge. A three-member Opposition Board reviews both sides' evidence and recommends whether the patent should be maintained, amended or revoked.",
+              "list": [
+                "Written statement and evidence filed in duplicate",
+                "Patentee must reply within 2 months or risk revocation",
+                "Following Cipla v. Union of India, the Board's recommendations are shared with both parties before the final hearing"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patent-renewal",
+      "label": "Patent Renewal",
+      "blocks": [
+        {
+          "head": {
+            "title": "Patent renewal",
+            "summary": "A patent's 20-year term only holds if the renewal fee is paid on schedule. Miss it, and the patent lapses and the invention falls into the public domain."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "Annual renewal",
+              "text": "The first renewal fee is due before the start of the patent's third year; after that, it's an annual payment, ideally settled before the current year expires. The 8th-year fee, for instance, is due before the 7th year ends."
+            },
+            {
+              "title": "Late payment window",
+              "text": "A missed deadline can be covered by a 6-month extension against a late fee, which climbs the longer the payment is outstanding and varies by entity type."
+            },
+            {
+              "title": "Restoration of a lapsed patent",
+              "text": "Form 15 can be filed within 18 months of the patent ceasing to have effect, showing the Controller that non-payment was unintentional, backed by supporting documents."
+            },
+            {
+              "title": "Opposing a restoration",
+              "text": "Any interested party can contest a restoration application on Form 14, within 2 months of the restoration request being published, ahead of a hearing before the Controller."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "patent-infringement",
+      "label": "Patent Infringement",
+      "blocks": [
+        {
+          "head": {
+            "title": "Patent infringement",
+            "summary": "Infringement is the unauthorised exploitation of a patented invention, and in most cases the use needs to be commercial in nature. Courts recognise direct and indirect infringement, with remedies that depend on how clearly it can be shown."
+          }
+        },
+        {
+          "cards": [
+            {
+              "title": "Direct infringement",
+              "text": "Making, using, selling, offering for sale or importing the patented product or process without the patentee's consent. The infringer itself carries out the act the patent protects."
+            },
+            {
+              "title": "Indirect infringement",
+              "text": "Inducing, contributing to or facilitating someone else's infringement, for example by supplying a key component knowing it will be used in an infringing product. The Patents Act doesn't codify it, but Indian courts have recognised it."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "Court action",
+              "text": "Infringement suits are filed in a District Court or High Court; customs border measures no longer extend to patents"
+            },
+            {
+              "value": "Injunction",
+              "text": "An interim injunction can follow a strong prima facie case, becoming permanent once infringement is proved at trial"
+            },
+            {
+              "value": "Damages",
+              "text": "Can be refused under Section 111 if the infringer proves they were unaware, and had no reason to believe, the patent existed"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "pct-filing-procedure",
+      "label": "PCT Filing Procedure",
+      "blocks": [
+        {
+          "head": {
+            "title": "Filing internationally through the PCT",
+            "summary": "The Patent Cooperation Treaty, administered by WIPO, lets an applicant seek protection in more than 150 contracting states through a single international application rather than filing separately in each one."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "File with a Receiving Office",
+              "text": "Filed with the Indian Patent Office (Delhi, Mumbai, Kolkata or Chennai) or directly with WIPO's International Bureau, using Form PCT/RO/101 with description, claims, abstract and drawings in English or Hindi, with the prescribed fees paid within a month."
+            },
+            {
+              "title": "Filing date & distribution",
+              "text": "Once the Receiving Office confirms the required details, it accords the international filing date (treated as the actual filing date in every designated country) and distributes a home copy, a record copy to WIPO and a search copy to the International Searching Authority.",
+              "card": {
+                "title": "Documents & information to have ready",
+                "list": [
+                  "Name, address and nationality of the applicant and inventor",
+                  "Title of the invention, plus the priority application number and filing date",
+                  "An address for service in India",
+                  "Power of attorney, once a patent agent is appointed",
+                  "An instrument of assignment, if the applicant isn't the inventor",
+                  "Verification for any document filed in translation"
+                ]
+              }
+            },
+            {
+              "title": "International search",
+              "text": "The ISA produces an International Search Report identifying prior art that could affect patentability, along with a Written Opinion on the invention's potential patentability. Applicants can choose among the competent International Searching Authorities to conduct this search."
+            },
+            {
+              "title": "Publication",
+              "text": "WIPO publishes the international application together with the Search Report, 18 months after the priority date."
+            },
+            {
+              "title": "Optional preliminary examination",
+              "text": "An applicant may request an international preliminary examination, producing an International Preliminary Report on Patentability; if they don't, a report based on the earlier Written Opinion is issued in its place. Amendments can follow the examining authority's written opinion."
+            },
+            {
+              "title": "National phase entry",
+              "text": "Before 30–31 months from the priority date, the applicant files for grant in each country where protection is wanted. In India, the national-phase application is due within 31 months of the priority date, using the international filing date as the effective filing date."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

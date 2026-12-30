@@ -1,0 +1,99 @@
+{
+  "docTitle": "IP Enforcement and Litigation | Biswajit Sarkar",
+  "title": "IP Enforcement and Litigation",
+  "intro": "Registration has value only if it can be enforced. We act in infringement and passing-off suits, in rectification and cancellation proceedings, and in the work before litigation that often settles a dispute.",
+  "topics": [
+    {
+      "id": "what-we-do",
+      "label": "What we do",
+      "blocks": [
+        {
+          "head": {
+            "title": "What we do",
+            "summary": "In some matters a firm cease-and-desist letter is sufficient. In others, urgent interim relief is needed to stop infringing goods from reaching the market."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "Cease-and-desist notices",
+              "text": "We state your rights, explain what the other party is doing and set a date for compliance. If they agree to stop, we record it in a signed undertaking."
+            },
+            {
+              "title": "Infringement and passing-off suits",
+              "text": "We act for plaintiffs and defendants before the Commercial Courts and High Courts. A registered right is enforced through infringement, and an unregistered name with goodwill through passing off."
+            },
+            {
+              "title": "Rectification and cancellation",
+              "text": "We bring proceedings to remove marks and designs that were copied, never used or registered in bad faith, and defend owners whose registration is challenged."
+            },
+            {
+              "title": "Customs recordals",
+              "text": "We record your registered rights with Indian Customs, so that officers can suspend clearance of suspect goods, and handle the follow-up when goods are held."
+            },
+            {
+              "title": "Criminal complaints",
+              "text": "Falsifying a trademark or selling goods under a false one is an offence. We draft and pursue complaints that can lead to a police raid, seizure of stock and prosecution."
+            },
+            {
+              "title": "Domain name disputes",
+              "text": "We file under the INDRP for .in domains and the UDRP for .com and other generic domains, and seek transfer of the domain to the rightful brand owner."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "Civil courts",
+              "text": "Commercial Courts and High Courts, including their IP Divisions"
+            },
+            {
+              "value": "Relief",
+              "text": "Injunctions, damages or an account of profits, and delivery up of infringing goods"
+            },
+            {
+              "value": "Customs",
+              "text": "Intellectual Property Rights (Imported Goods) Enforcement Rules, 2007"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-a-matter-progresses",
+      "label": "How a matter progresses",
+      "blocks": [
+        {
+          "head": {
+            "title": "How a matter progresses",
+            "summary": "The usual course of a matter in India, from first instructions to the final outcome."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Investigation",
+              "text": "We gather evidence of the infringement, including test purchases, market surveys and records of first use."
+            },
+            {
+              "title": "Notice and negotiation",
+              "text": "In many matters a notice and a negotiated undertaking resolve the dispute without proceedings."
+            },
+            {
+              "title": "Mediation or urgent relief",
+              "text": "A commercial suit is ordinarily preceded by mediation. Where urgent interim relief is required, we move the court directly."
+            },
+            {
+              "title": "Suit and interim injunction",
+              "text": "We file the suit with an application for an interim injunction and, where needed, a local commissioner to seize infringing goods."
+            },
+            {
+              "title": "Trial, settlement and appeal",
+              "text": "The matter proceeds to final hearing for a permanent injunction and damages, unless it settles on terms that protect your rights."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

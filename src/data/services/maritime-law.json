@@ -1,0 +1,99 @@
+{
+  "docTitle": "Maritime Law | Biswajit Sarkar",
+  "title": "Maritime Law",
+  "intro": "We support shipowners, charterers, cargo interests and traders in maritime disputes, vessel arrest and the recovery of maritime claims, where time and jurisdiction matter.",
+  "topics": [
+    {
+      "id": "what-we-do",
+      "label": "What we do",
+      "blocks": [
+        {
+          "head": {
+            "title": "What we do",
+            "summary": "The Calcutta High Court is among the courts empowered to hear admiralty matters under the Admiralty Act, 2017."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "Admiralty actions",
+              "text": "We apply for the arrest of a ship, obtain release against security, challenge wrongful arrest and act in the judicial sale of a vessel."
+            },
+            {
+              "title": "Charterparty disputes",
+              "text": "We act for owners, charterers and operators in disputes over unpaid freight, hire, demurrage, off-hire and breaches of charterparty terms."
+            },
+            {
+              "title": "Maritime arbitration",
+              "text": "We represent parties in the arbitration of disputes under charterparties and shipping contracts."
+            },
+            {
+              "title": "Cargo claims",
+              "text": "When cargo is lost, damaged or delivered short, we send notice to the carrier and claim compensation under the bill of lading."
+            },
+            {
+              "title": "Marine insurance",
+              "text": "We review policies, assess claims for cargo loss and vessel casualties, and represent clients in disputes with insurers."
+            },
+            {
+              "title": "Shipping contracts",
+              "text": "We draft and review agreements for ship sale and purchase, chartering, ship management, carriage of cargo and freight forwarding."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "Admiralty",
+              "text": "Admiralty (Jurisdiction and Settlement of Maritime Claims) Act, 2017"
+            },
+            {
+              "value": "Insurance",
+              "text": "Marine Insurance Act, 1963"
+            },
+            {
+              "value": "Courts",
+              "text": "High Courts with admiralty jurisdiction, including the Calcutta High Court"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-a-matter-progresses",
+      "label": "How a matter progresses",
+      "blocks": [
+        {
+          "head": {
+            "title": "How a matter progresses",
+            "summary": "The usual course of a matter in India, from first instructions to the final outcome."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Urgent assessment",
+              "text": "We confirm that the claim is a maritime claim under the Act, and track the vessel's position and expected departure."
+            },
+            {
+              "title": "Arrest of the vessel",
+              "text": "We apply to a High Court for an order of arrest, often within hours, to secure the claim before the ship sails."
+            },
+            {
+              "title": "Security and release",
+              "text": "The vessel is usually released against security, such as a bank guarantee or a letter of undertaking from a P&I club."
+            },
+            {
+              "title": "Decision",
+              "text": "The claim is decided in an admiralty suit or, under most charterparties, by arbitration. We act in both."
+            },
+            {
+              "title": "Recovery",
+              "text": "We enforce the judgment or award against the security, or seek a judicial sale of the vessel where no security is provided."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

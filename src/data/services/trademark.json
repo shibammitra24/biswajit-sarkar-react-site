@@ -1,0 +1,241 @@
+{
+  "docTitle": "Trademark Services | Biswajit Sarkar",
+  "title": "Trademark Services",
+  "intro": "A trademark is what lets a customer tell one brand apart from another: a word, logo, sound or shape that signals where a product or service comes from. Once registered under the Trade Marks Act, 1999, it gives the owner exclusive nationwide rights to that mark for ten years, renewable indefinitely.",
+  "topics": [
+    {
+      "id": "trademark-searches",
+      "label": "Trademark Searches",
+      "blocks": [
+        {
+          "head": {
+            "title": "Trademark search & clearance",
+            "summary": "Before a mark is filed, it needs to be checked against everything already on India's trademark register. A clearance search catches conflicts early, which is far cheaper than fighting an opposition later, and it also shapes how the mark and its class specification get drafted."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "Wordmark & class search",
+              "text": "The IP India public search portal is checked for identical and phonetically similar marks within the relevant Nice Classification class, using wildcard and phonetic search to catch close variants a plain keyword search would miss."
+            },
+            {
+              "title": "Proprietor & applicant name search",
+              "text": "Every mark filed or registered against a given proprietor can be pulled up directly, useful for auditing a client's own portfolio or scoping a competitor's existing filings."
+            },
+            {
+              "title": "Status check",
+              "text": "Entering an application number brings up its current stage (examination, publication, opposition or registration) along with its journal number and renewal history."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "45",
+              "text": "Nice Classification classes a mark can be filed under, covering goods (1–34) and services (35–45)"
+            },
+            {
+              "value": "Free",
+              "text": "to run a wordmark, class or status search through India's public trademark database"
+            },
+            {
+              "value": "Phonetic",
+              "text": "search catches marks that sound alike even when spelled differently, a common source of later objections"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trademark-registration-process",
+      "label": "Registration Process",
+      "blocks": [
+        {
+          "head": {
+            "title": "Trademark registration process",
+            "summary": "Not every mark qualifies for registration. Section 9 bars marks that are merely descriptive or generic, and Section 11 bars marks that conflict with an earlier one. Once a mark clears both, registration runs through six connected stages."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Selection & search",
+              "text": "The proposed mark is checked for distinctiveness and cleared against the register, then the goods or services it will cover are mapped to the correct Nice Classification class or classes."
+            },
+            {
+              "title": "Filing",
+              "text": "Filed on Form TM-A, either online through the e-filing portal or at one of the five Trade Marks Registry offices (Mumbai, Delhi, Kolkata, Chennai or Ahmedabad) on a \"proposed to be used\" or \"used since\" basis, generating an application number and filing date."
+            },
+            {
+              "title": "Examination",
+              "text": "An examiner reviews the application against absolute grounds (Section 9) and relative grounds (Section 11), then issues an Examination Report. The applicant must respond within 30 days, addressing every objection raised."
+            },
+            {
+              "title": "Show-cause hearing",
+              "text": "If the Registrar isn't satisfied by the written response, a show-cause hearing is scheduled where the applicant can argue the mark's distinctiveness and registrability in person."
+            },
+            {
+              "title": "Acceptance & publication",
+              "text": "Once accepted, the mark is advertised in the Trade Marks Journal, opening a four-month window in which any person may oppose the registration."
+            },
+            {
+              "title": "Registration",
+              "text": "If no opposition is filed, or an opposition is decided in the applicant's favour, the Registry issues the registration certificate, valid for ten years from the date of the application, renewable indefinitely thereafter."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trademark-opposition",
+      "label": "Trademark Opposition",
+      "blocks": [
+        {
+          "head": {
+            "title": "Trademark opposition & rectification",
+            "summary": "A mark can be challenged at two different points: before it registers, and after. India keeps both routes open under the Trade Marks Act, each with its own procedure and its own forum."
+          }
+        },
+        {
+          "cards": [
+            {
+              "label": "Section 21",
+              "title": "Opposition (pre-registration)",
+              "text": "Open to any person, filed on Form TM-O within four months of the mark's advertisement in the Trade Marks Journal. Grounds typically combine a lack of distinctiveness or descriptiveness under Section 9 with deceptive similarity to an earlier mark, bad faith, or a likelihood of public confusion under Section 11.",
+              "list": [
+                "Applicant files a counter-statement within 2 months of notice",
+                "Both sides file evidence by affidavit in successive rounds",
+                "Registrar hears both parties before deciding to allow or refuse the mark"
+              ]
+            },
+            {
+              "label": "Section 57",
+              "title": "Rectification & cancellation (post-registration)",
+              "text": "Filed by an aggrieved person before the Registrar or the relevant High Court, seeking to remove or correct a mark already on the register. Common grounds include wrongful registration, an entry made without sufficient cause, or non-use of the mark for a continuous period of five years and three months.",
+              "list": [
+                "Petition sets out the specific ground and supporting evidence",
+                "Registered proprietor is given the opportunity to respond and defend the entry",
+                "A successful petition can lead to removal, amendment or limitation of the registration"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trademark-renewal",
+      "label": "Trademark Renewal",
+      "blocks": [
+        {
+          "head": {
+            "title": "Trademark renewal",
+            "summary": "A trademark registration runs for ten years from the date of application, and it can be renewed indefinitely, but only if the renewal is filed on time. Miss the window entirely, and the mark is removed from the register."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "Ten-year renewal cycle",
+              "text": "Filed on Form TM-R, ideally within one year before the registration expires, extending protection for a further ten years each time, with no limit on the number of renewals."
+            },
+            {
+              "title": "Grace period",
+              "text": "A renewal filed after expiry can still be accepted within a six-month grace period against a surcharge, keeping the mark's protection continuous provided the fee is paid in time."
+            },
+            {
+              "title": "Restoration of a removed mark",
+              "text": "Once a mark is removed for non-renewal, Form TM-R can still be filed within one year of the registration's expiry, with reasons for the delay, asking the Registrar to restore it to the register."
+            },
+            {
+              "title": "Recording ownership changes",
+              "text": "Any change of proprietor, name or address should be recorded against the registration as it happens. An out-of-date register entry can complicate renewal, licensing or enforcement later."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "trademark-infringement",
+      "label": "Trademark Infringement",
+      "blocks": [
+        {
+          "head": {
+            "title": "Trademark infringement",
+            "summary": "Infringement is the unauthorised commercial use of an identical or deceptively similar mark on the same or related goods and services. India protects both registered marks through statute and unregistered marks through the common-law action of passing off."
+          }
+        },
+        {
+          "cards": [
+            {
+              "label": "Section 29",
+              "title": "Infringement (registered marks)",
+              "text": "Arises from the unauthorised commercial use of a mark identical or deceptively similar to a registered one, on the same or similar goods or services, in a manner likely to cause confusion or suggest a false association with the registered proprietor."
+            },
+            {
+              "label": "Common law",
+              "title": "Passing off (unregistered marks)",
+              "text": "Available even without registration, built on proving goodwill in the mark, a misrepresentation likely to deceive the public, and damage (or likely damage) to that goodwill as a result."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "Injunction",
+              "text": "An interim injunction can follow prima facie evidence, becoming permanent once infringement is proved at trial"
+            },
+            {
+              "value": "Damages",
+              "text": "Awarded as compensation or an account of the infringer's profits, once infringement is established"
+            },
+            {
+              "value": "Customs",
+              "text": "A recorded trademark can be flagged with Customs to block counterfeit goods at the border"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "madrid-filing-procedure",
+      "label": "International Filing",
+      "blocks": [
+        {
+          "head": {
+            "title": "Filing internationally through the Madrid Protocol",
+            "summary": "The Madrid Protocol, administered by WIPO, lets an Indian applicant seek trademark protection across its member countries through a single international application, rather than filing separately before each national office."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Secure a base application or registration",
+              "text": "A Madrid filing needs a corresponding Indian trademark application or registration to build on. The international application cannot cover a broader mark or class scope than this base right. For five years after international registration, it stays dependent on the base right: if the Indian mark is refused or cancelled in that period, the international registration falls with it."
+            },
+            {
+              "title": "File the international application",
+              "text": "Filed on Form MM2 through the Indian Trade Marks Registry, acting as the Office of Origin, designating each member country in which protection is wanted and paying the applicable WIPO fees."
+            },
+            {
+              "title": "WIPO formalities review",
+              "text": "WIPO checks the classification and formal requirements, then enters the mark in the International Register and publishes it in the WIPO Gazette of International Marks."
+            },
+            {
+              "title": "National examination",
+              "text": "WIPO forwards the application to each designated country's trademark office, which examines it under its own domestic law and within its own statutory timeline, generally within 12 to 18 months."
+            },
+            {
+              "title": "Grant or provisional refusal",
+              "text": "A designated office may issue a provisional refusal within its statutory period, which is then argued out under that country's local procedure; otherwise, protection is deemed granted there once the period lapses."
+            },
+            {
+              "title": "Renewal & centralised management",
+              "text": "The international registration runs for ten years from the date of registration and is renewed in one filing through WIPO covering every designated country, with later changes of ownership, name or address also recorded centrally rather than country by country."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

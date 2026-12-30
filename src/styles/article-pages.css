@@ -1,0 +1,315 @@
+/* Landmark case and blog pages. The top of the page comes from main-pages.css; headings, text, photos and the
+   list of other cases from home-sections.css. */
+
+.page-top--pale {
+  background: #cfe3fd;
+}
+
+/* ---------- Photo at the top ---------- */
+.page-top--photo {
+  min-height: 0;
+  align-items: center;
+}
+.page-top--photo > div:first-child {
+  padding-right: clamp(24px, 4vw, 64px);
+}
+.page-top--photo time {
+  display: block;
+  margin-top: 24px;
+  color: #173558;
+  font-size: 1.125rem;
+}
+.page-top--photo > .top-photo {
+  padding: clamp(40px, 7vh, 72px) clamp(24px, 8vw, 120px) clamp(40px, 7vh, 72px) 0;
+}
+.top-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  border-radius: 14px;
+  background: #fff;
+  object-fit: cover;
+}
+.top-photo.is-wide img {
+  aspect-ratio: auto 3 / 2; /* 3 / 2 until the picture has loaded, then its own shape */
+}
+.top-photo.is-whole img {
+  padding: clamp(20px, 3vw, 44px);
+  object-fit: contain;
+}
+
+/* ---------- Case: facts beside the text ---------- */
+.case-detail {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr);
+  gap: 56px clamp(40px, 7vw, 112px);
+  padding: clamp(80px, 14vh, 144px) clamp(24px, 8vw, 120px);
+  background: #fff;
+}
+.case-facts {
+  align-self: start;
+  border-top: 1px solid #c6d6ea;
+}
+.case-facts > div {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.5fr);
+  gap: 4px 24px;
+  padding: 14px 0;
+  border-bottom: 1px solid #c6d6ea;
+  font-size: 1.0625rem;
+  line-height: 1.45;
+}
+.case-facts dt {
+  color: #3a5478;
+}
+.case-facts dd {
+  margin: 0;
+  color: #0a1f3d;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.case-story h2 {
+  margin-bottom: 12px;
+  color: #0a1f3d;
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: clamp(1.5rem, 2.2vw, 2rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+.case-story section + section {
+  margin-top: 44px;
+}
+.case-story .home-text {
+  max-width: 62ch;
+  font-size: 1.1875rem;
+}
+.share-links {
+  margin-top: 56px;
+  padding-top: 28px;
+  border-top: 1px solid #c6d6ea;
+}
+.share-links h2 {
+  margin-bottom: 12px;
+  color: #0a1f3d;
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+}
+.share-links ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  list-style: none;
+}
+.share-links :is(a, button) {
+  display: inline-block;
+  min-height: 44px;
+  padding: 8px 0;
+  border: 0;
+  background: none;
+  font-family: inherit;
+  cursor: pointer;
+}
+.share-links p {
+  min-height: 1.6em;
+  margin-top: 4px;
+  color: #3a5478;
+}
+
+/* ---------- Article: list of contents beside the text ---------- */
+.article-body {
+  display: grid;
+  grid-template-columns: minmax(200px, 280px) minmax(0, 720px);
+  gap: clamp(40px, 7vw, 112px);
+  padding: clamp(64px, 11vh, 112px) clamp(24px, 8vw, 120px) clamp(80px, 14vh, 144px);
+  background: #fff;
+}
+.article-body--short {
+  grid-template-columns: minmax(0, 720px); /* no headings, so no list of contents */
+}
+.article-contents {
+  position: sticky;
+  top: calc(var(--nav-h) + 32px);
+  align-self: start;
+  max-height: calc(100vh - var(--nav-h) - 64px);
+  overflow-y: auto;
+}
+.article-contents h2 {
+  margin-bottom: 8px;
+  color: #3a5478;
+  font-size: 1.0625rem;
+  font-weight: 600;
+}
+.article-contents ol {
+  list-style: none;
+}
+.article-contents li + li {
+  border-top: 1px solid #d5e1f0;
+}
+.article-contents a {
+  display: block;
+  padding: 10px 0;
+  color: #0a1f3d;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.35;
+  text-decoration: none;
+}
+.article-contents a:hover {
+  text-decoration: underline;
+  text-decoration-color: #ff7a30;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+.article-contents a:focus-visible {
+  outline: 2px solid #133c6e;
+  outline-offset: -2px;
+}
+.article-text {
+  color: #2f4a6d;
+  font-size: 1.1875rem;
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+.article-text > * + * {
+  margin-top: 22px;
+}
+.article-text > h2 {
+  margin-top: 60px;
+  color: #0a1f3d;
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: clamp(1.625rem, 2.4vw, 2.125rem);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  text-wrap: balance;
+  scroll-margin-top: 32px;
+}
+.article-text > h2:first-child {
+  margin-top: 0;
+}
+.article-text > h2 + * {
+  margin-top: 16px;
+}
+.article-text strong {
+  color: #0a1f3d;
+  font-weight: 700;
+}
+.article-text ul {
+  display: grid;
+  gap: 12px;
+  padding-left: 1.2em;
+}
+.article-text li::marker {
+  color: #ff7a30;
+}
+.article-text .article-question {
+  display: block;
+  margin-bottom: 4px;
+}
+.article-text .article-summary {
+  padding: clamp(24px, 3vw, 36px);
+  border-radius: 16px;
+  background: #ffeadb;
+}
+.article-text blockquote {
+  padding: clamp(24px, 3vw, 36px);
+  border-radius: 16px;
+  color: #0a1f3d;
+  background: #cfe3fd;
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: clamp(1.25rem, 1.9vw, 1.5rem);
+  font-weight: 600;
+  line-height: 1.35;
+  letter-spacing: -0.015em;
+}
+.article-text .article-sources,
+.article-text .article-note {
+  font-size: 1rem;
+  line-height: 1.55;
+}
+.article-text .case-facts {
+  margin-top: 32px;
+}
+.article-table {
+  overflow-x: auto;
+}
+.article-table table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 1.0625rem;
+  line-height: 1.45;
+}
+.article-table caption {
+  padding-bottom: 12px;
+  color: #0a1f3d;
+  font-weight: 700;
+  text-align: left;
+}
+.article-table :is(th, td) {
+  padding: 13px 16px;
+  border-bottom: 1px solid #c6d6ea;
+  text-align: left;
+}
+.article-table th {
+  border-bottom: 0;
+  color: #fff;
+  background: #133c6e;
+}
+.article-table th:first-child {
+  border-radius: 10px 0 0 0;
+}
+.article-table th:last-child {
+  border-radius: 0 10px 0 0;
+}
+.article-table td:last-child {
+  color: #0a1f3d;
+  font-weight: 700;
+}
+
+/* ---------- Other cases and articles ---------- */
+.other-cases,
+.more-articles {
+  background: #edf4fd;
+}
+.other-cases .cases-list {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+@media (max-width: 900px) {
+  .case-detail,
+  .article-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .article-contents {
+    display: none;
+  }
+  .page-top--photo > .top-photo {
+    padding: 0 clamp(24px, 8vw, 120px) 48px;
+  }
+}
+@media (max-width: 640px) {
+  .case-story .home-text {
+    font-size: 1.125rem;
+  }
+  .other-cases .cases-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .article-text {
+    font-size: 1.125rem;
+    line-height: 1.65;
+  }
+  .article-text > h2 {
+    margin-top: 48px;
+  }
+  .article-table :is(th, td) {
+    padding: 12px 10px;
+  }
+}
+@media (max-width: 380px) {
+  .page-top--photo .home-heading {
+    font-size: 1.75rem; /* fits the long names in article titles */
+  }
+}

@@ -1,0 +1,175 @@
+/* The animated drawings of the practice areas, on the home page and the service pages.
+   Every rule outside the animations describes the finished picture, which is also what
+   visitors see who have asked their device for less movement. */
+
+.practice-patent,
+.practice-design,
+.practice-international,
+.practice-technology,
+.practice-sports {
+  background: #a5cbfc;
+}
+.practice-trademark,
+.practice-litigation,
+.practice-corporate,
+.practice-arbitration,
+.practice-media,
+.practice-mergers {
+  background: #ffe0cc;
+}
+.practice-copyright,
+.practice-gi,
+.practice-trade,
+.practice-maritime,
+.practice-fashion {
+  background: #cfe3fd;
+}
+
+.practice-art {
+  display: block;
+  width: 100%;
+}
+.practice-art text:not([fill]) {
+  fill: #0a1f3d;
+}
+.practice-art text {
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  text-anchor: middle;
+}
+.practice-art.is-paused * {
+  animation-play-state: paused !important;
+}
+
+.art-mark {
+  fill: none;
+  stroke: #fff;
+  stroke-width: 6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.art-pattern {
+  fill: none;
+  stroke: #133c6e;
+  stroke-width: 12;
+}
+.art-shape {
+  fill: none;
+  stroke: #0a1f3d;
+  stroke-width: 18;
+  stroke-linejoin: round;
+}
+.art-meridians {
+  fill: none;
+  stroke: #a5cbfc;
+  stroke-width: 4;
+}
+.art-ship {
+  transform-origin: 320px 280px;
+}
+
+/* The movement of a drawing, see PracticeArt.jsx. --at: when it starts. --from: where it comes from. */
+.story-in,
+.story-move {
+  transform-box: fill-box;
+  transform-origin: var(--origin, center);
+}
+.story-line {
+  fill: none;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .story-in {
+    animation: story-in 0.4s var(--at) cubic-bezier(0.22, 1, 0.36, 1) backwards;
+  }
+  .story-move {
+    animation: story-move 0.8s var(--at) cubic-bezier(0.5, 0, 0.2, 1) backwards;
+  }
+  .story-line {
+    stroke-dasharray: 1 1;
+    animation: story-line 0.6s var(--at) ease-in-out backwards;
+  }
+  .art-ship {
+    animation: art-bob 5s ease-in-out infinite alternate;
+  }
+  .art-wave {
+    animation: art-wave 6s linear infinite;
+  }
+  .art-wave-back {
+    animation-duration: 9s;
+    animation-direction: reverse;
+  }
+}
+@keyframes story-in {
+  from {
+    opacity: 0;
+    transform: var(--from);
+  }
+}
+@keyframes story-move {
+  from {
+    transform: var(--from);
+  }
+}
+@keyframes story-line {
+  from {
+    opacity: 0;
+    stroke-dashoffset: 1;
+  }
+  1% {
+    opacity: 1;
+  }
+}
+@keyframes art-bob {
+  from {
+    transform: translateY(-5px) rotate(-1.2deg);
+  }
+  to {
+    transform: translateY(5px) rotate(1.2deg);
+  }
+}
+@keyframes art-wave {
+  to {
+    transform: translateX(-160px);
+  }
+}
+
+/* Used by the drawings of the other pages. */
+@keyframes art-stamp {
+  0% {
+    opacity: 0;
+    transform: scale(1.7);
+  }
+  4%,
+  90% {
+    opacity: 1;
+    transform: none;
+  }
+  95%,
+  100% {
+    opacity: 0;
+    transform: none;
+  }
+}
+@keyframes art-line {
+  0% {
+    stroke-dashoffset: 1;
+    opacity: 0;
+  }
+  0.5% {
+    opacity: 1;
+  }
+  8%,
+  80% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  86%,
+  100% {
+    stroke-dashoffset: 0;
+    opacity: 0;
+  }
+}

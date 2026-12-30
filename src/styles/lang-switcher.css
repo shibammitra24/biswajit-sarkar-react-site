@@ -1,0 +1,129 @@
+.lang-switch {
+  position: relative;
+  margin-left: auto;
+}
+.nav .nav-ham {
+  margin-left: 0;
+}
+.lang-btn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 14px;
+  border-radius: 30px;
+  cursor: pointer;
+  font:
+    700 13px Arial,
+    sans-serif;
+  letter-spacing: 0.5px;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.55);
+  transition:
+    background 0.25s,
+    color 0.25s,
+    border-color 0.25s;
+}
+.lang-btn svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+}
+.nav.scrolled .lang-btn {
+  color: #1a237e;
+  background: #fff;
+  border-color: rgba(26, 35, 126, 0.3);
+}
+.lang-btn:hover {
+  background: rgba(255, 255, 255, 0.25);
+}
+.nav.scrolled .lang-btn:hover {
+  background: rgba(26, 35, 126, 0.08);
+}
+.nav .lang-btn .lang-arrow {
+  width: 13px !important;
+  height: 13px !important;
+  margin-left: -1px;
+  stroke-width: 2.6 !important;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  transition: transform 0.2s ease;
+}
+.lang-btn[aria-expanded='true'] .lang-arrow {
+  transform: rotate(180deg);
+}
+
+/* The list of languages. While closed it is also hidden from the keyboard and screen readers. */
+.lang-list {
+  position: absolute;
+  top: calc(100% + 12px);
+  right: 0;
+  z-index: 3;
+  width: 204px;
+  margin: 0;
+  padding: 8px;
+  border: 1px solid #c6d6ea;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 16px 36px rgba(19, 60, 110, 0.16);
+  list-style: none;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(-6px);
+  transition:
+    opacity 0.18s ease,
+    transform 0.18s ease,
+    visibility 0s 0.18s;
+}
+.lang-list.is-open {
+  visibility: visible;
+  opacity: 1;
+  transform: none;
+  transition-delay: 0s;
+}
+.lang-list button {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 0;
+  border-radius: 8px;
+  color: #0a1f3d;
+  background: none;
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: 1.0625rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-align: left;
+  cursor: pointer;
+}
+.lang-list button:hover {
+  background: #edf4fd;
+}
+.lang-list button[aria-current] {
+  background: #cfe3fd;
+}
+.lang-list button:focus-visible {
+  outline: 2px solid #133c6e;
+  outline-offset: -2px;
+}
+.lang-list svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: #c2410c;
+  stroke-width: 3;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+@media (prefers-reduced-motion: reduce) {
+  .lang-list,
+  .nav .lang-btn .lang-arrow {
+    transition: none;
+  }
+}

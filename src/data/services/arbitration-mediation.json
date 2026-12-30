@@ -1,0 +1,99 @@
+{
+  "docTitle": "Arbitration and Mediation | Biswajit Sarkar",
+  "title": "Arbitration and Mediation",
+  "intro": "Many disputes over licences, distribution, technology transfer and brand use are better resolved outside court. Arbitration gives a binding decision from a tribunal the parties choose. Mediation gives an outcome the parties control.",
+  "topics": [
+    {
+      "id": "what-we-do",
+      "label": "What we do",
+      "blocks": [
+        {
+          "head": {
+            "title": "What we do",
+            "summary": "We advise when the clause is drafted, represent clients in the proceedings, and act in related court applications for interim relief and enforcement."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "Dispute resolution clauses",
+              "text": "We draft clauses that set out negotiation, mediation and arbitration, the appointment of arbitrators, the seat and the governing law."
+            },
+            {
+              "title": "International arbitration",
+              "text": "We represent clients in cross-border commercial and investment disputes, from the choice of arbitrators to the enforcement or challenge of an award."
+            },
+            {
+              "title": "Domestic arbitration",
+              "text": "We advise and represent clients at every stage of arbitration under the Arbitration and Conciliation Act, 1996."
+            },
+            {
+              "title": "Court applications",
+              "text": "We handle applications to appoint an arbitrator or grant interim relief, and challenges to an award on the limited grounds the Act allows."
+            },
+            {
+              "title": "Mediation",
+              "text": "A neutral mediator helps the parties reach a solution both accept. We handle the process from negotiation to the settlement agreement."
+            },
+            {
+              "title": "Negotiated settlement",
+              "text": "Licensing, franchising and royalty agreements can end an intellectual property dispute without long litigation. We draft them to cover every important point."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "Arbitration",
+              "text": "Arbitration and Conciliation Act, 1996"
+            },
+            {
+              "value": "Mediation",
+              "text": "Mediation Act, 2023, and section 12A of the Commercial Courts Act, 2015"
+            },
+            {
+              "value": "Foreign awards",
+              "text": "New York Convention, to which India is a party"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "how-a-matter-progresses",
+      "label": "How a matter progresses",
+      "blocks": [
+        {
+          "head": {
+            "title": "How a matter progresses",
+            "summary": "The usual course of a matter in India, from first instructions to the final outcome."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Clause and claim review",
+              "text": "We read the dispute resolution clause, check limitation and assess the strength and value of the claim or defence."
+            },
+            {
+              "title": "Notice or mediation",
+              "text": "We serve a notice invoking arbitration, or propose mediation where a negotiated outcome serves the client better."
+            },
+            {
+              "title": "Tribunal and interim measures",
+              "text": "We agree on the arbitrators or apply to the court to appoint them, and seek interim measures to protect assets."
+            },
+            {
+              "title": "Pleadings and hearing",
+              "text": "We prepare the claim or defence, evidence and submissions. A domestic award is ordinarily due within 12 months of completion of pleadings."
+            },
+            {
+              "title": "Award and enforcement",
+              "text": "We enforce the award as a decree of court, or act in any challenge to it, which must be brought within three months of receipt."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

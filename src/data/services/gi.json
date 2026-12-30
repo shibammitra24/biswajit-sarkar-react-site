@@ -1,0 +1,241 @@
+{
+  "docTitle": "Geographical Indication Services | Biswajit Sarkar",
+  "title": "Geographical Indication Services",
+  "intro": "A geographical indication marks out a good (Darjeeling Tea, Kanchipuram Silk, Basmati Rice) as coming from a specific place, where a quality, reputation or other characteristic of the good is essentially owed to that origin. Registered under the Geographical Indications of Goods (Registration & Protection) Act, 1999, it protects an entire producing community rather than a single owner.",
+  "topics": [
+    {
+      "id": "gi-basics",
+      "label": "GI Basics & Search",
+      "blocks": [
+        {
+          "head": {
+            "title": "What qualifies, and who can apply",
+            "summary": "A geographical indication is collective by nature. It belongs to everyone producing the good in that region, not to one company. Section 11 of the Act reflects that: only an association of persons, producers, or an organisation or authority representing producers' interests can apply, not an individual producer alone."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "What counts as a GI",
+              "text": "Section 2(1)(e) defines it as an indication identifying goods as originating in a region, where a given quality, reputation or other characteristic is essentially attributable to that geographical origin. Agricultural produce, natural goods, manufactured goods, handicrafts and foodstuffs can all qualify."
+            },
+            {
+              "title": "Register search",
+              "text": "The Register of Geographical Indications, maintained by the GI Registry in Chennai, can be checked by name or class to see whether the term is already registered or pending, and who its authorised users are."
+            },
+            {
+              "title": "Authorised users",
+              "text": "Registering the GI itself and registering as an authorised user are two separate steps under Section 17. Only an authorised user, once entered on the Register, is entitled to use the GI on their goods."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "Collective",
+              "text": "right: a GI is registered for a community of producers, never for one individual owner"
+            },
+            {
+              "value": "2 parts",
+              "text": "to the Register: Part A for the GI itself, Part B for its authorised users"
+            },
+            {
+              "value": "Chennai",
+              "text": "is where the GI Registry, the sole registering authority for India, is based"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gi-registration-process",
+      "label": "Registration Process",
+      "blocks": [
+        {
+          "head": {
+            "title": "GI registration process",
+            "summary": "Section 9 bars registration of terms that are generic, deceptive, or contrary to law or morality. Once a term clears that bar, registration runs through six stages and calls for more supporting evidence than a typical trademark filing."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "Application",
+              "text": "Filed under Section 11 by the producer association, along with a statement of how the good's quality or reputation is tied to the region, a map of the geographical area, and particulars of the producers it covers."
+            },
+            {
+              "title": "Examination",
+              "text": "An examiner reviews the application against Section 9's grounds for refusal and the supporting evidence of the good's link to its origin, issuing an examination report that the applicant must respond to within the prescribed period."
+            },
+            {
+              "title": "Show-cause hearing",
+              "text": "If objections in the examination report aren't resolved on paper, the applicant can request a hearing before the Registrar to argue the case directly."
+            },
+            {
+              "title": "Acceptance & publication",
+              "text": "An accepted application is published in the Geographical Indications Journal, opening a three-month window (extendable by a further month on request) during which any person may oppose it."
+            },
+            {
+              "title": "Opposition period",
+              "text": "If no opposition is filed, or one is filed and decided in the applicant's favour, the application proceeds to registration."
+            },
+            {
+              "title": "Registration & certificate",
+              "text": "The GI is entered in Part A of the Register and a Certificate of Registration issued. Producers can then apply separately, under Section 17, to be entered in Part B as authorised users."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gi-opposition",
+      "label": "GI Opposition",
+      "blocks": [
+        {
+          "head": {
+            "title": "GI opposition & rectification",
+            "summary": "As with trademarks, a GI can be challenged before it registers and after. The grounds and the forum differ depending on which stage the challenge is raised at."
+          }
+        },
+        {
+          "cards": [
+            {
+              "label": "Section 14",
+              "title": "Opposition (pre-registration)",
+              "text": "Filed in the prescribed form within three months of the application's advertisement in the GI Journal, extendable by one further month on request. Common grounds include the term being generic, deceptively similar to an existing GI or trademark, or the application falling foul of Section 9 or Section 10's requirements.",
+              "list": [
+                "Applicant files a counter-statement within 2 months of notice",
+                "Both sides file evidence in successive rounds",
+                "Registrar hears both parties before deciding whether to register the GI"
+              ]
+            },
+            {
+              "label": "Section 27",
+              "title": "Rectification & cancellation (post-registration)",
+              "text": "Filed by an aggrieved person before the Registrar or the relevant High Court, which took over the former Appellate Board's role under the Tribunals Reforms Act, 2021, seeking to remove or correct an entry made without sufficient cause, wrongly remaining on the Register, or no longer reflecting the good's link to its region.",
+              "list": [
+                "Petition sets out the specific ground and supporting evidence",
+                "The registered proprietor is given an opportunity to respond",
+                "Outcome can be removal, correction or amendment of the entry"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gi-renewal",
+      "label": "GI Renewal",
+      "blocks": [
+        {
+          "head": {
+            "title": "GI renewal",
+            "summary": "A GI registration runs for ten years from the date of registration, much like a trademark, and can be renewed indefinitely, but the registration of an authorised user needs to be kept current separately."
+          }
+        },
+        {
+          "points": [
+            {
+              "title": "Ten-year renewal cycle",
+              "text": "Filed in the prescribed form ahead of expiry, renewing the GI entry in Part A of the Register for a further ten years, with no cap on the number of renewals."
+            },
+            {
+              "title": "Late renewal",
+              "text": "A renewal filed after expiry can still be accepted within a grace period against a surcharge, keeping the registration's protection continuous."
+            },
+            {
+              "title": "Restoration of a removed GI",
+              "text": "A GI removed for non-renewal can still be restored on showing sufficient cause and paying the additional prescribed fee, within the period allowed under the Rules."
+            },
+            {
+              "title": "Keeping the authorised-user list current",
+              "text": "Each authorised user's own registration under Part B needs to be renewed and, as producers join or leave the association, the list should be kept up to date so enforcement isn't complicated later."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "gi-infringement",
+      "label": "GI Infringement",
+      "blocks": [
+        {
+          "head": {
+            "title": "GI infringement",
+            "summary": "Section 22 covers more than simple counterfeiting. A use that misleads the public about a good's true origin can infringe even where it's dressed up with a qualifier like \"style\" or \"type\"."
+          }
+        },
+        {
+          "cards": [
+            {
+              "label": "Section 22",
+              "title": "Direct misuse",
+              "text": "Using a registered GI on goods that don't originate from the specified region, or using it in a way that suggests a false geographical origin to the public, or that amounts to unfair competition against genuine producers."
+            },
+            {
+              "label": "Section 22",
+              "title": "Disguised misuse",
+              "text": "Using the GI on comparable goods from elsewhere even where the true origin is separately indicated, or where the GI is used alongside words like \"kind\", \"style\", \"type\" or \"imitation\". The qualifier doesn't cure the confusion the Act is aimed at."
+            }
+          ]
+        },
+        {
+          "facts": [
+            {
+              "value": "Civil",
+              "text": "Injunction, damages and an account of profits are available under Section 67 once infringement is shown"
+            },
+            {
+              "value": "Criminal",
+              "text": "Sections 39 and 40 make falsifying a GI, or falsely applying one to goods, an offence carrying imprisonment and a fine"
+            },
+            {
+              "value": "Customs",
+              "text": "Goods falsely bearing a registered GI can be flagged with Customs for seizure at the border"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "international-protection",
+      "label": "International Protection",
+      "blocks": [
+        {
+          "head": {
+            "title": "International protection",
+            "summary": "GIs don't have a single filing route the way patents have the PCT or trademarks have the Madrid Protocol. India isn't party to the Lisbon Agreement's Geneva Act, the treaty that offers that kind of unified registration, so protection abroad is built country by country."
+          }
+        },
+        {
+          "steps": [
+            {
+              "title": "TRIPS baseline",
+              "text": "Articles 22 to 24 of the WTO's TRIPS Agreement require every member country to offer some legal means of preventing GI misuse, with an additional, stricter layer of protection reserved for wines and spirits."
+            },
+            {
+              "title": "No single international registration",
+              "text": "Because India hasn't joined the Lisbon Agreement or its 2015 Geneva Act, an Indian GI holder can't get protection across multiple countries through one WIPO filing the way a Madrid trademark application can."
+            },
+            {
+              "title": "Filing abroad, country by country",
+              "text": "Where a jurisdiction has its own GI regime (the EU's PDO/PGI system, for instance), protection is sought by filing directly with that country's or region's designated authority, under its own procedure and evidentiary standards. Darjeeling Tea, for example, became a Protected Geographical Indication in the EU in 2011 this way."
+            },
+            {
+              "title": "Bilateral & trade-agreement recognition",
+              "text": "GIs can also be protected abroad through bilateral or free trade agreements, which often list each side's GIs for mutual recognition, rather than through a single treaty mechanism."
+            },
+            {
+              "title": "Reciprocal protection for foreign GIs in India",
+              "text": "India extends registration under the Act to GIs originating in WTO member countries and other notified countries on a reciprocal basis, following the same registration process as an Indian GI."
+            },
+            {
+              "title": "Ongoing policy discussion",
+              "text": "India's possible accession to the Geneva Act of the Lisbon Agreement remains under policy discussion. Joining it would let Indian GI holders seek recognition across all its member states through a single filing."
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
