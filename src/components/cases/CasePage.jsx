@@ -28,7 +28,7 @@ export default function CasePage({ path, content, rows }) {
   const others = landmarkCases.filter(({ to }) => to !== path).slice(0, 2);
 
   return (
-    <Page title={content.docTitle} description={content.lead} styles={STYLES} activePath="/highlights">
+    <Page title={tLabel(content.docTitle)} description={content.lead} styles={STYLES} activePath="/highlights">
       <section className={`page-top page-top--photo page-top--${content.colour}`}>
         <div>
           <h1 className="home-heading">{tLabel(title)}</h1>
@@ -63,7 +63,7 @@ export default function CasePage({ path, content, rows }) {
                 <p className="home-text">{t(text)}</p>
               </section>
             ))}
-            <ShareLinks heading={tLabel('Share this case')} title={content.docTitle} t={tLabel} />
+            <ShareLinks heading={tLabel('Share this case')} title={tLabel(content.docTitle)} t={tLabel} />
           </div>
         </div>
         <section className="cases-section other-cases">

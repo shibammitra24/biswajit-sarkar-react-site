@@ -8,7 +8,6 @@ export default function JagannathTemple() {
   return (
     <ArticlePage
       path="/news/jagannath-temple"
-      docTitle="Can a Temple Own a Name? Jagannath Temple Says Yes | Biswajit Sarkar"
       description="The Shree Jagannath Temple Administration (SJTA) of the 12th-century Puri shrine has secured trademarks for sacred keywords and a logomark for its official logo, laying down a mechanism for the preservation of cultural identity and ethical business."
       lead={t(
         "Puri Jagannath Temple Secures IP Protection for 'Sacred' Words: A Move in the Right Direction for Heritage, Culture, and Business",

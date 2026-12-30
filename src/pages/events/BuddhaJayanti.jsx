@@ -8,7 +8,6 @@ export default function BuddhaJayanti() {
   return (
     <ArticlePage
       path="/events/buddha-jayanti"
-      docTitle="Lord Buddha Jayanti | Biswajit Sarkar"
     >
       <p>
         {t(

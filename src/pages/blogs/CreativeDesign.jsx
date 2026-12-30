@@ -8,7 +8,6 @@ export default function CreativeDesign() {
   return (
     <ArticlePage
       path="/blogs/creative-design"
-      docTitle="Creative Design Protection in India | Biswajit Sarkar"
     >
       <p>
         {t(

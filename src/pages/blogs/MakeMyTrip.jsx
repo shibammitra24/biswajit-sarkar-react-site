@@ -8,7 +8,6 @@ export default function MakeMyTrip() {
   return (
     <ArticlePage
       path="/blogs/makemytrip"
-      docTitle="MakeMyTrip vs MakeMyIndiaTrip: The Trade Mark War | Biswajit Sarkar"
       lead={t('When Reputation Travels Faster Than Innovation: Lessons from MakeMyTrip (India) (P) Ltd. v. MakeMyIndiaTrip')}
     >
       <p>

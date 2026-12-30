@@ -23,7 +23,7 @@ export default function ServicePage({ path, content, rows }) {
   const others = practiceAreas.filter(({ to }) => to !== path);
 
   return (
-    <Page title={content.docTitle} styles={STYLES} activePath={path}>
+    <Page title={t(content.title)} styles={STYLES} activePath={path}>
       <section className={`service-top practice-${area.id}`}>
         <div>
           <h1 className="home-heading">{t(content.title)}</h1>

@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { footerCompanyLinks, serviceLinks } from '../../data/navigation';
+import { footerCompanyLinks, legalLinks, serviceLinks } from '../../data/navigation';
 import { useTranslations } from '../../i18n/LanguageContext';
 
 function FooterLinks({ title, links, className }) {
@@ -74,11 +74,12 @@ export default function Footer() {
       </picture>
       <div className="sf-bottom">
         <p>{t('© 2026 Biswajit Sarkar. All rights reserved.')}</p>
-        {/* TODO: point these at real pages once they exist. */}
         <div>
-          <Link to="#">{t('Privacy Policy')}</Link>
-          <Link to="#">{t('Terms & Conditions')}</Link>
-          <Link to="#">{t('Sitemap')}</Link>
+          {legalLinks.map(({ to, label }) => (
+            <Link key={to} to={to}>
+              {t(label)}
+            </Link>
+          ))}
         </div>
       </div>
     </footer>

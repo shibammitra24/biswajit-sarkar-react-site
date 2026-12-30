@@ -8,7 +8,6 @@ export default function DelhiHighCourt() {
   return (
     <ArticlePage
       path="/news/delhi-high-court"
-      docTitle="Contempt Has Its Limits: Delhi HC on Google Ads | Biswajit Sarkar"
     >
       <p className="article-note">{t('New Delhi, July 2026.')}</p>
       <p>

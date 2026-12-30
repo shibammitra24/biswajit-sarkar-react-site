@@ -14,7 +14,6 @@ import practiceArtCss from '../styles/practice-art.css?inline';
 import recordPagesCss from '../styles/record-pages.css?inline';
 import siteNavCss from '../styles/site-nav.css?inline';
 
-const TITLE = 'Testimonials By Our Trusted Clientele | Biswajit Sarkar';
 const STYLES = [pageBaseCss, siteNavCss, homeSectionsCss, practiceArtCss, mainPagesCss, recordPagesCss];
 const ROWS = [...homeRows, ...testimonialRows];
 
@@ -22,7 +21,7 @@ export default function Testimonials() {
   const t = useTranslations(ROWS);
 
   return (
-    <Page title={TITLE} styles={STYLES} activePath="/testimonials">
+    <Page title={t('Testimonials')} styles={STYLES} activePath="/testimonials">
       <section className="page-top page-top--blue">
         <div>
           <h1 className="home-heading">{t('What our clients say')}</h1>

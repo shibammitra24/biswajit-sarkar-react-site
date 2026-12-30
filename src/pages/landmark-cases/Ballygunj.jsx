@@ -2,7 +2,7 @@ import CasePage from '../../components/cases/CasePage';
 import rows from '../../i18n/landmark-cases/ballygunj.json';
 
 const CONTENT = {
-  docTitle: '6 Ballygunge Place Trademark Case | Biswajit Sarkar - IP Law Firm Kolkata',
+  docTitle: '6 Ballygunge Place Trademark Case',
   colour: 'peach',
   lead: "We registered a restaurant's postal address as a trademark, after the Trade Marks Registry had first refused it.",
   service: { to: '/services/trademark', label: 'Our trademark services' },

@@ -8,7 +8,6 @@ export default function RathYatra() {
   return (
     <ArticlePage
       path="/events/rath-yatra"
-      docTitle="Rath Yatra: Indian Legacy | Biswajit Sarkar"
     >
       <p>
         {t(

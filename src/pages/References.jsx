@@ -11,7 +11,6 @@ import practiceArtCss from '../styles/practice-art.css?inline';
 import recordPagesCss from '../styles/record-pages.css?inline';
 import siteNavCss from '../styles/site-nav.css?inline';
 
-const TITLE = 'References | Biswajit Sarkar';
 const STYLES = [pageBaseCss, siteNavCss, homeSectionsCss, practiceArtCss, mainPagesCss, recordPagesCss];
 
 const INSTITUTIONS = [
@@ -27,7 +26,7 @@ export default function References() {
   const t = useTranslations(rows);
 
   return (
-    <Page title={TITLE} styles={STYLES} activePath="/references">
+    <Page title={t('References')} styles={STYLES} activePath="/references">
       <section className="page-top page-top--pale">
         <div>
           <h1 className="home-heading">{t('References')}</h1>

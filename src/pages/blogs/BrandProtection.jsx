@@ -8,7 +8,6 @@ export default function BrandProtection() {
   return (
     <ArticlePage
       path="/blogs/brand-protection"
-      docTitle="Brand Protection In Europe | Biswajit Sarkar"
     >
       <p>
         {t(

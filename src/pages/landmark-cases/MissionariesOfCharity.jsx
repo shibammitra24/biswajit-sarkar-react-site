@@ -2,7 +2,7 @@ import CasePage from '../../components/cases/CasePage';
 import rows from '../../i18n/landmark-cases/missionaries-of-charity.json';
 
 const CONTENT = {
-  docTitle: 'Missionaries of Charity Copyright Case | Biswajit Sarkar - IP Law Firm Kolkata',
+  docTitle: 'Missionaries of Charity Copyright Case',
   colour: 'blue',
   lead: 'We secured copyright protection for the name of the Missionaries of Charity, to guard it against misuse.',
   service: { to: '/services/copyright', label: 'Our copyright services' },

@@ -8,7 +8,6 @@ export default function Dpdp() {
   return (
     <ArticlePage
       path="/news/dpdp"
-      docTitle="DPDP: The Clock Starts Ticking | Biswajit Sarkar"
     >
       <p>
         {t(

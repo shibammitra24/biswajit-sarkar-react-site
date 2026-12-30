@@ -16,7 +16,7 @@ export default function NotFound() {
   const t = useTranslations(rows);
 
   return (
-    <Page title="Page not found | Biswajit Sarkar" styles={STYLES}>
+    <Page title={t('Page not found')} styles={STYLES}>
       <section className="page-top page-top--peach">
         <div>
           <h1 className="home-heading">{t('Page not found')}</h1>

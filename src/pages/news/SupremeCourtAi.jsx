@@ -8,7 +8,6 @@ export default function SupremeCourtAi() {
   return (
     <ArticlePage
       path="/news/supreme-court-ai"
-      docTitle="SC to Courts: Verify Your AI, or Lose the Case | Biswajit Sarkar"
     >
       <p className="article-note">{t('New Delhi, July 2026.')}</p>
       <p>

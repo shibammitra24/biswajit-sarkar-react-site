@@ -17,7 +17,6 @@ import pageCss from '../styles/pages/home.css?inline';
 import practiceArtCss from '../styles/practice-art.css?inline';
 import siteNavCss from '../styles/site-nav.css?inline';
 
-const TITLE = 'Biswajit Sarkar';
 const STYLES = [pageCss, siteNavCss, explorePageCss, homePageCss, homeSectionsCss, practiceArtCss, homeHeroCss];
 
 /* Services linked inside the "Who we are" text, in the order they are mentioned. */
@@ -44,7 +43,7 @@ export default function Home() {
   const t = useTranslations(rows);
 
   return (
-    <Page title={TITLE} styles={STYLES} bodyClass="nav-hero-gradient" nav="overlay" activePath="/">
+    <Page styles={STYLES} bodyClass="nav-hero-gradient" nav="overlay" activePath="/">
       <HomeHero />
 
       {/* WHO WE ARE */}

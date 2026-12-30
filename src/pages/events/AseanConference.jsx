@@ -8,7 +8,6 @@ export default function AseanConference() {
   return (
     <ArticlePage
       path="/events/asean-conference"
-      docTitle="ASEAN IPA Conference 2026 | Biswajit Sarkar"
     >
       <p>
         {t(

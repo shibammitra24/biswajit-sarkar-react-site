@@ -13,7 +13,6 @@ import practiceArtCss from '../styles/practice-art.css?inline';
 import recordPagesCss from '../styles/record-pages.css?inline';
 import siteNavCss from '../styles/site-nav.css?inline';
 
-const TITLE = 'Landmark Cases of Biswajit Sarkar - IP Law Firm Kolkata';
 const STYLES = [pageBaseCss, siteNavCss, homeSectionsCss, practiceArtCss, mainPagesCss, recordPagesCss];
 const ROWS = [...homeRows, ...highlightRows];
 
@@ -21,7 +20,7 @@ export default function Highlights() {
   const t = useTranslations(ROWS);
 
   return (
-    <Page title={TITLE} styles={STYLES} activePath="/highlights">
+    <Page title={t('Landmark Cases')} styles={STYLES} activePath="/highlights">
       <section className="page-top page-top--peach">
         <div>
           <h1 className="home-heading">{t('Landmark Cases')}</h1>

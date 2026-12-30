@@ -8,7 +8,6 @@ export default function Janmashtami() {
   return (
     <ArticlePage
       path="/events/janmashtami"
-      docTitle="Celebrating the Birth of Lord Krishna | Biswajit Sarkar"
     >
       <p>
         {t(

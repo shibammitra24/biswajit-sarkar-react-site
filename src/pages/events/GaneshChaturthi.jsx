@@ -8,7 +8,6 @@ export default function GaneshChaturthi() {
   return (
     <ArticlePage
       path="/events/ganesh-chaturthi"
-      docTitle="Worshipping God Of Prosperity - Ganesh Chaturthi | Biswajit Sarkar"
       heading={t('Worshipping God Of Prosperity')}
     >
       <p>

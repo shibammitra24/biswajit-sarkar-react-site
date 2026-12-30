@@ -25,3 +25,10 @@ export const footerCompanyLinks = [
   { to: '/career', label: 'Career' },
   { to: '/contacts', label: 'Contact' },
 ];
+
+export const legalLinks = [
+  { to: '/terms', label: 'Terms of use' },
+  { to: '/privacy', label: 'Privacy' },
+  { to: '/disclaimer', label: 'Disclaimer' },
+  { to: '/sitemap', label: 'Sitemap' },
+];

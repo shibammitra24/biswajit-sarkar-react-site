@@ -13,7 +13,6 @@ import practiceArtCss from '../styles/practice-art.css?inline';
 import recordPagesCss from '../styles/record-pages.css?inline';
 import siteNavCss from '../styles/site-nav.css?inline';
 
-const TITLE = 'Internship in IP Law Firm in India | Career Opportunities at Biswajit Sarkar';
 const STYLES = [pageBaseCss, siteNavCss, homeSectionsCss, practiceArtCss, mainPagesCss, recordPagesCss];
 const GUIDE = 'https://www.icsi.edu/media/webmodules/FINAL_IPR&LP_BOOK_10022020.pdf';
 
@@ -25,7 +24,7 @@ export default function Career() {
 
   return (
     <Page
-      title={TITLE}
+      title={t('Jobs and internships')}
       description="Explore exciting career opportunities with an internship in an IP law firm in India at Biswajit Sarkar. Gain valuable experience in intellectual property law and advance your legal career."
       styles={STYLES}
       activePath="/career"

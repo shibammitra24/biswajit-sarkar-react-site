@@ -8,7 +8,6 @@ export default function Fifa() {
   return (
     <ArticlePage
       path="/blogs/fifa"
-      docTitle="Flashback of FIFA Logo | Biswajit Sarkar"
     >
       <p>
         {t(

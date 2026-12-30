@@ -197,6 +197,18 @@
   color: #0a1f3d;
   font-weight: 700;
 }
+.article-text a {
+  color: #0a1f3d;
+  font-weight: 600;
+  text-decoration: underline;
+  text-decoration-color: #ff7a30;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+.article-text a:focus-visible {
+  outline: 2px solid #133c6e;
+  outline-offset: 2px;
+}
 .article-text ul {
   display: grid;
   gap: 12px;

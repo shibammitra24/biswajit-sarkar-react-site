@@ -15,7 +15,6 @@ import practiceArtCss from '../styles/practice-art.css?inline';
 import recordPagesCss from '../styles/record-pages.css?inline';
 import siteNavCss from '../styles/site-nav.css?inline';
 
-const TITLE = 'Our Clientele | Biswajit Sarkar';
 const STYLES = [pageBaseCss, siteNavCss, homeSectionsCss, practiceArtCss, mainPagesCss, recordPagesCss];
 const ROWS = [...homeRows, ...clientRows];
 
@@ -23,7 +22,7 @@ export default function Clients() {
   const t = useTranslations(ROWS);
 
   return (
-    <Page title={TITLE} styles={STYLES} activePath="/clients">
+    <Page title={t('Our clients')} styles={STYLES} activePath="/clients">
       <section className="page-top page-top--blue">
         <div>
           <h1 className="home-heading">{t('Our clients')}</h1>

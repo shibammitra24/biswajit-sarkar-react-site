@@ -10,7 +10,6 @@ import pageBaseCss from '../styles/page-base.css?inline';
 import practiceArtCss from '../styles/practice-art.css?inline';
 import siteNavCss from '../styles/site-nav.css?inline';
 
-const TITLE = 'About Us | Biswajit Sarkar';
 const STYLES = [pageBaseCss, siteNavCss, homeSectionsCss, practiceArtCss, mainPagesCss];
 
 const FIGURES = [
@@ -47,7 +46,7 @@ export default function About() {
   const t = useTranslations(rows);
 
   return (
-    <Page title={TITLE} styles={STYLES} activePath="/about">
+    <Page title={t('About Us')} styles={STYLES} activePath="/about">
       <section className="page-top page-top--blue">
         <div>
           <h1 className="home-heading">{t('An intellectual property law firm since 1990')}</h1>

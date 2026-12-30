@@ -8,7 +8,6 @@ export default function WhoPaysForAi() {
   return (
     <ArticlePage
       path="/blogs/who-pays-for-ai"
-      docTitle="Who Pays For AI? | Biswajit Sarkar"
     >
       <div className="article-summary">
         <ul>

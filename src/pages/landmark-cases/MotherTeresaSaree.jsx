@@ -2,7 +2,7 @@ import CasePage from '../../components/cases/CasePage';
 import rows from '../../i18n/landmark-cases/mother-teresa-saree.json';
 
 const CONTENT = {
-  docTitle: "Mother Teresa's Blue Saree Trademark Case | Biswajit Sarkar - IP Law Firm Kolkata",
+  docTitle: "Mother Teresa's Blue Saree Trademark Case",
   colour: 'pale',
   lead: 'We registered the blue border of the saree worn by the nuns of the Missionaries of Charity as a trademark.',
   service: { to: '/services/trademark', label: 'Our trademark services' },

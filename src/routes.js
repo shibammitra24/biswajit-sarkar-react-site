@@ -167,6 +167,10 @@ export const routes = [
     legacy: '/events/rathyatra.html',
     load: () => import('./pages/events/RathYatra'),
   },
+  { path: '/terms', load: () => import('./pages/legal/Terms') },
+  { path: '/privacy', load: () => import('./pages/legal/Privacy') },
+  { path: '/disclaimer', load: () => import('./pages/legal/Disclaimer') },
+  { path: '/sitemap', load: () => import('./pages/legal/Sitemap') },
 ];
 
 /* Pages that were renamed or split up. DMCA is now part of Technology, Data and Online Enforcement;

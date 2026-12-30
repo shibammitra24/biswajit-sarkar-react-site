@@ -8,7 +8,6 @@ export default function AmsterdamConference() {
   return (
     <ArticlePage
       path="/events/amsterdam-conference"
-      docTitle="Amsterdam IP Conference 2026 | Biswajit Sarkar"
     >
       <p>
         {t(

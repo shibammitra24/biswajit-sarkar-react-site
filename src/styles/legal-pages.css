@@ -1,0 +1,62 @@
+.page-top--text {
+  grid-template-columns: minmax(0, 1fr);
+  min-height: 0;
+}
+
+/* ---------- Sitemap ---------- */
+.sitemap {
+  columns: 3;
+  column-gap: clamp(32px, 5vw, 80px);
+  padding: clamp(64px, 11vh, 112px) clamp(24px, 8vw, 120px) clamp(40px, 8vh, 88px);
+  background: #fff;
+}
+.sitemap section {
+  break-inside: avoid;
+  padding-bottom: 48px;
+}
+.sitemap h2 {
+  margin-bottom: 10px;
+  color: #0a1f3d;
+  font-family: 'Bricolage Grotesque', var(--font-sans);
+  font-size: 1.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+.sitemap ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.sitemap a {
+  display: inline-block;
+  padding: 7px 0;
+  color: #2f4a6d;
+  font-size: 1.0625rem;
+  line-height: 1.4;
+  text-decoration: none;
+}
+.sitemap a:hover {
+  color: #0a1f3d;
+  text-decoration: underline;
+  text-decoration-color: #ff7a30;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+}
+.sitemap a:focus-visible {
+  outline: 2px solid #133c6e;
+  outline-offset: 2px;
+}
+@media (max-width: 1000px) {
+  .sitemap {
+    columns: 2;
+  }
+}
+@media (max-width: 640px) {
+  .sitemap {
+    columns: 1;
+  }
+  .page-top--text .home-heading {
+    font-size: 1.75rem; /* fits the long words of German titles */
+  }
+}

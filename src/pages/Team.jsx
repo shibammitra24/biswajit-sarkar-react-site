@@ -11,14 +11,13 @@ import pageBaseCss from '../styles/page-base.css?inline';
 import practiceArtCss from '../styles/practice-art.css?inline';
 import siteNavCss from '../styles/site-nav.css?inline';
 
-const TITLE = 'Our Team | Biswajit Sarkar';
 const STYLES = [pageBaseCss, siteNavCss, homeSectionsCss, practiceArtCss, mainPagesCss];
 
 export default function Team() {
   const t = useTranslations(rows);
 
   return (
-    <Page title={TITLE} styles={STYLES} activePath="/team">
+    <Page title={t('Our team')} styles={STYLES} activePath="/team">
       <section className="page-top page-top--peach page-top--floor">
         <div>
           <h1 className="home-heading">{t('Our team')}</h1>

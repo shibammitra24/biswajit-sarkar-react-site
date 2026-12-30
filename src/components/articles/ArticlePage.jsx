@@ -1,4 +1,3 @@
-import { Children, cloneElement } from 'react';
 import { Link } from 'react-router-dom';
 import { insights } from '../../data/insights';
 import homeRows from '../../i18n/home.json';
@@ -13,6 +12,7 @@ import { longDate } from '../../utils/dates';
 import ShareLinks from '../common/ShareLinks';
 import HomeContact from '../home/HomeContact';
 import Page from '../layout/Page';
+import ArticleBody from './ArticleBody';
 import ArticleList from './ArticleList';
 
 const STYLES = [pageBaseCss, siteNavCss, homeSectionsCss, mainPagesCss, articlePagesCss];
@@ -32,23 +32,15 @@ const MORE = {
    3. write its page like the ones in src/pages/blogs, news or events. The <h2> headings placed
       directly inside ArticlePage become the list of contents. The page shows the title from the
       list, unless it has its own `heading`. */
-export default function ArticlePage({ path, docTitle, description, heading, lead, children }) {
+export default function ArticlePage({ path, description, heading, lead, children }) {
   const t = useTranslations(LABELS);
   const { lang } = useLanguage();
   const { id: list, items } = insights.find((group) => group.items.some(({ to }) => to === path));
   const { title, date } = items.find(({ to }) => to === path);
   const others = items.filter(({ to }) => to !== path).slice(0, 3);
 
-  const contents = [];
-  const parts = Children.toArray(children).map((part) => {
-    if (part.type !== 'h2') return part;
-    const id = `part-${contents.length + 1}`;
-    contents.push({ id, text: part.props.children });
-    return cloneElement(part, { id });
-  });
-
   return (
-    <Page title={docTitle} description={description ?? lead} styles={STYLES}>
+    <Page title={t(title)} description={description ?? lead} styles={STYLES}>
       <article>
         <header className="page-top page-top--photo page-top--pale">
           <div>
@@ -60,24 +52,12 @@ export default function ArticlePage({ path, docTitle, description, heading, lead
             <img src={`/images${path}.webp`} alt="" />
           </div>
         </header>
-        <div className={contents.length ? 'article-body' : 'article-body article-body--short'}>
-          {contents.length > 0 && (
-            <nav className="article-contents" aria-labelledby="contents-title">
-              <h2 id="contents-title">{t('In this article')}</h2>
-              <ol>
-                {contents.map(({ id, text }) => (
-                  <li key={id}>
-                    <Link to={`#${id}`}>{text}</Link>
-                  </li>
-                ))}
-              </ol>
-            </nav>
-          )}
-          <div>
-            <div className="article-text">{parts}</div>
-            <ShareLinks heading={t('Share this article')} title={docTitle} t={t} />
-          </div>
-        </div>
+        <ArticleBody
+          contentsTitle={t('In this article')}
+          after={<ShareLinks heading={t('Share this article')} title={t(title)} t={t} />}
+        >
+          {children}
+        </ArticleBody>
       </article>
       <section className="cases-section more-articles">
         <div className="cases-head">

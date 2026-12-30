@@ -9,7 +9,6 @@ import mainPagesCss from '../styles/main-pages.css?inline';
 import pageBaseCss from '../styles/page-base.css?inline';
 import siteNavCss from '../styles/site-nav.css?inline';
 
-const TITLE = 'Contact Us | Biswajit Sarkar';
 const STYLES = [pageBaseCss, siteNavCss, homeSectionsCss, mainPagesCss];
 
 const [headOffice] = offices[0].branches;
@@ -18,7 +17,7 @@ export default function Contacts() {
   const t = useTranslations(rows);
 
   return (
-    <Page title={TITLE} styles={STYLES} activePath="/contacts">
+    <Page title={t('Contact us')} styles={STYLES} activePath="/contacts">
       <section className="contact-top">
         <div className="contact-top-text">
           <h1 className="home-heading">{t('Contact us')}</h1>

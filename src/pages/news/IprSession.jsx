@@ -8,7 +8,6 @@ export default function IprSession() {
   return (
     <ArticlePage
       path="/news/ipr-session"
-      docTitle="Session on Current Challenges in Intellectual Property Rights | Biswajit Sarkar"
     >
       <p>
         {t('We are pleased to announce an Interactive Session on')}{' '}

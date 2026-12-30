@@ -8,7 +8,6 @@ export default function Champagne() {
   return (
     <ArticlePage
       path="/blogs/champagne"
-      docTitle="Champagne and Cultural Heritage Law | Biswajit Sarkar"
       lead={t('Geographical Indications, Terroir, and the Protection of a Name')}
     >
       <h2>{t('Introduction')}</h2>
