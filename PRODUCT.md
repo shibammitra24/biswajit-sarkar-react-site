@@ -38,7 +38,6 @@ Visitors read about a service, a case, the team or the firm's news, then contact
 - Five languages: English, Spanish, French, German, Italian. The English text is the translation key, so changing it means updating its row in `src/i18n/`. Most of the Career page is English only.
 - Old `.html` addresses redirect to the new ones and must keep working (`src/routes.js`).
 - The query form and the application form (with a CV in PDF) are emailed to the firm by the scripts in `api/`, using the mailbox in the `MAIL_` settings.
-- The newsletter form saves nothing although it shows a thank-you message.
 - The Privacy Policy, Terms and Sitemap pages do not exist yet.
 - **Undecided:** the home page lists a Guwahati office and the Contacts page lists Hyderabad instead. Confirm with the firm before changing either or stating an office list.
 

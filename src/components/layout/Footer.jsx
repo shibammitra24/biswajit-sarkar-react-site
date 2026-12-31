@@ -1,4 +1,3 @@
-import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { footerCompanyLinks, legalLinks, serviceLinks } from '../../data/navigation';
 import { useTranslations } from '../../i18n/LanguageContext';
@@ -19,40 +18,10 @@ function FooterLinks({ title, links, className }) {
   );
 }
 
-function SubscribeForm() {
-  const t = useTranslations();
-  const [subscribed, setSubscribed] = useState(false);
-
-  function handleSubmit(e) {
-    e.preventDefault();
-    // TODO: send the address to your mailing-list service here.
-    e.currentTarget.reset();
-    setSubscribed(true);
-  }
-
-  return (
-    <form className="sf-subscribe" onSubmit={handleSubmit}>
-      <label htmlFor="footerEmail">{t('Get our articles, case updates and news by email')}</label>
-      <div>
-        <input
-          type="email"
-          id="footerEmail"
-          name="email"
-          autoComplete="email"
-          placeholder={t('Your email address')}
-          required
-        />
-        <button type="submit">{t('Subscribe')}</button>
-      </div>
-      <p aria-live="polite">{subscribed && t('Thank you for subscribing!')}</p>
-    </form>
-  );
-}
-
 export default function Footer() {
   const t = useTranslations();
   return (
-    <footer className="site-footer" id="subscribe">
+    <footer className="site-footer">
       <div className="sf-top">
         <div className="sf-firm">
           <Link className="sf-logo" to="/">
@@ -63,7 +32,6 @@ export default function Footer() {
               'We are an intellectual property law firm based in Kolkata. Since 1990 we have handled patents, trademarks, copyrights and designs for clients in India and abroad.',
             )}
           </p>
-          <SubscribeForm />
         </div>
         <FooterLinks className="sf-services" title="Services" links={serviceLinks} />
         <FooterLinks title="Company" links={footerCompanyLinks} />

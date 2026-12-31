@@ -1,7 +1,7 @@
 import { useLayoutEffect, useRef } from 'react';
 import { Outlet, ScrollRestoration, useLocation } from 'react-router-dom';
 
-/* The site's CSS turns on smooth scrolling. That is right for in-page links (#subscribe),
+/* The site's CSS turns on smooth scrolling. That is right for in-page links (#query),
    but a new page should simply start at the top, so it is switched off for page changes.
    Must be rendered before <ScrollRestoration />, which does the scrolling. */
 function ScrollBehavior() {

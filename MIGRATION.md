@@ -34,7 +34,7 @@ while that page is open.
 the key. If you edit English text, edit its row too, or the other languages silently show English.
 A page's own rows are used first, then `common.json`.
 
-**Links.** Use `<Link>` for pages and for in-page links such as `#subscribe`. A plain `<a>` to another
+**Links.** Use `<Link>` for pages and for in-page links such as `/contacts#query`. A plain `<a>` to another
 page reloads the whole app.
 
 **Leave these as they are:**
@@ -58,7 +58,6 @@ tab and panel ids. Then add it to both service lists in `navigation.js`.
 
 ## Known gaps
 
-- **The newsletter form saves nothing,** although it says "Thank you for subscribing!"
 - The contact and application forms are sent by the scripts in `api/` and need the settings in `.env.example`.
 - The Privacy Policy, Terms and Sitemap pages do not exist, so their links go nowhere.
 - Most of the Career page is English only. Its translations were already lost in the old site.
