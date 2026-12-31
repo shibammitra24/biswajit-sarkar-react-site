@@ -9,6 +9,7 @@ import mainPagesCss from '../../styles/main-pages.css?inline';
 import pageBaseCss from '../../styles/page-base.css?inline';
 import siteNavCss from '../../styles/site-nav.css?inline';
 import { longDate } from '../../utils/dates';
+import { coverOf } from '../../utils/images';
 import ShareLinks from '../common/ShareLinks';
 import HomeContact from '../home/HomeContact';
 import Page from '../layout/Page';
@@ -27,8 +28,8 @@ const MORE = {
 
 /* Layout of an article. To add one:
    1. add its address, date and title to src/data/insights.js, and its address to src/routes.js;
-   2. save a wide picture as public/images/<address>.webp, such as public/images/blogs/fifa.webp,
-      and the picture for the lists in public/images/insights;
+   2. save its picture as public/images/covers/<last part of the address>.svg, 1200 x 800, in the
+      colours of the other covers;
    3. write its page like the ones in src/pages/blogs, news or events. The <h2> headings placed
       directly inside ArticlePage become the list of contents. The page shows the title from the
       list, unless it has its own `heading`. */
@@ -49,7 +50,7 @@ export default function ArticlePage({ path, description, heading, lead, children
             <time dateTime={date}>{longDate(date, lang)}</time>
           </div>
           <div className="top-photo is-wide">
-            <img src={`/images${path}.webp`} alt="" />
+            <img src={coverOf(path)} alt="" />
           </div>
         </header>
         <ArticleBody

@@ -99,11 +99,11 @@ export default function About() {
           <h2 className="home-heading" id="figures">
             {t('The firm in numbers')}
           </h2>
-          <ul className="number-tiles">
+          <ul className="client-numbers">
             {FIGURES.map(({ value, label }) => (
               <li key={label}>
-                <span>{t(label)}</span>
                 <strong>{value}</strong>
+                <span>{t(label)}</span>
               </li>
             ))}
           </ul>

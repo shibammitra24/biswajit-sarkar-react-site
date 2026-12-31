@@ -41,14 +41,14 @@ export default function ClientNumbers() {
   }, []);
 
   return (
-    <ul className="number-tiles" ref={ref}>
+    <ul className="client-numbers" ref={ref}>
       {NUMBERS.map(({ value, suffix, label }) => (
         <li key={label}>
-          <span>{t(label)}</span>
           <strong>
             {Math.round(value * progress).toLocaleString(lang, { useGrouping: 'always' })}
             {suffix}
           </strong>
+          <span>{t(label)}</span>
         </li>
       ))}
     </ul>

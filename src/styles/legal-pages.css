@@ -17,11 +17,11 @@
 .sitemap h2 {
   margin-bottom: 10px;
   color: #0a1f3d;
-  font-family: 'Bricolage Grotesque', var(--font-sans);
-  font-size: 1.5rem;
-  font-weight: 700;
+  font-family: var(--font-sans);
+  font-size: var(--type-subheading);
+  font-weight: 500;
   line-height: 1.2;
-  letter-spacing: -0.02em;
+  letter-spacing: -0.01em;
 }
 .sitemap ul {
   margin: 0;
@@ -57,6 +57,6 @@
     columns: 1;
   }
   .page-top--text .home-heading {
-    font-size: 1.75rem; /* fits the long words of German titles */
+    font-size: 1.5rem; /* fits the long words of German titles */
   }
 }

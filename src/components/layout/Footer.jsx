@@ -1,6 +1,8 @@
 import { Link } from 'react-router-dom';
+import { FIRM_LINKEDIN } from '../../data/linkedin';
 import { footerCompanyLinks, legalLinks, serviceLinks } from '../../data/navigation';
 import { useTranslations } from '../../i18n/LanguageContext';
+import LinkedInLink from '../common/LinkedInLink';
 
 function FooterLinks({ title, links, className }) {
   const t = useTranslations();
@@ -32,6 +34,7 @@ export default function Footer() {
               'We are an intellectual property law firm based in Kolkata. Since 1990 we have handled patents, trademarks, copyrights and designs for clients in India and abroad.',
             )}
           </p>
+          <LinkedInLink href={FIRM_LINKEDIN} name="Biswajit Sarkar, IP Attorneys" className="sf-linkedin" />
         </div>
         <FooterLinks className="sf-services" title="Services" links={serviceLinks} />
         <FooterLinks title="Company" links={footerCompanyLinks} />

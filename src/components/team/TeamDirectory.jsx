@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom';
 import { teamMembers } from '../../data/team';
 import { useTranslations } from '../../i18n/LanguageContext';
 import rows from '../../i18n/team.json';
+import LinkedInLink from '../common/LinkedInLink';
 
 const GROUPS = [
   { id: 'fulltime', label: 'Full-time associates' },
@@ -20,7 +21,7 @@ export default function TeamDirectory() {
           <ul className="people-list">
             {teamMembers
               .filter(({ group }) => group === id)
-              .map(({ name, photo, role, bio, office, link }) => (
+              .map(({ name, photo, role, bio, office, link, linkedin }) => (
                 <li key={name}>
                   <div className="person-photo">
                     <img src={photo} alt={name} width="640" height="752" loading="lazy" />
@@ -31,10 +32,15 @@ export default function TeamDirectory() {
                     {office && <span>{t(office)}</span>}
                   </p>
                   {bio && <p className="home-text">{t(bio)}</p>}
-                  {link && (
-                    <Link to={link.to} className="home-link">
-                      {t(link.label)}
-                    </Link>
+                  {(link || linkedin) && (
+                    <div className="person-links">
+                      {link && (
+                        <Link to={link.to} className="home-link">
+                          {t(link.label)}
+                        </Link>
+                      )}
+                      {linkedin && <LinkedInLink href={linkedin} name={name} />}
+                    </div>
                   )}
                 </li>
               ))}

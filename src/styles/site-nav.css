@@ -4,8 +4,13 @@
    ========================================================================== */
 
 :root {
-  --font-sans: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-serif: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Libre Franklin', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-serif: var(--font-sans);
+  /* Text sizes, from the title of a page or section down; ordinary text is 1.0625rem. */
+  --type-title: clamp(1.875rem, 3vw, 2.75rem);
+  --type-heading: clamp(1.4375rem, 1.95vw, 1.75rem);
+  --type-subheading: 1.3125rem;
+  --type-lead: 1.1875rem;
   --nav-navy: #133c6e;
   --nav-ink: #111827;
   --nav-accent: #1a5696;
@@ -23,7 +28,7 @@ html {
 
 body {
   font-family: var(--font-sans) !important;
-  font-size: 17.5px;
+  font-size: 17px;
   line-height: 1.68;
   color: #1f2937;
 }
@@ -98,7 +103,7 @@ textarea {
 
 .why-us-sub,
 .ip-feature-sub {
-  font-size: 18px !important;
+  font-size: 16px !important;
 }
 
 .press-desc {
@@ -113,7 +118,7 @@ textarea {
 }
 
 .insight-title {
-  font-size: 17px !important;
+  font-size: 16px !important;
   font-weight: 600 !important;
   line-height: 1.42 !important;
 }
@@ -284,7 +289,7 @@ body .nav .lang-btn {
   border-radius: 4px !important;
   font-family: var(--font-sans) !important;
   font-size: 13.5px !important;
-  font-weight: 700 !important;
+  font-weight: 600 !important;
   line-height: 1 !important;
   letter-spacing: 0.06em !important;
   color: var(--nav-navy) !important;
@@ -324,9 +329,9 @@ body .nav .lang-btn:hover {
   background-color: transparent !important;
   box-shadow: none !important;
   color: var(--nav-navy) !important;
-  font-family: 'Bricolage Grotesque', var(--font-sans) !important;
+  font-family: var(--font-sans) !important;
   font-size: 17px !important;
-  font-weight: 700 !important;
+  font-weight: 600 !important;
   line-height: 1 !important;
   letter-spacing: -0.01em !important;
   text-transform: none !important;
@@ -506,7 +511,7 @@ body .nav .lang-btn:hover {
 
 .sidebar-group-title {
   font-family: var(--font-sans) !important;
-  font-size: 17px !important;
+  font-size: 16px !important;
   letter-spacing: 0 !important;
   text-transform: none !important;
   color: #3a5478 !important;
@@ -539,9 +544,9 @@ body .nav .lang-btn:hover {
   display: flex !important;
   align-items: center;
   justify-content: space-between;
-  font-family: 'Bricolage Grotesque', var(--font-sans) !important;
-  font-size: 20px !important;
-  font-weight: 700 !important;
+  font-family: var(--font-sans) !important;
+  font-size: 18px !important;
+  font-weight: 600 !important;
   line-height: 1.25;
   letter-spacing: -0.015em;
   color: #0a1f3d !important;
@@ -613,7 +618,7 @@ body .nav .lang-btn:hover {
 }
 
 .sidebar-group--main .sidebar-link {
-  font-size: 30px !important;
+  font-size: 28px !important;
   letter-spacing: -0.03em;
   padding: 9px 0 !important;
 }
@@ -627,7 +632,7 @@ body.sidebar-lock {
 @media (min-width: 961px) and (max-width: 1240px) {
   .sidebar-services-grid .sidebar-link,
   .sidebar-group:last-child .sidebar-link {
-    font-size: 18px !important;
+    font-size: 17px !important;
   }
 }
 
@@ -704,7 +709,7 @@ body.sidebar-lock {
   }
 
   .sidebar-group--main .sidebar-link {
-    font-size: 26px !important;
+    font-size: 25px !important;
   }
 
   .article {

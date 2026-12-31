@@ -14,6 +14,7 @@ export const teamMembers = [
   {
     name: 'Navin Kr Pandey',
     photo: '/images/team/navin-kr-pandey.webp',
+    linkedin: 'https://www.linkedin.com/in/navin-kumar-pandey-839aa0153/',
     role: 'Senior Manager',
     bio: 'Coordinates client matters and internal teams, keeping filings, renewals and communications on track.',
     office: 'Kolkata',
@@ -26,6 +27,7 @@ export const teamMembers = [
   {
     name: 'Sampreeti Nath',
     photo: '/images/team/sampreeti-nath.webp',
+    linkedin: 'https://www.linkedin.com/in/sampreetinath/',
     role: 'Junior Associate',
     group: 'fulltime',
   },

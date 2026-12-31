@@ -1,6 +1,8 @@
+import LinkedInLink from '../components/common/LinkedInLink';
 import OfficeList from '../components/contacts/OfficeList';
 import QueryForm from '../components/contacts/QueryForm';
 import Page from '../components/layout/Page';
+import { FIRM_LINKEDIN } from '../data/linkedin';
 import { offices } from '../data/offices';
 import rows from '../i18n/contacts.json';
 import { useTranslations } from '../i18n/LanguageContext';
@@ -36,6 +38,7 @@ export default function Contacts() {
                 {email}
               </a>
             ))}
+            <LinkedInLink href={FIRM_LINKEDIN} name="Biswajit Sarkar, IP Attorneys" className="" />
           </address>
         </div>
         <QueryForm />

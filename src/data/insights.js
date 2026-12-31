@@ -1,5 +1,5 @@
 /* `date` is the date shown on the article's own page. Keep each list newest first.
-   The picture is public/images/insights/<last part of `to`>.webp. */
+   The picture is public/images/covers/<last part of `to`>.svg. */
 export const insights = [
   {
     id: 'blog',

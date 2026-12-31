@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom';
+import LinkedInLink from '../components/common/LinkedInLink';
 import HomeContact from '../components/home/HomeContact';
 import Page from '../components/layout/Page';
 import TeamArt from '../components/team/TeamArt';
 import TeamDirectory from '../components/team/TeamDirectory';
+import { FOUNDER_LINKEDIN } from '../data/linkedin';
 import rows from '../i18n/team.json';
 import { useTranslations } from '../i18n/LanguageContext';
 import homeSectionsCss from '../styles/home-sections.css?inline';
@@ -51,9 +53,12 @@ export default function Team() {
                 "Biswajit Sarkar founded the firm in 1990 and has led it for over three decades, with a practice covering patents, trademarks, copyright and designs. The team has handled landmark cases such as the trademark for the address '6 Ballygunge Place' and the copyright of the Missionaries of Charity.",
               )}
             </p>
-            <Link to="/about" className="home-btn">
-              {t('About the firm')}
-            </Link>
+            <div className="page-actions">
+              <Link to="/about" className="home-btn">
+                {t('About the firm')}
+              </Link>
+              <LinkedInLink href={FOUNDER_LINKEDIN} name="Biswajit Sarkar" />
+            </div>
           </div>
         </section>
         <TeamDirectory />
